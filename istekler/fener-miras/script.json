@@ -1,0 +1,85 @@
+{
+  "baslik": "Dedem Bana Bir Miras Bıraktı",
+  "cumleler": [
+    {
+      "kim": "Dede",
+      "metin": "Torunum, sana miras bırakıyorum.",
+      "okunus": "Torunum, sana miras bırakıyorum.",
+      "duygu": 0.6,
+      "hiz": 1.1,
+      "duraklama": 0.08
+    },
+    {
+      "kim": "Torun",
+      "metin": "Altın mı var içinde?",
+      "okunus": "Altın mı var içinde?",
+      "duygu": 0.7,
+      "hiz": 1.12,
+      "duraklama": 0.08
+    },
+    {
+      "kim": "Dede",
+      "metin": "Yok. Bir cümle var.",
+      "okunus": "Yok. Bir cümle var.",
+      "duygu": 0.6,
+      "hiz": 1.1,
+      "duraklama": 0.08
+    },
+    {
+      "kim": "Baba",
+      "metin": "Babam bana da aynısını verdi.",
+      "okunus": "Babam bana da aynısını verdi.",
+      "duygu": 0.7,
+      "hiz": 1.1,
+      "duraklama": 0.08
+    },
+    {
+      "kim": "Spiker",
+      "metin": "Ve son dakikada gol!",
+      "okunus": "Ve son dakikada gol!",
+      "duygu": 0.9,
+      "hiz": 1.15,
+      "duraklama": 0.05
+    },
+    {
+      "kim": "Torun",
+      "metin": "Dede, hep kaybediyoruz!",
+      "okunus": "Dede, hep kaybediyoruz!",
+      "duygu": 0.9,
+      "hiz": 1.15,
+      "duraklama": 0.08
+    },
+    {
+      "kim": "Dede",
+      "metin": "Evladım, biz kazandığı için sevmedik. Sevdik, o yüzden hâlâ umutluyuz.",
+      "okunus": "Evladım, biz kazandığı için sevmedik. Sevdik, o yüzden hâlâ umutluyuz.",
+      "duygu": 0.5,
+      "hiz": 1.08,
+      "duraklama": 0.1
+    },
+    {
+      "kim": "Torun",
+      "metin": "Bu sene bizim sene!",
+      "okunus": "Bu sene bizim sene!",
+      "duygu": 1.0,
+      "hiz": 1.12,
+      "duraklama": 0.08
+    },
+    {
+      "kim": "Dede",
+      "metin": "Genetik geçti.",
+      "okunus": "Genetik geçti.",
+      "duygu": 0.7,
+      "hiz": 1.12,
+      "duraklama": 0.08
+    },
+    {
+      "kim": "Torun",
+      "metin": "Sende hangi takım miras kaldı? Yoruma yaz, abone ol!",
+      "okunus": "Sende hangi takım miras kaldı? Yoruma yaz, abone ol!",
+      "duygu": 0.8,
+      "hiz": 1.15,
+      "duraklama": 0.05
+    }
+  ]
+}
