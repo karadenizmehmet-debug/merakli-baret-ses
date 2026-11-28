@@ -1,0 +1,330 @@
+{
+ "sure": 17.402,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Torunum, sana miras bırakıyorum.",
+   "bas": 0.0,
+   "son": 1.688,
+   "kelimeler": [
+    {
+     "kelime": "Torunum,",
+     "bas": 0.0,
+     "son": 0.46
+    },
+    {
+     "kelime": "sana",
+     "bas": 0.46,
+     "son": 0.716
+    },
+    {
+     "kelime": "miras",
+     "bas": 0.716,
+     "son": 0.972
+    },
+    {
+     "kelime": "bırakıyorum.",
+     "bas": 0.972,
+     "son": 1.688
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Altın mı var içinde?",
+   "bas": 1.768,
+   "son": 2.811,
+   "kelimeler": [
+    {
+     "kelime": "Altın",
+     "bas": 1.768,
+     "son": 2.043
+    },
+    {
+     "kelime": "mı",
+     "bas": 2.043,
+     "son": 2.18
+    },
+    {
+     "kelime": "var",
+     "bas": 2.18,
+     "son": 2.317
+    },
+    {
+     "kelime": "içinde?",
+     "bas": 2.317,
+     "son": 2.811
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Yok. Bir cümle var.",
+   "bas": 2.891,
+   "son": 4.083,
+   "kelimeler": [
+    {
+     "kelime": "Yok.",
+     "bas": 2.891,
+     "son": 3.199
+    },
+    {
+     "kelime": "Bir",
+     "bas": 3.199,
+     "son": 3.391
+    },
+    {
+     "kelime": "cümle",
+     "bas": 3.391,
+     "son": 3.775
+    },
+    {
+     "kelime": "var.",
+     "bas": 3.775,
+     "son": 4.083
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Babam bana da aynısını verdi.",
+   "bas": 4.163,
+   "son": 5.804,
+   "kelimeler": [
+    {
+     "kelime": "Babam",
+     "bas": 4.163,
+     "son": 4.445
+    },
+    {
+     "kelime": "bana",
+     "bas": 4.445,
+     "son": 4.728
+    },
+    {
+     "kelime": "da",
+     "bas": 4.728,
+     "son": 4.87
+    },
+    {
+     "kelime": "aynısını",
+     "bas": 4.87,
+     "son": 5.436
+    },
+    {
+     "kelime": "verdi.",
+     "bas": 5.436,
+     "son": 5.804
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Ve son dakikada gol!",
+   "bas": 5.884,
+   "son": 6.903,
+   "kelimeler": [
+    {
+     "kelime": "Ve",
+     "bas": 5.884,
+     "son": 6.018
+    },
+    {
+     "kelime": "son",
+     "bas": 6.018,
+     "son": 6.152
+    },
+    {
+     "kelime": "dakikada",
+     "bas": 6.152,
+     "son": 6.688
+    },
+    {
+     "kelime": "gol!",
+     "bas": 6.688,
+     "son": 6.903
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Dede, hep kaybediyoruz!",
+   "bas": 6.953,
+   "son": 8.221,
+   "kelimeler": [
+    {
+     "kelime": "Dede,",
+     "bas": 6.953,
+     "son": 7.311
+    },
+    {
+     "kelime": "hep",
+     "bas": 7.311,
+     "son": 7.449
+    },
+    {
+     "kelime": "kaybediyoruz!",
+     "bas": 7.449,
+     "son": 8.221
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Evladım, biz kazandığı için sevmedik. Sevdik, o yüzden hâlâ umutluyuz.",
+   "bas": 8.301,
+   "son": 12.61,
+   "kelimeler": [
+    {
+     "kelime": "Evladım,",
+     "bas": 8.301,
+     "son": 8.889
+    },
+    {
+     "kelime": "biz",
+     "bas": 8.889,
+     "son": 9.052
+    },
+    {
+     "kelime": "kazandığı",
+     "bas": 9.052,
+     "son": 9.705
+    },
+    {
+     "kelime": "için",
+     "bas": 9.705,
+     "son": 10.031
+    },
+    {
+     "kelime": "sevmedik.",
+     "bas": 10.031,
+     "son": 10.619
+    },
+    {
+     "kelime": "Sevdik,",
+     "bas": 10.619,
+     "son": 11.043
+    },
+    {
+     "kelime": "o",
+     "bas": 11.043,
+     "son": 11.207
+    },
+    {
+     "kelime": "yüzden",
+     "bas": 11.207,
+     "son": 11.533
+    },
+    {
+     "kelime": "hâlâ",
+     "bas": 11.533,
+     "son": 11.859
+    },
+    {
+     "kelime": "umutluyuz.",
+     "bas": 11.859,
+     "son": 12.61
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Bu sene bizim sene!",
+   "bas": 12.71,
+   "son": 13.604,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 12.71,
+     "son": 12.828
+    },
+    {
+     "kelime": "sene",
+     "bas": 12.828,
+     "son": 13.063
+    },
+    {
+     "kelime": "bizim",
+     "bas": 13.063,
+     "son": 13.298
+    },
+    {
+     "kelime": "sene!",
+     "bas": 13.298,
+     "son": 13.604
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Genetik geçti.",
+   "bas": 13.684,
+   "son": 14.522,
+   "kelimeler": [
+    {
+     "kelime": "Genetik",
+     "bas": 13.684,
+     "son": 14.133
+    },
+    {
+     "kelime": "geçti.",
+     "bas": 14.133,
+     "son": 14.522
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Sende hangi takım miras kaldı? Yoruma yaz, abone ol!",
+   "bas": 14.602,
+   "son": 17.352,
+   "kelimeler": [
+    {
+     "kelime": "Sende",
+     "bas": 14.602,
+     "son": 14.88
+    },
+    {
+     "kelime": "hangi",
+     "bas": 14.88,
+     "son": 15.158
+    },
+    {
+     "kelime": "takım",
+     "bas": 15.158,
+     "son": 15.435
+    },
+    {
+     "kelime": "miras",
+     "bas": 15.435,
+     "son": 15.713
+    },
+    {
+     "kelime": "kaldı?",
+     "bas": 15.713,
+     "son": 16.074
+    },
+    {
+     "kelime": "Yoruma",
+     "bas": 16.074,
+     "son": 16.491
+    },
+    {
+     "kelime": "yaz,",
+     "bas": 16.491,
+     "son": 16.713
+    },
+    {
+     "kelime": "abone",
+     "bas": 16.713,
+     "son": 17.13
+    },
+    {
+     "kelime": "ol!",
+     "bas": 17.13,
+     "son": 17.352
+    }
+   ]
+  }
+ ]
+}
