@@ -1,0 +1,510 @@
+{
+ "sure": 33.021,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Sinyalcan mikrodalgayla kavga etti!",
+   "bas": 0.0,
+   "son": 2.185,
+   "kelimeler": [
+    {
+     "kelime": "Sinyalcan",
+     "bas": 0.0,
+     "son": 0.52
+    },
+    {
+     "kelime": "mikrodalgayla",
+     "bas": 0.52,
+     "son": 1.388
+    },
+    {
+     "kelime": "kavga",
+     "bas": 1.388,
+     "son": 1.734
+    },
+    {
+     "kelime": "etti!",
+     "bas": 1.734,
+     "son": 2.185
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Fırın çalışınca Wi-Fi kesildi!",
+   "bas": 2.245,
+   "son": 4.19,
+   "kelimeler": [
+    {
+     "kelime": "Fırın",
+     "bas": 2.245,
+     "son": 2.581
+    },
+    {
+     "kelime": "çalışınca",
+     "bas": 2.581,
+     "son": 3.251
+    },
+    {
+     "kelime": "Wi-Fi",
+     "bas": 3.251,
+     "son": 3.586
+    },
+    {
+     "kelime": "kesildi!",
+     "bas": 3.586,
+     "son": 4.19
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Şarjcık bağırdı: Bunu 404 yaptı!",
+   "bas": 4.25,
+   "son": 6.43,
+   "kelimeler": [
+    {
+     "kelime": "Şarjcık",
+     "bas": 4.25,
+     "son": 4.639
+    },
+    {
+     "kelime": "bağırdı:",
+     "bas": 4.639,
+     "son": 5.34
+    },
+    {
+     "kelime": "Bunu",
+     "bas": 5.34,
+     "son": 5.729
+    },
+    {
+     "kelime": "404",
+     "bas": 5.729,
+     "son": 5.924
+    },
+    {
+     "kelime": "yaptı!",
+     "bas": 5.924,
+     "son": 6.43
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Meraklı Baret izini sürdü.",
+   "bas": 6.49,
+   "son": 7.968,
+   "kelimeler": [
+    {
+     "kelime": "Meraklı",
+     "bas": 6.49,
+     "son": 6.908
+    },
+    {
+     "kelime": "Baret",
+     "bas": 6.908,
+     "son": 7.187
+    },
+    {
+     "kelime": "izini",
+     "bas": 7.187,
+     "son": 7.605
+    },
+    {
+     "kelime": "sürdü.",
+     "bas": 7.605,
+     "son": 7.968
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Wi-Fi ile mikrodalga aynı yolu kullanır.",
+   "bas": 8.028,
+   "son": 10.433,
+   "kelimeler": [
+    {
+     "kelime": "Wi-Fi",
+     "bas": 8.028,
+     "son": 8.336
+    },
+    {
+     "kelime": "ile",
+     "bas": 8.336,
+     "son": 8.644
+    },
+    {
+     "kelime": "mikrodalga",
+     "bas": 8.644,
+     "son": 9.261
+    },
+    {
+     "kelime": "aynı",
+     "bas": 9.261,
+     "son": 9.57
+    },
+    {
+     "kelime": "yolu",
+     "bas": 9.57,
+     "son": 9.878
+    },
+    {
+     "kelime": "kullanır.",
+     "bas": 9.878,
+     "son": 10.433
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "O yol, dar bir koridor gibi.",
+   "bas": 10.483,
+   "son": 12.2,
+   "kelimeler": [
+    {
+     "kelime": "O",
+     "bas": 10.483,
+     "son": 10.652
+    },
+    {
+     "kelime": "yol,",
+     "bas": 10.652,
+     "son": 10.921
+    },
+    {
+     "kelime": "dar",
+     "bas": 10.921,
+     "son": 11.089
+    },
+    {
+     "kelime": "bir",
+     "bas": 11.089,
+     "son": 11.258
+    },
+    {
+     "kelime": "koridor",
+     "bas": 11.258,
+     "son": 11.763
+    },
+    {
+     "kelime": "gibi.",
+     "bas": 11.763,
+     "son": 12.2
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Fırın içeride yemeği ısıtır.",
+   "bas": 12.25,
+   "son": 14.388,
+   "kelimeler": [
+    {
+     "kelime": "Fırın",
+     "bas": 12.25,
+     "son": 12.59
+    },
+    {
+     "kelime": "içeride",
+     "bas": 12.59,
+     "son": 13.268
+    },
+    {
+     "kelime": "yemeği",
+     "bas": 13.268,
+     "son": 13.777
+    },
+    {
+     "kelime": "ısıtır.",
+     "bas": 13.777,
+     "son": 14.388
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Ama biraz dalga dışarı kaçar!",
+   "bas": 14.438,
+   "son": 15.936,
+   "kelimeler": [
+    {
+     "kelime": "Ama",
+     "bas": 14.438,
+     "son": 14.696
+    },
+    {
+     "kelime": "biraz",
+     "bas": 14.696,
+     "son": 14.955
+    },
+    {
+     "kelime": "dalga",
+     "bas": 14.955,
+     "son": 15.213
+    },
+    {
+     "kelime": "dışarı",
+     "bas": 15.213,
+     "son": 15.6
+    },
+    {
+     "kelime": "kaçar!",
+     "bas": 15.6,
+     "son": 15.936
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Koridor dolar, Sinyalcan'ın miyavı sıkışır!",
+   "bas": 15.996,
+   "son": 18.548,
+   "kelimeler": [
+    {
+     "kelime": "Koridor",
+     "bas": 15.996,
+     "son": 16.469
+    },
+    {
+     "kelime": "dolar,",
+     "bas": 16.469,
+     "son": 16.878
+    },
+    {
+     "kelime": "Sinyalcan'ın",
+     "bas": 16.878,
+     "son": 17.508
+    },
+    {
+     "kelime": "miyavı",
+     "bas": 17.508,
+     "son": 17.981
+    },
+    {
+     "kelime": "sıkışır!",
+     "bas": 17.981,
+     "son": 18.548
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Yani kavga değil, trafik sıkışıklığı!",
+   "bas": 18.608,
+   "son": 20.523,
+   "kelimeler": [
+    {
+     "kelime": "Yani",
+     "bas": 18.608,
+     "son": 18.877
+    },
+    {
+     "kelime": "kavga",
+     "bas": 18.877,
+     "son": 19.147
+    },
+    {
+     "kelime": "değil,",
+     "bas": 19.147,
+     "son": 19.498
+    },
+    {
+     "kelime": "trafik",
+     "bas": 19.498,
+     "son": 19.768
+    },
+    {
+     "kelime": "sıkışıklığı!",
+     "bas": 19.768,
+     "son": 20.523
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "404 mü? Hayır, 404 yine suçsuz!",
+   "bas": 20.593,
+   "son": 23.423,
+   "kelimeler": [
+    {
+     "kelime": "404",
+     "bas": 20.593,
+     "son": 20.855
+    },
+    {
+     "kelime": "mü?",
+     "bas": 20.855,
+     "son": 21.274
+    },
+    {
+     "kelime": "Hayır,",
+     "bas": 21.274,
+     "son": 21.955
+    },
+    {
+     "kelime": "404",
+     "bas": 21.955,
+     "son": 22.217
+    },
+    {
+     "kelime": "yine",
+     "bas": 22.217,
+     "son": 22.742
+    },
+    {
+     "kelime": "suçsuz!",
+     "bas": 22.742,
+     "son": 23.423
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Öğretmen güldü: Fırın bitince Wi-Fi geri gelir!",
+   "bas": 23.483,
+   "son": 25.947,
+   "kelimeler": [
+    {
+     "kelime": "Öğretmen",
+     "bas": 23.483,
+     "son": 23.913
+    },
+    {
+     "kelime": "güldü:",
+     "bas": 23.913,
+     "son": 24.285
+    },
+    {
+     "kelime": "Fırın",
+     "bas": 24.285,
+     "son": 24.571
+    },
+    {
+     "kelime": "bitince",
+     "bas": 24.571,
+     "son": 25.001
+    },
+    {
+     "kelime": "Wi-Fi",
+     "bas": 25.001,
+     "son": 25.288
+    },
+    {
+     "kelime": "geri",
+     "bas": 25.288,
+     "son": 25.574
+    },
+    {
+     "kelime": "gelir!",
+     "bas": 25.574,
+     "son": 25.947
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Tam o sırada Baret'in yemeği yandı.",
+   "bas": 26.007,
+   "son": 28.877,
+   "kelimeler": [
+    {
+     "kelime": "Tam",
+     "bas": 26.007,
+     "son": 26.218
+    },
+    {
+     "kelime": "o",
+     "bas": 26.218,
+     "son": 26.429
+    },
+    {
+     "kelime": "sırada",
+     "bas": 26.429,
+     "son": 27.062
+    },
+    {
+     "kelime": "Baret'in",
+     "bas": 27.062,
+     "son": 27.695
+    },
+    {
+     "kelime": "yemeği",
+     "bas": 27.695,
+     "son": 28.328
+    },
+    {
+     "kelime": "yandı.",
+     "bas": 28.328,
+     "son": 28.877
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Bu da 404 oldu!",
+   "bas": 28.927,
+   "son": 30.411,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 28.927,
+     "son": 29.192
+    },
+    {
+     "kelime": "da",
+     "bas": 29.192,
+     "son": 29.457
+    },
+    {
+     "kelime": "404",
+     "bas": 29.457,
+     "son": 29.722
+    },
+    {
+     "kelime": "oldu!",
+     "bas": 29.722,
+     "son": 30.411
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Senin neyin 404 oldu? Yoruma yaz!",
+   "bas": 30.511,
+   "son": 32.921,
+   "kelimeler": [
+    {
+     "kelime": "Senin",
+     "bas": 30.511,
+     "son": 30.906
+    },
+    {
+     "kelime": "neyin",
+     "bas": 30.906,
+     "son": 31.301
+    },
+    {
+     "kelime": "404",
+     "bas": 31.301,
+     "son": 31.499
+    },
+    {
+     "kelime": "oldu?",
+     "bas": 31.499,
+     "son": 32.012
+    },
+    {
+     "kelime": "Yoruma",
+     "bas": 32.012,
+     "son": 32.605
+    },
+    {
+     "kelime": "yaz!",
+     "bas": 32.605,
+     "son": 32.921
+    }
+   ]
+  }
+ ]
+}
