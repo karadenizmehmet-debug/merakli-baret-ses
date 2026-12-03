@@ -1,0 +1,20 @@
+{
+ "baslik": "404 Evreni 2: Sinyalcan mikrodalgayla kavga ediyor",
+ "cumleler": [
+  {"metin": "Sinyalcan mikrodalgayla kavga etti!", "duygu": 0.9, "hiz": 1.12, "duraklama": 0.06},
+  {"metin": "Fırın çalışınca Wi-Fi kesildi!", "okunus": "Fırın çalışınca vayfay kesildi!", "duygu": 0.85, "hiz": 1.12, "duraklama": 0.06},
+  {"metin": "Şarjcık bağırdı: Bunu 404 yaptı!", "okunus": "Şarjcık bağırdı: Bunu dört yüz dört yaptı!", "duygu": 0.95, "hiz": 1.12, "duraklama": 0.06},
+  {"metin": "Meraklı Baret izini sürdü.", "duygu": 0.65, "hiz": 1.1, "duraklama": 0.06},
+  {"metin": "Wi-Fi ile mikrodalga aynı yolu kullanır.", "okunus": "Vayfay ile mikrodalga aynı yolu kullanır.", "duygu": 0.6, "hiz": 1.1, "duraklama": 0.05},
+  {"metin": "O yol, dar bir koridor gibi.", "duygu": 0.55, "hiz": 1.1, "duraklama": 0.05},
+  {"metin": "Fırın içeride yemeği ısıtır.", "duygu": 0.55, "hiz": 1.1, "duraklama": 0.05},
+  {"metin": "Ama biraz dalga dışarı kaçar!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06},
+  {"metin": "Koridor dolar, Sinyalcan'ın miyavı sıkışır!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06},
+  {"metin": "Yani kavga değil, trafik sıkışıklığı!", "duygu": 0.85, "hiz": 1.12, "duraklama": 0.07},
+  {"metin": "404 mü? Hayır, 404 yine suçsuz!", "okunus": "Dört yüz dört mü? Hayır, dört yüz dört yine suçsuz!", "duygu": 0.8, "hiz": 1.1, "duraklama": 0.06},
+  {"metin": "Öğretmen güldü: Fırın bitince Wi-Fi geri gelir!", "okunus": "Öğretmen güldü: Fırın bitince vayfay geri gelir!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06},
+  {"metin": "Tam o sırada Baret'in yemeği yandı.", "duygu": 0.7, "hiz": 1.12, "duraklama": 0.05},
+  {"metin": "Bu da 404 oldu!", "okunus": "Bu da dört yüz dört oldu!", "duygu": 1.0, "hiz": 1.08, "duraklama": 0.1},
+  {"metin": "Senin neyin 404 oldu? Yoruma yaz!", "okunus": "Senin neyin dört yüz dört oldu? Yoruma yaz!", "duygu": 0.8, "hiz": 1.1, "duraklama": 0.1}
+ ]
+}
