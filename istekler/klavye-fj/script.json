@@ -1,0 +1,20 @@
+{
+ "baslik": "Bu Mühendis Klavyeye Bilerek Tümsek Koydu",
+ "cumleler": [
+  {"kim": "anlatici", "metin": "Bu mühendis klavyeye bilerek tümsek koydu!", "duygu": 0.9, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "patron", "metin": "Klavyemi bozdun!", "duygu": 1.0, "hiz": 1.08, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Ama tümsek sadece iki tuşta var: F ve J.", "okunus": "Ama tümsek sadece iki tuşta var. Fe ve Je.", "duygu": 0.6, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Meraklı Baret izini sürdü.", "duygu": 0.6, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "baret", "metin": "Hızlı yazanlar klavyeye hiç bakmaz.", "duygu": 0.6, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "baret", "metin": "Peki parmaklar yerini nasıl bulur?", "duygu": 0.7, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "baret", "metin": "Sol işaret parmağı F'ye, sağdaki J'ye oturur.", "okunus": "Sol işaret parmağı Fe'ye, sağdaki Je'ye oturur.", "duygu": 0.6, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "baret", "metin": "Tümseği hissedince parmak \"evdeyim\" der.", "okunus": "Tümseği hissedince parmak, evdeyim der!", "duygu": 0.7, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "baret", "metin": "Kaldırımdaki sarı tümsekli yol gibi. Bakmadan yolu bulursun!", "duygu": 0.7, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Öteki parmaklar da yan yana dizilir.", "duygu": 0.6, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Patron gözlerini kapadı ve yazdı...", "okunus": "Patron gözlerini kapadı ve yazdı.", "duygu": 0.6, "hiz": 1.1, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Ekranda: MÜHENDİS HAKLIYMIŞ!", "okunus": "Ekranda: Mühendis haklıymış!", "duygu": 0.9, "hiz": 1.08, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Patron mosmor oldu.", "duygu": 0.7, "hiz": 1.1, "duraklama": 0.06},
+  {"kim": "baret", "metin": "Hemen klavyende F ve J'yi yokla!", "okunus": "Hemen klavyende Fe ve Je'yi yokla!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "baret", "metin": "Tümseği bulduysan abone ol!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06}
+ ]
+}
