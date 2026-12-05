@@ -1,0 +1,20 @@
+{
+ "baslik": "HASAN FC 2 – Penaltı",
+ "cumleler": [
+  {"kim": "anlatici", "metin": "PENALTI! Hasan'ın üçüncü şansı!", "okunus": "Penaltı! Hasan'ın üçüncü şansı!", "duygu": 1.0, "hiz": 1.1, "duraklama": 0.06},
+  {"kim": "ali", "metin": "Kaleci var, bu sefer kesin atar!", "duygu": 0.9, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Ama Ensar sırıttı: Ben molaya çıktım!", "okunus": "Ama Ensar sırıttı. Ben molaya çıktım!", "duygu": 0.7, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "hasan", "metin": "Eyvah... kale yine boş!", "okunus": "Eyvah! Kale yine boş!", "duygu": 0.85, "hiz": 1.05, "duraklama": 0.06},
+  {"kim": "emir", "metin": "Hemen bir kaleci bulun!", "duygu": 0.95, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Kantinci amcayı kaleye diktiler.", "duygu": 0.6, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Hasan rahatladı. Gözlerini kapadı, koştu...", "okunus": "Hasan rahatladı. Gözlerini kapadı, koştu!", "duygu": 0.6, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "kantinci", "metin": "Tostum yanıyor!", "duygu": 1.0, "hiz": 1.08, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Ve kaleyi bırakıp kaçtı!", "duygu": 0.85, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "ŞUT... GOOOL!", "okunus": "Şut! Gooool!", "duygu": 1.0, "hiz": 1.05, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Herkes Hasan'ı havaya attı!", "duygu": 0.9, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "hasan", "metin": "Kale... boş muydu?!", "okunus": "Kale boş muydu?", "duygu": 0.8, "hiz": 1.05, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Ve bayıldı.", "duygu": 0.5, "hiz": 1.08, "duraklama": 0.06},
+  {"kim": "emir", "metin": "Çözümü buldum: Hasan hiç bakmayacak!", "okunus": "Çözümü buldum! Hasan hiç bakmayacak!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Abone ol, Hasan gözünü açmasın!", "duygu": 0.75, "hiz": 1.12, "duraklama": 0.06}
+ ]
+}
