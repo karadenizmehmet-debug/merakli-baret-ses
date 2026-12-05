@@ -1,0 +1,21 @@
+{
+ "baslik": "HASAN FC 3 – Gözü Kapalı Efsane",
+ "cumleler": [
+  {"kim": "anlatici", "metin": "Gözü bağlı bu çocuk, bir haftada elli gol attı!", "duygu": 0.95, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Ortadan vurdu: GOL!", "okunus": "Ortadan vurdu. Gol!", "duygu": 0.9, "hiz": 1.1, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Rövaşata: GOL!", "okunus": "Rövaşata. Gol!", "duygu": 0.9, "hiz": 1.1, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Kafayla, kantincinin tostunun üstünden: GOL!", "okunus": "Kafayla, kantincinin tostunun üstünden. Gol!", "duygu": 0.9, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "ali", "metin": "Okul gazetesi manşet attı: Gözü Kapalı Efsane!", "okunus": "Okul gazetesi manşet attı. Gözü kapalı efsane!", "duygu": 0.9, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "hep", "metin": "HA-SAN! HA-SAN!", "okunus": "Ha san! Ha san!", "duygu": 1.0, "hiz": 1.05, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Final günü. Rakip kaleci dev gibi!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Son saniye, son şut...", "okunus": "Son saniye. Son şut!", "duygu": 0.7, "hiz": 1.05, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "GOL! 6-B şampiyon!", "okunus": "Gol! Altı Be şampiyon!", "duygu": 1.0, "hiz": 1.08, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Hasan kupayı görmek için bandı çıkardı.", "duygu": 0.6, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "emir", "metin": "Bir dakika... Bu bant şeffaf!", "okunus": "Bir dakika! Bu bant şeffaf!", "duygu": 0.9, "hiz": 1.1, "duraklama": 0.06},
+  {"kim": "ensar", "metin": "Yani Hasan her şeyi görüyormuş!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "emir", "metin": "Sorun gözde değil, kafadaymış!", "duygu": 0.8, "hiz": 1.12, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Hasan gözleri açık şut çekti... GOL!", "okunus": "Hasan gözleri açık şut çekti. Gol!", "duygu": 0.95, "hiz": 1.1, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Artık gerçekten efsane!", "duygu": 0.9, "hiz": 1.1, "duraklama": 0.06},
+  {"kim": "anlatici", "metin": "Abone ol, Hasan'ın imzası sende olsun!", "duygu": 0.75, "hiz": 1.12, "duraklama": 0.06}
+ ]
+}
