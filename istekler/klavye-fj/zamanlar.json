@@ -1,0 +1,515 @@
+{
+ "sure": 33.478,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Bu mühendis klavyeye bilerek tümsek koydu!",
+   "bas": 0.0,
+   "son": 3.443,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 0.0,
+     "son": 0.236
+    },
+    {
+     "kelime": "mühendis",
+     "bas": 0.236,
+     "son": 0.943
+    },
+    {
+     "kelime": "klavyeye",
+     "bas": 0.943,
+     "son": 1.651
+    },
+    {
+     "kelime": "bilerek",
+     "bas": 1.651,
+     "son": 2.359
+    },
+    {
+     "kelime": "tümsek",
+     "bas": 2.359,
+     "son": 2.83
+    },
+    {
+     "kelime": "koydu!",
+     "bas": 2.83,
+     "son": 3.444
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Klavyemi bozdun!",
+   "bas": 3.503,
+   "son": 4.507,
+   "kelimeler": [
+    {
+     "kelime": "Klavyemi",
+     "bas": 3.503,
+     "son": 4.041
+    },
+    {
+     "kelime": "bozdun!",
+     "bas": 4.041,
+     "son": 4.507
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Ama tümsek sadece iki tuşta var: F ve J.",
+   "bas": 4.567,
+   "son": 7.378,
+   "kelimeler": [
+    {
+     "kelime": "Ama",
+     "bas": 4.567,
+     "son": 4.914
+    },
+    {
+     "kelime": "tümsek",
+     "bas": 4.914,
+     "son": 5.261
+    },
+    {
+     "kelime": "sadece",
+     "bas": 5.261,
+     "son": 5.782
+    },
+    {
+     "kelime": "iki",
+     "bas": 5.782,
+     "son": 6.129
+    },
+    {
+     "kelime": "tuşta",
+     "bas": 6.129,
+     "son": 6.476
+    },
+    {
+     "kelime": "var:",
+     "bas": 6.476,
+     "son": 6.753
+    },
+    {
+     "kelime": "F",
+     "bas": 6.753,
+     "son": 6.927
+    },
+    {
+     "kelime": "ve",
+     "bas": 6.927,
+     "son": 7.1
+    },
+    {
+     "kelime": "J.",
+     "bas": 7.1,
+     "son": 7.378
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Meraklı Baret izini sürdü.",
+   "bas": 7.438,
+   "son": 8.894,
+   "kelimeler": [
+    {
+     "kelime": "Meraklı",
+     "bas": 7.438,
+     "son": 7.85
+    },
+    {
+     "kelime": "Baret",
+     "bas": 7.85,
+     "son": 8.125
+    },
+    {
+     "kelime": "izini",
+     "bas": 8.125,
+     "son": 8.537
+    },
+    {
+     "kelime": "sürdü.",
+     "bas": 8.537,
+     "son": 8.894
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Hızlı yazanlar klavyeye hiç bakmaz.",
+   "bas": 8.954,
+   "son": 10.926,
+   "kelimeler": [
+    {
+     "kelime": "Hızlı",
+     "bas": 8.954,
+     "son": 9.294
+    },
+    {
+     "kelime": "yazanlar",
+     "bas": 9.294,
+     "son": 9.804
+    },
+    {
+     "kelime": "klavyeye",
+     "bas": 9.804,
+     "son": 10.314
+    },
+    {
+     "kelime": "hiç",
+     "bas": 10.314,
+     "son": 10.484
+    },
+    {
+     "kelime": "bakmaz.",
+     "bas": 10.484,
+     "son": 10.926
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Peki parmaklar yerini nasıl bulur?",
+   "bas": 10.986,
+   "son": 13.091,
+   "kelimeler": [
+    {
+     "kelime": "Peki",
+     "bas": 10.986,
+     "son": 11.32
+    },
+    {
+     "kelime": "parmaklar",
+     "bas": 11.32,
+     "son": 11.822
+    },
+    {
+     "kelime": "yerini",
+     "bas": 11.822,
+     "son": 12.323
+    },
+    {
+     "kelime": "nasıl",
+     "bas": 12.323,
+     "son": 12.657
+    },
+    {
+     "kelime": "bulur?",
+     "bas": 12.657,
+     "son": 13.091
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Sol işaret parmağı F'ye, sağdaki J'ye oturur.",
+   "bas": 13.151,
+   "son": 16.134,
+   "kelimeler": [
+    {
+     "kelime": "Sol",
+     "bas": 13.151,
+     "son": 13.335
+    },
+    {
+     "kelime": "işaret",
+     "bas": 13.335,
+     "son": 13.888
+    },
+    {
+     "kelime": "parmağı",
+     "bas": 13.888,
+     "son": 14.44
+    },
+    {
+     "kelime": "F'ye,",
+     "bas": 14.44,
+     "son": 14.734
+    },
+    {
+     "kelime": "sağdaki",
+     "bas": 14.734,
+     "son": 15.287
+    },
+    {
+     "kelime": "J'ye",
+     "bas": 15.287,
+     "son": 15.471
+    },
+    {
+     "kelime": "oturur.",
+     "bas": 15.471,
+     "son": 16.134
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Tümseği hissedince parmak \"evdeyim\" der.",
+   "bas": 16.194,
+   "son": 18.358,
+   "kelimeler": [
+    {
+     "kelime": "Tümseği",
+     "bas": 16.194,
+     "son": 16.671
+    },
+    {
+     "kelime": "hissedince",
+     "bas": 16.671,
+     "son": 17.307
+    },
+    {
+     "kelime": "parmak",
+     "bas": 17.307,
+     "son": 17.626
+    },
+    {
+     "kelime": "\"evdeyim\"",
+     "bas": 17.626,
+     "son": 18.103
+    },
+    {
+     "kelime": "der.",
+     "bas": 18.103,
+     "son": 18.358
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Kaldırımdaki sarı tümsekli yol gibi. Bakmadan yolu bulursun!",
+   "bas": 18.418,
+   "son": 21.758,
+   "kelimeler": [
+    {
+     "kelime": "Kaldırımdaki",
+     "bas": 18.418,
+     "son": 19.17
+    },
+    {
+     "kelime": "sarı",
+     "bas": 19.17,
+     "son": 19.471
+    },
+    {
+     "kelime": "tümsekli",
+     "bas": 19.471,
+     "son": 19.922
+    },
+    {
+     "kelime": "yol",
+     "bas": 19.922,
+     "son": 20.073
+    },
+    {
+     "kelime": "gibi.",
+     "bas": 20.073,
+     "son": 20.464
+    },
+    {
+     "kelime": "Bakmadan",
+     "bas": 20.464,
+     "son": 20.915
+    },
+    {
+     "kelime": "yolu",
+     "bas": 20.915,
+     "son": 21.216
+    },
+    {
+     "kelime": "bulursun!",
+     "bas": 21.216,
+     "son": 21.758
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Öteki parmaklar da yan yana dizilir.",
+   "bas": 21.818,
+   "son": 23.698,
+   "kelimeler": [
+    {
+     "kelime": "Öteki",
+     "bas": 21.818,
+     "son": 22.233
+    },
+    {
+     "kelime": "parmaklar",
+     "bas": 22.233,
+     "son": 22.648
+    },
+    {
+     "kelime": "da",
+     "bas": 22.648,
+     "son": 22.786
+    },
+    {
+     "kelime": "yan",
+     "bas": 22.786,
+     "son": 22.924
+    },
+    {
+     "kelime": "yana",
+     "bas": 22.924,
+     "son": 23.2
+    },
+    {
+     "kelime": "dizilir.",
+     "bas": 23.2,
+     "son": 23.698
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Patron gözlerini kapadı ve yazdı...",
+   "bas": 23.758,
+   "son": 25.722,
+   "kelimeler": [
+    {
+     "kelime": "Patron",
+     "bas": 23.758,
+     "son": 24.07
+    },
+    {
+     "kelime": "gözlerini",
+     "bas": 24.07,
+     "son": 24.693
+    },
+    {
+     "kelime": "kapadı",
+     "bas": 24.693,
+     "son": 25.161
+    },
+    {
+     "kelime": "ve",
+     "bas": 25.161,
+     "son": 25.316
+    },
+    {
+     "kelime": "yazdı...",
+     "bas": 25.316,
+     "son": 25.722
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Ekranda: MÜHENDİS HAKLIYMIŞ!",
+   "bas": 25.782,
+   "son": 27.53,
+   "kelimeler": [
+    {
+     "kelime": "Ekranda:",
+     "bas": 25.782,
+     "son": 26.399
+    },
+    {
+     "kelime": "MÜHENDİS",
+     "bas": 26.399,
+     "son": 26.913
+    },
+    {
+     "kelime": "HAKLIYMIŞ!",
+     "bas": 26.913,
+     "son": 27.53
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Patron mosmor oldu.",
+   "bas": 27.59,
+   "son": 28.692,
+   "kelimeler": [
+    {
+     "kelime": "Patron",
+     "bas": 27.59,
+     "son": 27.924
+    },
+    {
+     "kelime": "mosmor",
+     "bas": 27.924,
+     "son": 28.258
+    },
+    {
+     "kelime": "oldu.",
+     "bas": 28.258,
+     "son": 28.692
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Hemen klavyende F ve J'yi yokla!",
+   "bas": 28.752,
+   "son": 30.923,
+   "kelimeler": [
+    {
+     "kelime": "Hemen",
+     "bas": 28.752,
+     "son": 29.162
+    },
+    {
+     "kelime": "klavyende",
+     "bas": 29.162,
+     "son": 29.776
+    },
+    {
+     "kelime": "F",
+     "bas": 29.776,
+     "son": 29.981
+    },
+    {
+     "kelime": "ve",
+     "bas": 29.981,
+     "son": 30.186
+    },
+    {
+     "kelime": "J'yi",
+     "bas": 30.186,
+     "son": 30.391
+    },
+    {
+     "kelime": "yokla!",
+     "bas": 30.391,
+     "son": 30.923
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Tümseği bulduysan abone ol!",
+   "bas": 30.983,
+   "son": 33.418,
+   "kelimeler": [
+    {
+     "kelime": "Tümseği",
+     "bas": 30.983,
+     "son": 31.672
+    },
+    {
+     "kelime": "bulduysan",
+     "bas": 31.672,
+     "son": 32.362
+    },
+    {
+     "kelime": "abone",
+     "bas": 32.362,
+     "son": 33.051
+    },
+    {
+     "kelime": "ol!",
+     "bas": 33.051,
+     "son": 33.418
+    }
+   ]
+  }
+ ]
+}
