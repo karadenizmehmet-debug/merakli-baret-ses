@@ -1,0 +1,425 @@
+{
+ "sure": 27.764,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "PENALTI! Hasan'ın üçüncü şansı!",
+   "bas": 0.0,
+   "son": 1.791,
+   "kelimeler": [
+    {
+     "kelime": "PENALTI!",
+     "bas": 0.0,
+     "son": 0.528
+    },
+    {
+     "kelime": "Hasan'ın",
+     "bas": 0.528,
+     "son": 0.969
+    },
+    {
+     "kelime": "üçüncü",
+     "bas": 0.969,
+     "son": 1.409
+    },
+    {
+     "kelime": "şansı!",
+     "bas": 1.409,
+     "son": 1.791
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Kaleci var, bu sefer kesin atar!",
+   "bas": 1.851,
+   "son": 3.856,
+   "kelimeler": [
+    {
+     "kelime": "Kaleci",
+     "bas": 1.851,
+     "son": 2.344
+    },
+    {
+     "kelime": "var,",
+     "bas": 2.344,
+     "son": 2.607
+    },
+    {
+     "kelime": "bu",
+     "bas": 2.607,
+     "son": 2.771
+    },
+    {
+     "kelime": "sefer",
+     "bas": 2.771,
+     "son": 3.1
+    },
+    {
+     "kelime": "kesin",
+     "bas": 3.1,
+     "son": 3.428
+    },
+    {
+     "kelime": "atar!",
+     "bas": 3.428,
+     "son": 3.856
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Ama Ensar sırıttı: Ben molaya çıktım!",
+   "bas": 3.916,
+   "son": 7.304,
+   "kelimeler": [
+    {
+     "kelime": "Ama",
+     "bas": 3.916,
+     "son": 4.393
+    },
+    {
+     "kelime": "Ensar",
+     "bas": 4.393,
+     "son": 4.87
+    },
+    {
+     "kelime": "sırıttı:",
+     "bas": 4.87,
+     "son": 5.729
+    },
+    {
+     "kelime": "Ben",
+     "bas": 5.729,
+     "son": 5.968
+    },
+    {
+     "kelime": "molaya",
+     "bas": 5.968,
+     "son": 6.683
+    },
+    {
+     "kelime": "çıktım!",
+     "bas": 6.683,
+     "son": 7.304
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Eyvah... kale yine boş!",
+   "bas": 7.364,
+   "son": 9.348,
+   "kelimeler": [
+    {
+     "kelime": "Eyvah...",
+     "bas": 7.364,
+     "son": 7.993
+    },
+    {
+     "kelime": "kale",
+     "bas": 7.993,
+     "son": 8.477
+    },
+    {
+     "kelime": "yine",
+     "bas": 8.477,
+     "son": 8.961
+    },
+    {
+     "kelime": "boş!",
+     "bas": 8.961,
+     "son": 9.348
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Hemen bir kaleci bulun!",
+   "bas": 9.408,
+   "son": 10.402,
+   "kelimeler": [
+    {
+     "kelime": "Hemen",
+     "bas": 9.408,
+     "son": 9.639
+    },
+    {
+     "kelime": "bir",
+     "bas": 9.639,
+     "son": 9.755
+    },
+    {
+     "kelime": "kaleci",
+     "bas": 9.755,
+     "son": 10.102
+    },
+    {
+     "kelime": "bulun!",
+     "bas": 10.102,
+     "son": 10.402
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Kantinci amcayı kaleye diktiler.",
+   "bas": 10.462,
+   "son": 12.067,
+   "kelimeler": [
+    {
+     "kelime": "Kantinci",
+     "bas": 10.462,
+     "son": 10.844
+    },
+    {
+     "kelime": "amcayı",
+     "bas": 10.844,
+     "son": 11.226
+    },
+    {
+     "kelime": "kaleye",
+     "bas": 11.226,
+     "son": 11.608
+    },
+    {
+     "kelime": "diktiler.",
+     "bas": 11.608,
+     "son": 12.066
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Hasan rahatladı. Gözlerini kapadı, koştu...",
+   "bas": 12.127,
+   "son": 14.82,
+   "kelimeler": [
+    {
+     "kelime": "Hasan",
+     "bas": 12.127,
+     "son": 12.447
+    },
+    {
+     "kelime": "rahatladı.",
+     "bas": 12.447,
+     "son": 13.185
+    },
+    {
+     "kelime": "Gözlerini",
+     "bas": 13.185,
+     "son": 13.826
+    },
+    {
+     "kelime": "kapadı,",
+     "bas": 13.826,
+     "son": 14.403
+    },
+    {
+     "kelime": "koştu...",
+     "bas": 14.403,
+     "son": 14.82
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Tostum yanıyor!",
+   "bas": 14.88,
+   "son": 17.575,
+   "kelimeler": [
+    {
+     "kelime": "Tostum",
+     "bas": 14.88,
+     "son": 15.842
+    },
+    {
+     "kelime": "yanıyor!",
+     "bas": 15.842,
+     "son": 17.575
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Ve kaleyi bırakıp kaçtı!",
+   "bas": 17.635,
+   "son": 18.927,
+   "kelimeler": [
+    {
+     "kelime": "Ve",
+     "bas": 17.635,
+     "son": 17.769
+    },
+    {
+     "kelime": "kaleyi",
+     "bas": 17.769,
+     "son": 18.173
+    },
+    {
+     "kelime": "bırakıp",
+     "bas": 18.173,
+     "son": 18.577
+    },
+    {
+     "kelime": "kaçtı!",
+     "bas": 18.577,
+     "son": 18.927
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "ŞUT... GOOOL!",
+   "bas": 18.987,
+   "son": 20.2,
+   "kelimeler": [
+    {
+     "kelime": "ŞUT...",
+     "bas": 18.987,
+     "son": 19.36
+    },
+    {
+     "kelime": "GOOOL!",
+     "bas": 19.36,
+     "son": 20.2
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Herkes Hasan'ı havaya attı!",
+   "bas": 20.26,
+   "son": 21.704,
+   "kelimeler": [
+    {
+     "kelime": "Herkes",
+     "bas": 20.26,
+     "son": 20.532
+    },
+    {
+     "kelime": "Hasan'ı",
+     "bas": 20.532,
+     "son": 20.941
+    },
+    {
+     "kelime": "havaya",
+     "bas": 20.941,
+     "son": 21.35
+    },
+    {
+     "kelime": "attı!",
+     "bas": 21.35,
+     "son": 21.704
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Kale... boş muydu?!",
+   "bas": 21.764,
+   "son": 22.656,
+   "kelimeler": [
+    {
+     "kelime": "Kale...",
+     "bas": 21.764,
+     "son": 22.138
+    },
+    {
+     "kelime": "boş",
+     "bas": 22.138,
+     "son": 22.282
+    },
+    {
+     "kelime": "muydu?!",
+     "bas": 22.282,
+     "son": 22.656
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Ve bayıldı.",
+   "bas": 22.716,
+   "son": 23.339,
+   "kelimeler": [
+    {
+     "kelime": "Ve",
+     "bas": 22.716,
+     "son": 22.852
+    },
+    {
+     "kelime": "bayıldı.",
+     "bas": 22.852,
+     "son": 23.339
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Çözümü buldum: Hasan hiç bakmayacak!",
+   "bas": 23.399,
+   "son": 25.421,
+   "kelimeler": [
+    {
+     "kelime": "Çözümü",
+     "bas": 23.399,
+     "son": 23.859
+    },
+    {
+     "kelime": "buldum:",
+     "bas": 23.859,
+     "son": 24.257
+    },
+    {
+     "kelime": "Hasan",
+     "bas": 24.257,
+     "son": 24.564
+    },
+    {
+     "kelime": "hiç",
+     "bas": 24.564,
+     "son": 24.717
+    },
+    {
+     "kelime": "bakmayacak!",
+     "bas": 24.717,
+     "son": 25.421
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Abone ol, Hasan gözünü açmasın!",
+   "bas": 25.481,
+   "son": 27.704,
+   "kelimeler": [
+    {
+     "kelime": "Abone",
+     "bas": 25.481,
+     "son": 25.986
+    },
+    {
+     "kelime": "ol,",
+     "bas": 25.986,
+     "son": 26.256
+    },
+    {
+     "kelime": "Hasan",
+     "bas": 26.256,
+     "son": 26.592
+    },
+    {
+     "kelime": "gözünü",
+     "bas": 26.592,
+     "son": 27.097
+    },
+    {
+     "kelime": "açmasın!",
+     "bas": 27.097,
+     "son": 27.704
+    }
+   ]
+  }
+ ]
+}
