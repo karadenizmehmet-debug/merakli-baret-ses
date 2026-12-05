@@ -1,0 +1,513 @@
+{
+ "sure": 33.808,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Gözü bağlı bu çocuk, bir haftada elli gol attı!",
+   "bas": 0.0,
+   "son": 2.442,
+   "kelimeler": [
+    {
+     "kelime": "Gözü",
+     "bas": 0.0,
+     "son": 0.284
+    },
+    {
+     "kelime": "bağlı",
+     "bas": 0.284,
+     "son": 0.568
+    },
+    {
+     "kelime": "bu",
+     "bas": 0.568,
+     "son": 0.71
+    },
+    {
+     "kelime": "çocuk,",
+     "bas": 0.71,
+     "son": 1.079
+    },
+    {
+     "kelime": "bir",
+     "bas": 1.079,
+     "son": 1.221
+    },
+    {
+     "kelime": "haftada",
+     "bas": 1.221,
+     "son": 1.647
+    },
+    {
+     "kelime": "elli",
+     "bas": 1.647,
+     "son": 1.931
+    },
+    {
+     "kelime": "gol",
+     "bas": 1.931,
+     "son": 2.073
+    },
+    {
+     "kelime": "attı!",
+     "bas": 2.073,
+     "son": 2.442
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Ortadan vurdu: GOL!",
+   "bas": 2.502,
+   "son": 4.09,
+   "kelimeler": [
+    {
+     "kelime": "Ortadan",
+     "bas": 2.502,
+     "son": 3.164
+    },
+    {
+     "kelime": "vurdu:",
+     "bas": 3.164,
+     "son": 3.737
+    },
+    {
+     "kelime": "GOL!",
+     "bas": 3.737,
+     "son": 4.09
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Rövaşata: GOL!",
+   "bas": 4.15,
+   "son": 5.608,
+   "kelimeler": [
+    {
+     "kelime": "Rövaşata:",
+     "bas": 4.15,
+     "son": 5.232
+    },
+    {
+     "kelime": "GOL!",
+     "bas": 5.232,
+     "son": 5.608
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Kafayla, kantincinin tostunun üstünden: GOL!",
+   "bas": 5.668,
+   "son": 8.638,
+   "kelimeler": [
+    {
+     "kelime": "Kafayla,",
+     "bas": 5.668,
+     "son": 6.345
+    },
+    {
+     "kelime": "kantincinin",
+     "bas": 6.345,
+     "son": 7.097
+    },
+    {
+     "kelime": "tostunun",
+     "bas": 7.097,
+     "son": 7.661
+    },
+    {
+     "kelime": "üstünden:",
+     "bas": 7.661,
+     "son": 8.337
+    },
+    {
+     "kelime": "GOL!",
+     "bas": 8.337,
+     "son": 8.638
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Okul gazetesi manşet attı: Gözü Kapalı Efsane!",
+   "bas": 8.698,
+   "son": 11.72,
+   "kelimeler": [
+    {
+     "kelime": "Okul",
+     "bas": 8.698,
+     "son": 9.013
+    },
+    {
+     "kelime": "gazetesi",
+     "bas": 9.013,
+     "son": 9.642
+    },
+    {
+     "kelime": "manşet",
+     "bas": 9.642,
+     "son": 9.957
+    },
+    {
+     "kelime": "attı:",
+     "bas": 9.957,
+     "son": 10.366
+    },
+    {
+     "kelime": "Gözü",
+     "bas": 10.366,
+     "son": 10.681
+    },
+    {
+     "kelime": "Kapalı",
+     "bas": 10.681,
+     "son": 11.153
+    },
+    {
+     "kelime": "Efsane!",
+     "bas": 11.153,
+     "son": 11.72
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "HA-SAN! HA-SAN!",
+   "bas": 11.78,
+   "son": 13.029,
+   "kelimeler": [
+    {
+     "kelime": "HA-SAN!",
+     "bas": 11.78,
+     "son": 12.404
+    },
+    {
+     "kelime": "HA-SAN!",
+     "bas": 12.404,
+     "son": 13.029
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Final günü. Rakip kaleci dev gibi!",
+   "bas": 13.089,
+   "son": 15.226,
+   "kelimeler": [
+    {
+     "kelime": "Final",
+     "bas": 13.089,
+     "son": 13.412
+    },
+    {
+     "kelime": "günü.",
+     "bas": 13.412,
+     "son": 13.833
+    },
+    {
+     "kelime": "Rakip",
+     "bas": 13.833,
+     "son": 14.157
+    },
+    {
+     "kelime": "kaleci",
+     "bas": 14.157,
+     "son": 14.643
+    },
+    {
+     "kelime": "dev",
+     "bas": 14.643,
+     "son": 14.805
+    },
+    {
+     "kelime": "gibi!",
+     "bas": 14.805,
+     "son": 15.226
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Son saniye, son şut...",
+   "bas": 15.286,
+   "son": 16.612,
+   "kelimeler": [
+    {
+     "kelime": "Son",
+     "bas": 15.286,
+     "son": 15.47
+    },
+    {
+     "kelime": "saniye,",
+     "bas": 15.47,
+     "son": 16.133
+    },
+    {
+     "kelime": "son",
+     "bas": 16.133,
+     "son": 16.317
+    },
+    {
+     "kelime": "şut...",
+     "bas": 16.317,
+     "son": 16.612
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "GOL! 6-B şampiyon!",
+   "bas": 16.672,
+   "son": 18.073,
+   "kelimeler": [
+    {
+     "kelime": "GOL!",
+     "bas": 16.672,
+     "son": 17.033
+    },
+    {
+     "kelime": "6-B",
+     "bas": 17.033,
+     "son": 17.259
+    },
+    {
+     "kelime": "şampiyon!",
+     "bas": 17.259,
+     "son": 18.073
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Hasan kupayı görmek için bandı çıkardı.",
+   "bas": 18.133,
+   "son": 20.158,
+   "kelimeler": [
+    {
+     "kelime": "Hasan",
+     "bas": 18.133,
+     "son": 18.41
+    },
+    {
+     "kelime": "kupayı",
+     "bas": 18.41,
+     "son": 18.826
+    },
+    {
+     "kelime": "görmek",
+     "bas": 18.826,
+     "son": 19.104
+    },
+    {
+     "kelime": "için",
+     "bas": 19.104,
+     "son": 19.381
+    },
+    {
+     "kelime": "bandı",
+     "bas": 19.381,
+     "son": 19.659
+    },
+    {
+     "kelime": "çıkardı.",
+     "bas": 19.659,
+     "son": 20.158
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Bir dakika... Bu bant şeffaf!",
+   "bas": 20.218,
+   "son": 22.092,
+   "kelimeler": [
+    {
+     "kelime": "Bir",
+     "bas": 20.218,
+     "son": 20.422
+    },
+    {
+     "kelime": "dakika...",
+     "bas": 20.422,
+     "son": 21.155
+    },
+    {
+     "kelime": "Bu",
+     "bas": 21.155,
+     "son": 21.358
+    },
+    {
+     "kelime": "bant",
+     "bas": 21.358,
+     "son": 21.562
+    },
+    {
+     "kelime": "şeffaf!",
+     "bas": 21.562,
+     "son": 22.092
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Yani Hasan her şeyi görüyormuş!",
+   "bas": 22.152,
+   "son": 24.127,
+   "kelimeler": [
+    {
+     "kelime": "Yani",
+     "bas": 22.152,
+     "son": 22.492
+    },
+    {
+     "kelime": "Hasan",
+     "bas": 22.492,
+     "son": 22.833
+    },
+    {
+     "kelime": "her",
+     "bas": 22.833,
+     "son": 23.003
+    },
+    {
+     "kelime": "şeyi",
+     "bas": 23.003,
+     "son": 23.344
+    },
+    {
+     "kelime": "görüyormuş!",
+     "bas": 23.344,
+     "son": 24.127
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Sorun gözde değil, kafadaymış!",
+   "bas": 24.187,
+   "son": 25.755,
+   "kelimeler": [
+    {
+     "kelime": "Sorun",
+     "bas": 24.187,
+     "son": 24.467
+    },
+    {
+     "kelime": "gözde",
+     "bas": 24.467,
+     "son": 24.747
+    },
+    {
+     "kelime": "değil,",
+     "bas": 24.747,
+     "son": 25.111
+    },
+    {
+     "kelime": "kafadaymış!",
+     "bas": 25.111,
+     "son": 25.755
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Hasan gözleri açık şut çekti... GOL!",
+   "bas": 25.815,
+   "son": 28.229,
+   "kelimeler": [
+    {
+     "kelime": "Hasan",
+     "bas": 25.815,
+     "son": 26.211
+    },
+    {
+     "kelime": "gözleri",
+     "bas": 26.211,
+     "son": 26.804
+    },
+    {
+     "kelime": "açık",
+     "bas": 26.804,
+     "son": 27.2
+    },
+    {
+     "kelime": "şut",
+     "bas": 27.2,
+     "son": 27.398
+    },
+    {
+     "kelime": "çekti...",
+     "bas": 27.398,
+     "son": 27.912
+    },
+    {
+     "kelime": "GOL!",
+     "bas": 27.912,
+     "son": 28.229
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Artık gerçekten efsane!",
+   "bas": 28.289,
+   "son": 31.41,
+   "kelimeler": [
+    {
+     "kelime": "Artık",
+     "bas": 28.289,
+     "son": 29.015
+    },
+    {
+     "kelime": "gerçekten",
+     "bas": 29.015,
+     "son": 30.104
+    },
+    {
+     "kelime": "efsane!",
+     "bas": 30.104,
+     "son": 31.411
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Abone ol, Hasan'ın imzası sende olsun!",
+   "bas": 31.47,
+   "son": 33.748,
+   "kelimeler": [
+    {
+     "kelime": "Abone",
+     "bas": 31.47,
+     "son": 31.92
+    },
+    {
+     "kelime": "ol,",
+     "bas": 31.92,
+     "son": 32.16
+    },
+    {
+     "kelime": "Hasan'ın",
+     "bas": 32.16,
+     "son": 32.609
+    },
+    {
+     "kelime": "imzası",
+     "bas": 32.609,
+     "son": 33.059
+    },
+    {
+     "kelime": "sende",
+     "bas": 33.059,
+     "son": 33.358
+    },
+    {
+     "kelime": "olsun!",
+     "bas": 33.358,
+     "son": 33.748
+    }
+   ]
+  }
+ ]
+}
