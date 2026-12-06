@@ -1,0 +1,140 @@
+{
+ "baslik": "Ders Rotası · Güneş ve Ay Tutulması",
+ "cumleler": [
+  {
+   "metin": "Bazen gündüz ortalık birden kararır, bazen de dolunay kızıla boyanır.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bunlar tutulma olaylarıdır.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Hepsi Güneş, Dünya ve Ay'ın sıralanmasıyla ilgilidir.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Güneş ışık kaynağıdır.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dünya ve Ay ise ışık kaynağı değildir; Güneş'ten gelen ışığı yansıtırlar ve arkalarında bir gölge oluşur.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Ay, Güneş ile Dünya'nın arasına girer.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Ay'ın gölgesi Dünya'ya düşer ve Güneş Dünya'dan bakınca kısmen ya da tamamen görünmez olur.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Sıralama: Güneş – Ay – Dünya.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Sıralama: Güneş, Ay, Dünya."
+  },
+  {
+   "metin": "Dünya'dan bakan biri Güneş'in önünden kara bir diskin geçtiğini görür.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Gündüz kısa bir süre kararır.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Güneş tutulmasına asla çıplak gözle bakılmaz; özel gözlük gerekir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dünya, Güneş ile Ay'ın arasına girer.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dünya'nın gölgesi Ay'ın üzerine düşer.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Ay kaybolmaz; bakır kırmızısı bir renge bürünür.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Sıralama: Güneş – Dünya – Ay.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Sıralama: Güneş, Dünya, Ay."
+  },
+  {
+   "metin": "Güneş tutulması yeni ay evresinde ve gündüz; Ay tutulması dolunay evresinde ve gece olur.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Arada kalan cisim, gölgeyi oluşturan cisimdir.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dikkat! Her yeni ayda Güneş tutulması, her dolunayda Ay tutulması olmaz.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çünkü Ay'ın yörüngesi biraz eğiktir; üçünün tam aynı hizaya gelmesi gerekir.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  }
+ ]
+}

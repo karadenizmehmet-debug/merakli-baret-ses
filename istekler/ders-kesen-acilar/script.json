@@ -1,0 +1,143 @@
+{
+ "baslik": "Ders Rotası · Paraleller ve Kesen",
+ "cumleler": [
+  {
+   "metin": "Demir yolu rayları gibi hiç kesişmeyen doğrulara paralel doğrular denir.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Onları kesen doğruya kesen denir.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Kesen, iki kesişme noktasında toplam sekiz açı oluşturur.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Kesen 60° ile geçerse sekiz açının hepsi ya 60° ya da 120° olur.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Kesen 60 derece ile geçerse sekiz açının hepsi ya 60 derece ya da 120 derece olur."
+  },
+  {
+   "metin": "Dar görünenler birbirine, geniş görünenler birbirine eşittir.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "60 + 120 = 180.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "altmış artı yüz yirmi, yüz seksen eder."
+  },
+  {
+   "metin": "Yöndeş açılar kesenin aynı tarafında, iki köşede aynı konumdadır.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Üstteki köşeyi aşağı kaydırsan üst üste gelirler: eşittirler.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "İç ters açılar iki paralelin arasında ve kesenin farklı taraflarındadır.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Z harfinin köşeleri gibi: eşittirler.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dış ters açılar iki paralelin dışında ve kesenin farklı taraflarındadır.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Onlar da eşittir.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Aynı köşede bir doğru üzerinde yan yana duran iki açının toplamı 180°'dir.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Aynı köşede bir doğru üzerinde yan yana duran iki açının toplamı 180 derecedir."
+  },
+  {
+   "metin": "Bunlara komşu bütünler açılar denir.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "d₁ // d₂ ve bir açı 72° ise öbür açıları bul.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "de bir ile de iki paralel ve bir açı 72 derece ise öbür açıları bul."
+  },
+  {
+   "metin": "Ona eş olanlar 72°, yanındakiler 180 − 72 = 108°.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Ona eş olanlar 72 derece, yanındakiler yüz seksen eksi yetmiş iki, yüz sekiz derece."
+  },
+  {
+   "metin": "Tek bir açı bilmek hepsini bulmaya yeter!",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dikkat! Bu eşitlikler yalnızca doğrular paralel olduğunda geçerlidir.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Doğrular paralel değilse yöndeş açılar eşit olmaz.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  }
+ ]
+}

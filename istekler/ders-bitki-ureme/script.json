@@ -1,0 +1,132 @@
+{
+ "baslik": "Ders Rotası · Çiçekten Meyveye",
+ "cumleler": [
+  {
+   "metin": "Elma, kiraz, fasulye gibi çiçekli bitkiler tohumla, yani eşeyli ürer.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bu yolculuk çiçekte başlar ve meyveyle tohumda biter.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Erkek organın başçığında çiçek tozları üretilir.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dişi organ; tepecik, dişicik borusu ve yumurtalıktan oluşur.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yumurtalıkta yumurta hücresi bulunur.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çiçek tozunun erkek organdan dişi organın tepeciğine taşınmasına tozlaşma denir.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tozları arı, kelebek, rüzgâr, su ya da insan taşıyabilir.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tepeciğe konan çiçek tozu, dişicik borusundan aşağı inerek yumurtalığa ulaşır.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Erkek üreme hücresi yumurta hücresiyle birleşir: buna döllenme denir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Döllenmeden sonra taç yapraklar dökülür.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yumurtalık büyüyerek meyveye, içindeki yumurta da tohuma dönüşür.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dikkat! Tozlaşma taşınmadır, döllenme birleşmedir.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Önce tozlaşma olur, sonra döllenme.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Meyveyi yumurtalık oluşturur, tohumu değil.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tohum uygun koşullarda çimlenir: su, uygun sıcaklık ve oksijen gerekir.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çimlenme için ışık gerekmez; ama fide büyürken ışığa ihtiyaç duyar.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çiçek → tozlaşma → döllenme → meyve ve tohum → çimlenme → yeni bitki.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Çiçek, tozlaşma, döllenme, meyve ve tohum, çimlenme, yeni bitki."
+  },
+  {
+   "metin": "Tohumla üreme eşeylidir.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  }
+ ]
+}

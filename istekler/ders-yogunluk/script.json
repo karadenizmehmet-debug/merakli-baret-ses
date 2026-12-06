@@ -1,0 +1,193 @@
+{
+ "baslik": "Ders Rotası · Yoğunluk",
+ "cumleler": [
+  {
+   "metin": "Bir kilo pamuk mu ağırdır, bir kilo demir mi?",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "İkisi de 1 kg!",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "İkisi de 1 kilogram!"
+  },
+  {
+   "metin": "Ama pamuk koca bir çuval doldurur, demir avucuna sığar.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Aradaki fark yoğunluktur.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Aynı büyüklükteki iki kutu düşün.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Birinde tanecikler seyrek, diğerinde sıkışık.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Birim hacimdeki madde miktarına yoğunluk denir.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Sıkışık olan daha yoğundur.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yoğunluk, kütlenin hacme bölünmesiyle bulunur: d = m ÷ V.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Yoğunluk, kütlenin hacme bölünmesiyle bulunur: de eşittir me bölü ve."
+  },
+  {
+   "metin": "Birimi g/cm³'tür. Örnek: 54 g kütleli, 20 cm³ hacimli maddenin yoğunluğu 54 ÷ 20 = 2,7 g/cm³.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Birimi gram bölü santimetreküptür. Örnek: 54 gram kütleli, 20 santimetreküp hacimli maddenin yoğunluğu 54 bölü 20, 2,7 gram bölü santimetreküp."
+  },
+  {
+   "metin": "Bir demir parçasını büyütsek kütle de hacim de aynı oranda artar.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yoğunluk değişmez: hep 7,9 g/cm³.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Yoğunluk değişmez: hep 7,9 gram bölü santimetreküp."
+  },
+  {
+   "metin": "Bu yüzden yoğunluk maddeyi tanıtan ayırt edici bir özelliktir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bir cisim sudan daha az yoğunsa yüzer, sudan daha yoğunsa batar.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Kocaman bir kütük yüzer ama küçücük bir çivi batar; çünkü önemli olan kütle değil, yoğunluktur.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çoğu madde donunca büzülür.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Su ise donunca genleşir; tanecikleri aralıklı bir düzen kurar.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Kütle aynı, hacim büyük → buzun yoğunluğu (0,92) sudan (1) küçüktür.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Kütle aynı, hacim büyük, bu yüzden buzun yoğunluğu, sıfır virgül doksan iki, suyunkinden, yani birden küçüktür."
+  },
+  {
+   "metin": "Bu yüzden buz yüzer.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bu özellik canlılar için hayati önem taşır.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Göller kışın üstten donar; yüzeydeki buz alttaki suyu bir yorgan gibi örter.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dipteki su donmaz, balıklar yaşamaya devam eder.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "d = m ÷ V, birimi g/cm³.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "de eşittir me bölü ve, birimi gram bölü santimetreküp."
+  },
+  {
+   "metin": "Yoğunluk miktara bağlı değildir, ayırt edicidir.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Az yoğun yüzer, çok yoğun batar.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Su donunca genleşir, buz yüzer.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  }
+ ]
+}

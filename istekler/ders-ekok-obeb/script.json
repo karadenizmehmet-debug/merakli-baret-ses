@@ -1,0 +1,180 @@
+{
+ "baslik": "Ders Rotası · EKOK ve OBEB",
+ "cumleler": [
+  {
+   "metin": "İki otobüs aynı duraktan biri 4 dakikada bir, diğeri 6 dakikada bir kalkıyor.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Şimdi birlikte kalktılar.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tekrar ne zaman birlikte kalkacaklar?",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bir sayının katları, o sayının 1, 2, 3, ... ile çarpımlarıdır.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Bir sayının katları, o sayının 1, 2, 3, ile çarpımlarıdır."
+  },
+  {
+   "metin": "4'ün ve 6'nın katlarını yazalım.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "dördün ve altının katlarını yazalım."
+  },
+  {
+   "metin": "İkisinde de bulunan sayılar ortak katlardır: 12, 24, ...",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "İkisinde de bulunan sayılar ortak katlardır: on iki, yirmi dört ve diğerleri"
+  },
+  {
+   "metin": "Ortak katların en küçüğüne EKOK (en küçük ortak kat) denir.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Ortak katların en küçüğüne ekok (en küçük ortak kat) denir."
+  },
+  {
+   "metin": "EKOK(4, 6) = 12.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "dört ile altının ekoku on ikidir."
+  },
+  {
+   "metin": "Otobüsler 12 dakika sonra yine birlikte kalkar!",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bir terzinin 12 m ve 18 m uzunluğunda iki kumaşı var.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Bir terzinin 12 metre ve 18 metre uzunluğunda iki kumaşı var."
+  },
+  {
+   "metin": "Hiç artmayacak şekilde, eşit ve olabildiğince uzun parçalara kesecek.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Her parça kaç metre olmalı?",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bir sayıyı tam bölen sayılara o sayının bölenleri denir.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "12'nin ve 18'in bölenlerini yazalım.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "on ikinin ve on sekizin bölenlerini yazalım."
+  },
+  {
+   "metin": "Ortak bölenler: 1, 2, 3, 6.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Ortak bölenlerin en büyüğüne OBEB (en büyük ortak bölen) denir.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Ortak bölenlerin en büyüğüne obeb (en büyük ortak bölen) denir."
+  },
+  {
+   "metin": "OBEB(12, 18) = 6.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "on iki ile on sekizin obebi altıdır."
+  },
+  {
+   "metin": "Terzi kumaşları 6 metrelik parçalara keser: 2 + 3 = 5 parça.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Terzi kumaşları 6 metrelik parçalara keser: 2 artı 3, 5 parça."
+  },
+  {
+   "metin": "“Tekrar birlikte, aynı anda, en az kaç” soruları → EKOK.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Tekrar birlikte, aynı anda, en az kaç soruları, ekok."
+  },
+  {
+   "metin": "“Eşit parçalara böl, en büyük, en az sayıda parça” soruları → OBEB.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Eşit parçalara böl, en büyük, en az sayıda parça soruları, obeb."
+  },
+  {
+   "metin": "İpucu: EKOK, sayıların en büyüğüne eşit ya da ondan büyüktür.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "İpucu: ekok, sayıların en büyüğüne eşit ya da ondan büyüktür."
+  },
+  {
+   "metin": "OBEB, sayıların en küçüğüne eşit ya da ondan küçüktür.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "obeb, sayıların en küçüğüne eşit ya da ondan küçüktür."
+  },
+  {
+   "metin": "Sonucunu böyle kontrol edebilirsin!",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  }
+ ]
+}

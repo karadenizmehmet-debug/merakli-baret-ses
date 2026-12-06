@@ -1,0 +1,156 @@
+{
+ "baslik": "Ders Rotası · Örüntünün Kuralı",
+ "cumleler": [
+  {
+   "metin": "Kibrit çöpleriyle yan yana kareler yapıyoruz.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "1 kare için 4, 2 kare için 7, 3 kare için 10 çöp gerekiyor.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "100 kare için kaç çöp gerekir?",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tek tek saymadan bulalım!",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Her adımda 3 çöp ekleniyor: bir üst, bir alt, bir yan.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Sabit artış miktarı bize kuralın ilk parçasını verir: 3n.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Sabit artış miktarı bize kuralın ilk parçasını verir: üç ne."
+  },
+  {
+   "metin": "Adım sayısına n diyelim.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Adım sayısına ne diyelim."
+  },
+  {
+   "metin": "Fark 3 olduğu için kural 3n ile başlar.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Fark 3 olduğu için kural üç ne ile başlar."
+  },
+  {
+   "metin": "Ama 1. adımda 3·1 = 3 eder, oysa 4 çöp var.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Ama birinci adımda 3 çarpı 1, 3 eder, oysa 4 çöp var."
+  },
+  {
+   "metin": "1 eksik: kural 3n + 1.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "1 eksik: kural üç ne artı bir."
+  },
+  {
+   "metin": "Artık tek işlemle istediğimiz adımı buluruz.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "100. adım için n yerine 100 yaz: 3·100 + 1 = 301 çöp.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "yüzüncü adım için ne yerine 100 yaz: 3 çarpı 100 artı 1, 301 çöp."
+  },
+  {
+   "metin": "Saymaya gerek yok!",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Kuralı mutlaka başka bir adımla kontrol et.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "4. adım: 3·4 + 1 = 13.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "dördüncü adım: 3 çarpı 4 artı 1, 13."
+  },
+  {
+   "metin": "Tablodaki 13 ile aynı ✓.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Tablodaki 13 ile aynı."
+  },
+  {
+   "metin": "Kural doğru!",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Kural bulma yolu: 1) ardışık terimler arasındaki farkı bul, 2) fark n'nin katsayısı olur, 3) ilk terimle karşılaştırıp düzelt, 4) başka bir terimle kontrol et.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Kural bulma yolu: birinci, ardışık terimler arasındaki farkı bul, ikinci, fark ne sayısının katsayısı olur, üçüncü, ilk terimle karşılaştırıp düzelt, dördüncü, başka bir terimle kontrol et."
+  },
+  {
+   "metin": "Dikkat! Her adımda 3 artıyorsa kural n + 3 değildir.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Dikkat! Her adımda 3 artıyorsa kural ne artı üç değildir."
+  },
+  {
+   "metin": "Sabit artış her zaman n'nin önüne (katsayı olarak) yazılır: 3n + ...",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Sabit artış her zaman ne sayısının önüne (katsayı olarak) yazılır: üç ne artı bir sayı"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "baslik": "Ders Rotası · Eşeyli Üreme",
+ "cumleler": [
+  {
+   "metin": "Her canlı bir gün ölür.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Türünün devam etmesi için kendine benzer yeni bireyler oluşturur.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Buna üreme denir.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Eşeyli üremede iki ata vardır: bir dişi ve bir erkek.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yavru, bu iki atadan oluşur.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dişi bireyde yumurta hücresi, erkek bireyde sperm hücresi oluşur.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bunlara üreme hücresi denir.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Sperm, yumurtaya ulaşıp onunla birleşir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bu birleşmeye döllenme denir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Döllenmeyle oluşan ilk hücreye zigot denir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Zigot defalarca bölünerek çoğalır.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Hücre sayısı artar, canlı büyür ve gelişir.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Sonunda yeni bir birey oluşur.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yavru, özelliklerinin bir kısmını anneden, bir kısmını babadan alır.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bu yüzden ikisine de benzer ama hiçbirinin aynısı değildir.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Aynı anne ve babanın çocukları bile birbirinden farklıdır.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bireyler arasındaki bu farklılıklara çeşitlilik denir.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çeşitlilik çok önemlidir.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Ortam değiştiğinde ya da bir hastalık çıktığında bazı bireyler dayanıklı olur ve tür yaşamaya devam eder.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Döllenme vücudun içinde ya da dışında olabilir.",
+   "sahne": 8,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "İnsan, kedi ve tavukta iç döllenme; çoğu balık ve kurbağada suda dış döllenme olur.",
+   "sahne": 8,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dikkat! Yumurtlamak eşeysiz üreme demek değildir.",
+   "sahne": 9,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tavuk, balık ve kurbağa yumurtlar ama döllenme olduğu için eşeyli ürer.",
+   "sahne": 9,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Eşeyli üreme: iki ata, üreme hücreleri, döllenme.",
+   "sahne": 10,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yavru atalarına benzer ama aynısı değildir; bu da çeşitliliği sağlar.",
+   "sahne": 10,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  }
+ ]
+}

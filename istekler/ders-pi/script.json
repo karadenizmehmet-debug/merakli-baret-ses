@@ -1,0 +1,128 @@
+{
+ "baslik": "Ders Rotası · π Sayısı",
+ "cumleler": [
+  {
+   "metin": "Bisiklet tekerleği bir tam tur dönünce ne kadar yol alır?",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bu sorunun cevabı matematiğin en ünlü sayılarından birinde saklı: pi.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çemberin ortasındaki noktaya merkez, merkezden çembere uzanan parçaya yarıçap (r), merkezden geçip çemberin iki ucunu birleştirene çap denir.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Çemberin ortasındaki noktaya merkez, merkezden çembere uzanan parçaya yarıçap re, merkezden geçip çemberin iki ucunu birleştirene çap denir."
+  },
+  {
+   "metin": "Çap = 2r.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Çap, iki re eder."
+  },
+  {
+   "metin": "Tekerleği bir tam tur yuvarlayalım.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Turuncu çizgi, tekerleğin çevresi kadardır.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bu yol çapın 3 katından biraz fazla çıkıyor!",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Küçük bir bardak, büyük bir tepsi ya da dev bir dönme dolap...",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Küçük bir bardak, büyük bir tepsi ya da dev bir dönme dolap"
+  },
+  {
+   "metin": "Hangi çemberi ölçersen ölç, çevre ÷ çap her zaman yaklaşık 3,14 çıkar.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Hangi çemberi ölçersen ölç, çevre bölü çap her zaman yaklaşık 3,14 çıkar."
+  },
+  {
+   "metin": "Bu sayıya π (pi) denir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Bu sayıya pi denir."
+  },
+  {
+   "metin": "Çevre = π × çap olduğuna göre, çap = 2r yazarsak: Ç = 2 · π · r.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Çevre, pi çarpı çap olduğuna göre, çap eşittir iki re yazarsak: Çevre eşittir iki çarpı pi çarpı re."
+  },
+  {
+   "metin": "Hesaplarda π yerine genellikle 3,14 ya da 3 kullanılır.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Hesaplarda pi yerine genellikle 3,14 ya da 3 kullanılır."
+  },
+  {
+   "metin": "Yarıçapı 30 cm olan bisiklet tekerleği bir turda 2 · 3 · 30 = 180 cm yol alır (π = 3).",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Pi yerine üç alırsak: yarıçapı otuz santimetre olan bisiklet tekerleği bir turda iki çarpı üç çarpı otuz, yani yüz seksen santimetre yol alır."
+  },
+  {
+   "metin": "10 tur dönerse 1800 cm, yani 18 m gider!",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "10 tur dönerse 1800 santimetre, yani 18 metre gider!"
+  },
+  {
+   "metin": "Dikkat! π, çevrenin çapa bölümüdür; çapın çevreye bölümü değil.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Dikkat! pi, çevrenin çapa bölümüdür; çapın çevreye bölümü değil."
+  },
+  {
+   "metin": "Ve π her çemberde aynıdır; çember büyüdükçe büyümez.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Ve pi her çemberde aynıdır; çember büyüdükçe büyümez."
+  }
+ ]
+}

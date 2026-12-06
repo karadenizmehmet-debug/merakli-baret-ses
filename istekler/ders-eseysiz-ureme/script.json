@@ -1,0 +1,166 @@
+{
+ "baslik": "Ders Rotası · Eşeysiz Üreme",
+ "cumleler": [
+  {
+   "metin": "Bazı canlılar yavru oluşturmak için bir eşe ihtiyaç duymaz.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tek bir ata kendi başına yeni bireyler oluşturur.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Buna eşeysiz üreme denir.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Eşeysiz üremede üreme hücresi yoktur, döllenme olmaz.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yavru, atasının tıpatıp aynısıdır.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Fotokopi makinesi gibi düşün!",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bölünme: Tek hücreli canlı ikiye ayrılır.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Ata ortadan kalkar, yerine iki yeni canlı oluşur.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Örnek: amip, bakteri, öglena, terliksi hayvan.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tomurcuklanma: Atanın vücudunda bir çıkıntı (tomurcuk) oluşur.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Tomurcuk büyür; ayrılır ya da bağlı kalır.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Örnek: bira mayası, hidra.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Vejetatif üreme yalnızca bitkilerde olur.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Gövde, kök ya da yaprak parçasından yeni bitki yetişir.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Örnek: patates, çilek, söğüt, menekşe, soğan.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Rejenerasyon: Canlıdan kopan parça eksiklerini tamamlar ve yeni bir birey olur.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Örnek: deniz yıldızı, planarya.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dikkat! Kertenkelenin kopan kuyruğunu yeniden çıkarması üreme değildir.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Yeni birey oluşmaz, yalnızca onarım olur.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Eşeysiz üreme hızlıdır: kısa sürede çok sayıda birey oluşur.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Ama hepsi aynı olduğu için çeşitlilik yoktur; bir hastalık hepsini birden etkileyebilir.",
+   "sahne": 7,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Eşeyli üremede iki ata ve döllenme vardır, yavru farklıdır.",
+   "sahne": 8,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Eşeysiz üremede tek ata vardır, döllenme yoktur, yavru aynıdır.",
+   "sahne": 8,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  }
+ ]
+}

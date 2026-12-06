@@ -1,0 +1,125 @@
+{
+ "baslik": "Ders Rotası · Sinir Sistemi ve Refleks",
+ "cumleler": [
+  {
+   "metin": "Sinir sistemi vücudumuzun yönetim merkezidir.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çevremizi algılamamızı, düşünmemizi ve hareket etmemizi sağlar.",
+   "sahne": 0,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Merkezî sinir sistemi beyin, beyincik, omurilik soğanı ve omurilikten oluşur; karar verir.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Çevresel sinir sistemi ise bütün vücuda dağılan sinirlerdir; haberleri taşır.",
+   "sahne": 1,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Beyin düşünür, öğrenir, hatırlar.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Beyincik dengeyi sağlar.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Omurilik soğanı kalp atışı ve solunum gibi istemsiz işleri yönetir.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Omurilik refleks merkezidir.",
+   "sahne": 2,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Elin sıcak ütüye değdiğinde haber omuriliğe gider, omurilik hemen “elini çek!” emrini verir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35,
+   "okunus": "Elin sıcak ütüye değdiğinde haber omuriliğe gider, omurilik hemen elini çek! emrini verir."
+  },
+  {
+   "metin": "Beyne gidip dönmeyi beklemez.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bu çok hızlı, istemsiz tepkiye refleks denir.",
+   "sahne": 3,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Refleks örnekleri: göze yaklaşan cisimle göz kırpma, çiviye basınca ayağı kaldırma, dizine hafifçe vurulunca bacağın sıçraması.",
+   "sahne": 4,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Dikkat! Bisiklet sürmek, klavyede hızlı yazmak refleks değildir.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Bunlar öğrenilmiş alışkanlıklardır.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Refleks doğuştan gelir, öğrenilmez.",
+   "sahne": 5,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Merkezî sinir sistemi karar verir, çevresel sinir sistemi haberi taşır.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  },
+  {
+   "metin": "Refleks; istemsiz, hızlı ve doğuştandır, omurilik yönetir.",
+   "sahne": 6,
+   "duygu": 0.5,
+   "hiz": 0.92,
+   "duraklama": 0.35
+  }
+ ]
+}
