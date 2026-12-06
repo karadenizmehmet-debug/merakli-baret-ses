@@ -1,0 +1,844 @@
+{
+ "sure": 84.047,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Elma, kiraz, fasulye gibi çiçekli bitkiler tohumla, yani eşeyli ürer.",
+   "bas": 0.0,
+   "son": 6.529,
+   "kelimeler": [
+    {
+     "kelime": "Elma,",
+     "bas": 0.0,
+     "son": 0.62
+    },
+    {
+     "kelime": "kiraz,",
+     "bas": 0.62,
+     "son": 1.239
+    },
+    {
+     "kelime": "fasulye",
+     "bas": 1.239,
+     "son": 1.954
+    },
+    {
+     "kelime": "gibi",
+     "bas": 1.954,
+     "son": 2.431
+    },
+    {
+     "kelime": "çiçekli",
+     "bas": 2.431,
+     "son": 3.146
+    },
+    {
+     "kelime": "bitkiler",
+     "bas": 3.146,
+     "son": 3.86
+    },
+    {
+     "kelime": "tohumla,",
+     "bas": 3.86,
+     "son": 4.718
+    },
+    {
+     "kelime": "yani",
+     "bas": 4.718,
+     "son": 5.195
+    },
+    {
+     "kelime": "eşeyli",
+     "bas": 5.195,
+     "son": 5.91
+    },
+    {
+     "kelime": "ürer.",
+     "bas": 5.91,
+     "son": 6.529
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Bu yolculuk çiçekte başlar ve meyveyle tohumda biter.",
+   "bas": 6.879,
+   "son": 9.801,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 6.879,
+     "son": 7.037
+    },
+    {
+     "kelime": "yolculuk",
+     "bas": 7.037,
+     "son": 7.508
+    },
+    {
+     "kelime": "çiçekte",
+     "bas": 7.508,
+     "son": 7.979
+    },
+    {
+     "kelime": "başlar",
+     "bas": 7.979,
+     "son": 8.293
+    },
+    {
+     "kelime": "ve",
+     "bas": 8.293,
+     "son": 8.45
+    },
+    {
+     "kelime": "meyveyle",
+     "bas": 8.45,
+     "son": 8.921
+    },
+    {
+     "kelime": "tohumda",
+     "bas": 8.921,
+     "son": 9.392
+    },
+    {
+     "kelime": "biter.",
+     "bas": 9.392,
+     "son": 9.801
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Erkek organın başçığında çiçek tozları üretilir.",
+   "bas": 10.151,
+   "son": 12.937,
+   "kelimeler": [
+    {
+     "kelime": "Erkek",
+     "bas": 10.151,
+     "son": 10.45
+    },
+    {
+     "kelime": "organın",
+     "bas": 10.45,
+     "son": 10.9
+    },
+    {
+     "kelime": "başçığında",
+     "bas": 10.9,
+     "son": 11.499
+    },
+    {
+     "kelime": "çiçek",
+     "bas": 11.499,
+     "son": 11.798
+    },
+    {
+     "kelime": "tozları",
+     "bas": 11.798,
+     "son": 12.248
+    },
+    {
+     "kelime": "üretilir.",
+     "bas": 12.248,
+     "son": 12.937
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Dişi organ; tepecik, dişicik borusu ve yumurtalıktan oluşur.",
+   "bas": 13.287,
+   "son": 18.905,
+   "kelimeler": [
+    {
+     "kelime": "Dişi",
+     "bas": 13.287,
+     "son": 13.759
+    },
+    {
+     "kelime": "organ;",
+     "bas": 13.759,
+     "son": 14.373
+    },
+    {
+     "kelime": "tepecik,",
+     "bas": 14.373,
+     "son": 15.222
+    },
+    {
+     "kelime": "dişicik",
+     "bas": 15.222,
+     "son": 15.931
+    },
+    {
+     "kelime": "borusu",
+     "bas": 15.931,
+     "son": 16.639
+    },
+    {
+     "kelime": "ve",
+     "bas": 16.639,
+     "son": 16.875
+    },
+    {
+     "kelime": "yumurtalıktan",
+     "bas": 16.875,
+     "son": 18.056
+    },
+    {
+     "kelime": "oluşur.",
+     "bas": 18.056,
+     "son": 18.905
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Yumurtalıkta yumurta hücresi bulunur.",
+   "bas": 19.255,
+   "son": 22.325,
+   "kelimeler": [
+    {
+     "kelime": "Yumurtalıkta",
+     "bas": 19.255,
+     "son": 20.307
+    },
+    {
+     "kelime": "yumurta",
+     "bas": 20.307,
+     "son": 20.938
+    },
+    {
+     "kelime": "hücresi",
+     "bas": 20.938,
+     "son": 21.568
+    },
+    {
+     "kelime": "bulunur.",
+     "bas": 21.568,
+     "son": 22.325
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Çiçek tozunun erkek organdan dişi organın tepeciğine taşınmasına tozlaşma denir.",
+   "bas": 22.675,
+   "son": 27.852,
+   "kelimeler": [
+    {
+     "kelime": "Çiçek",
+     "bas": 22.675,
+     "son": 23.014
+    },
+    {
+     "kelime": "tozunun",
+     "bas": 23.014,
+     "son": 23.521
+    },
+    {
+     "kelime": "erkek",
+     "bas": 23.521,
+     "son": 23.859
+    },
+    {
+     "kelime": "organdan",
+     "bas": 23.859,
+     "son": 24.367
+    },
+    {
+     "kelime": "dişi",
+     "bas": 24.367,
+     "son": 24.705
+    },
+    {
+     "kelime": "organın",
+     "bas": 24.705,
+     "son": 25.213
+    },
+    {
+     "kelime": "tepeciğine",
+     "bas": 25.213,
+     "son": 26.059
+    },
+    {
+     "kelime": "taşınmasına",
+     "bas": 26.059,
+     "son": 26.904
+    },
+    {
+     "kelime": "tozlaşma",
+     "bas": 26.904,
+     "son": 27.412
+    },
+    {
+     "kelime": "denir.",
+     "bas": 27.412,
+     "son": 27.852
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Tozları arı, kelebek, rüzgâr, su ya da insan taşıyabilir.",
+   "bas": 28.202,
+   "son": 32.443,
+   "kelimeler": [
+    {
+     "kelime": "Tozları",
+     "bas": 28.202,
+     "son": 28.77
+    },
+    {
+     "kelime": "arı,",
+     "bas": 28.77,
+     "son": 29.262
+    },
+    {
+     "kelime": "kelebek,",
+     "bas": 29.262,
+     "son": 29.944
+    },
+    {
+     "kelime": "rüzgâr,",
+     "bas": 29.944,
+     "son": 30.436
+    },
+    {
+     "kelime": "su",
+     "bas": 30.436,
+     "son": 30.625
+    },
+    {
+     "kelime": "ya",
+     "bas": 30.625,
+     "son": 30.815
+    },
+    {
+     "kelime": "da",
+     "bas": 30.815,
+     "son": 31.004
+    },
+    {
+     "kelime": "insan",
+     "bas": 31.004,
+     "son": 31.383
+    },
+    {
+     "kelime": "taşıyabilir.",
+     "bas": 31.383,
+     "son": 32.443
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Tepeciğe konan çiçek tozu, dişicik borusundan aşağı inerek yumurtalığa ulaşır.",
+   "bas": 32.793,
+   "son": 37.732,
+   "kelimeler": [
+    {
+     "kelime": "Tepeciğe",
+     "bas": 32.793,
+     "son": 33.407
+    },
+    {
+     "kelime": "konan",
+     "bas": 33.407,
+     "son": 33.713
+    },
+    {
+     "kelime": "çiçek",
+     "bas": 33.713,
+     "son": 34.02
+    },
+    {
+     "kelime": "tozu,",
+     "bas": 34.02,
+     "son": 34.419
+    },
+    {
+     "kelime": "dişicik",
+     "bas": 34.419,
+     "son": 34.879
+    },
+    {
+     "kelime": "borusundan",
+     "bas": 34.879,
+     "son": 35.492
+    },
+    {
+     "kelime": "aşağı",
+     "bas": 35.492,
+     "son": 35.953
+    },
+    {
+     "kelime": "inerek",
+     "bas": 35.953,
+     "son": 36.413
+    },
+    {
+     "kelime": "yumurtalığa",
+     "bas": 36.413,
+     "son": 37.179
+    },
+    {
+     "kelime": "ulaşır.",
+     "bas": 37.179,
+     "son": 37.732
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Erkek üreme hücresi yumurta hücresiyle birleşir: buna döllenme denir.",
+   "bas": 38.082,
+   "son": 42.857,
+   "kelimeler": [
+    {
+     "kelime": "Erkek",
+     "bas": 38.082,
+     "son": 38.446
+    },
+    {
+     "kelime": "üreme",
+     "bas": 38.446,
+     "son": 38.993
+    },
+    {
+     "kelime": "hücresi",
+     "bas": 38.993,
+     "son": 39.54
+    },
+    {
+     "kelime": "yumurta",
+     "bas": 39.54,
+     "son": 40.086
+    },
+    {
+     "kelime": "hücresiyle",
+     "bas": 40.086,
+     "son": 40.815
+    },
+    {
+     "kelime": "birleşir:",
+     "bas": 40.815,
+     "son": 41.472
+    },
+    {
+     "kelime": "buna",
+     "bas": 41.472,
+     "son": 41.836
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 41.836,
+     "son": 42.383
+    },
+    {
+     "kelime": "denir.",
+     "bas": 42.383,
+     "son": 42.857
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Döllenmeden sonra taç yapraklar dökülür.",
+   "bas": 43.207,
+   "son": 48.148,
+   "kelimeler": [
+    {
+     "kelime": "Döllenmeden",
+     "bas": 43.207,
+     "son": 44.66
+    },
+    {
+     "kelime": "sonra",
+     "bas": 44.66,
+     "son": 45.387
+    },
+    {
+     "kelime": "taç",
+     "bas": 45.387,
+     "son": 45.75
+    },
+    {
+     "kelime": "yapraklar",
+     "bas": 45.75,
+     "son": 46.84
+    },
+    {
+     "kelime": "dökülür.",
+     "bas": 46.84,
+     "son": 48.148
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Yumurtalık büyüyerek meyveye, içindeki yumurta da tohuma dönüşür.",
+   "bas": 48.498,
+   "son": 52.546,
+   "kelimeler": [
+    {
+     "kelime": "Yumurtalık",
+     "bas": 48.498,
+     "son": 49.116
+    },
+    {
+     "kelime": "büyüyerek",
+     "bas": 49.116,
+     "son": 49.734
+    },
+    {
+     "kelime": "meyveye,",
+     "bas": 49.734,
+     "son": 50.29
+    },
+    {
+     "kelime": "içindeki",
+     "bas": 50.29,
+     "son": 50.908
+    },
+    {
+     "kelime": "yumurta",
+     "bas": 50.908,
+     "son": 51.372
+    },
+    {
+     "kelime": "da",
+     "bas": 51.372,
+     "son": 51.526
+    },
+    {
+     "kelime": "tohuma",
+     "bas": 51.526,
+     "son": 51.99
+    },
+    {
+     "kelime": "dönüşür.",
+     "bas": 51.99,
+     "son": 52.546
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Dikkat! Tozlaşma taşınmadır, döllenme birleşmedir.",
+   "bas": 52.896,
+   "son": 56.732,
+   "kelimeler": [
+    {
+     "kelime": "Dikkat!",
+     "bas": 52.896,
+     "son": 53.456
+    },
+    {
+     "kelime": "Tozlaşma",
+     "bas": 53.456,
+     "son": 54.103
+    },
+    {
+     "kelime": "taşınmadır,",
+     "bas": 54.103,
+     "son": 55.094
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 55.094,
+     "son": 55.74
+    },
+    {
+     "kelime": "birleşmedir.",
+     "bas": 55.74,
+     "son": 56.732
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Önce tozlaşma olur, sonra döllenme.",
+   "bas": 57.082,
+   "son": 60.285,
+   "kelimeler": [
+    {
+     "kelime": "Önce",
+     "bas": 57.082,
+     "son": 57.567
+    },
+    {
+     "kelime": "tozlaşma",
+     "bas": 57.567,
+     "son": 58.295
+    },
+    {
+     "kelime": "olur,",
+     "bas": 58.295,
+     "son": 58.926
+    },
+    {
+     "kelime": "sonra",
+     "bas": 58.926,
+     "son": 59.411
+    },
+    {
+     "kelime": "döllenme.",
+     "bas": 59.411,
+     "son": 60.285
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Meyveyi yumurtalık oluşturur, tohumu değil.",
+   "bas": 60.635,
+   "son": 64.8,
+   "kelimeler": [
+    {
+     "kelime": "Meyveyi",
+     "bas": 60.635,
+     "son": 61.361
+    },
+    {
+     "kelime": "yumurtalık",
+     "bas": 61.361,
+     "son": 62.33
+    },
+    {
+     "kelime": "oluşturur,",
+     "bas": 62.33,
+     "son": 63.444
+    },
+    {
+     "kelime": "tohumu",
+     "bas": 63.444,
+     "son": 64.17
+    },
+    {
+     "kelime": "değil.",
+     "bas": 64.17,
+     "son": 64.8
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Tohum uygun koşullarda çimlenir: su, uygun sıcaklık ve oksijen gerekir.",
+   "bas": 65.15,
+   "son": 71.07,
+   "kelimeler": [
+    {
+     "kelime": "Tohum",
+     "bas": 65.15,
+     "son": 65.609
+    },
+    {
+     "kelime": "uygun",
+     "bas": 65.609,
+     "son": 66.068
+    },
+    {
+     "kelime": "koşullarda",
+     "bas": 66.068,
+     "son": 66.986
+    },
+    {
+     "kelime": "çimlenir:",
+     "bas": 66.986,
+     "son": 67.812
+    },
+    {
+     "kelime": "su,",
+     "bas": 67.812,
+     "son": 68.179
+    },
+    {
+     "kelime": "uygun",
+     "bas": 68.179,
+     "son": 68.638
+    },
+    {
+     "kelime": "sıcaklık",
+     "bas": 68.638,
+     "son": 69.326
+    },
+    {
+     "kelime": "ve",
+     "bas": 69.326,
+     "son": 69.555
+    },
+    {
+     "kelime": "oksijen",
+     "bas": 69.555,
+     "son": 70.244
+    },
+    {
+     "kelime": "gerekir.",
+     "bas": 70.244,
+     "son": 71.07
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Çimlenme için ışık gerekmez; ama fide büyürken ışığa ihtiyaç duyar.",
+   "bas": 71.42,
+   "son": 75.447,
+   "kelimeler": [
+    {
+     "kelime": "Çimlenme",
+     "bas": 71.42,
+     "son": 71.881
+    },
+    {
+     "kelime": "için",
+     "bas": 71.881,
+     "son": 72.188
+    },
+    {
+     "kelime": "ışık",
+     "bas": 72.188,
+     "son": 72.496
+    },
+    {
+     "kelime": "gerekmez;",
+     "bas": 72.496,
+     "son": 73.049
+    },
+    {
+     "kelime": "ama",
+     "bas": 73.049,
+     "son": 73.357
+    },
+    {
+     "kelime": "fide",
+     "bas": 73.357,
+     "son": 73.664
+    },
+    {
+     "kelime": "büyürken",
+     "bas": 73.664,
+     "son": 74.125
+    },
+    {
+     "kelime": "ışığa",
+     "bas": 74.125,
+     "son": 74.586
+    },
+    {
+     "kelime": "ihtiyaç",
+     "bas": 74.586,
+     "son": 75.047
+    },
+    {
+     "kelime": "duyar.",
+     "bas": 75.047,
+     "son": 75.447
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Çiçek → tozlaşma → döllenme → meyve ve tohum → çimlenme → yeni bitki.",
+   "bas": 75.797,
+   "son": 80.756,
+   "kelimeler": [
+    {
+     "kelime": "Çiçek",
+     "bas": 75.797,
+     "son": 76.184
+    },
+    {
+     "kelime": "→",
+     "bas": 76.184,
+     "son": 76.378
+    },
+    {
+     "kelime": "tozlaşma",
+     "bas": 76.378,
+     "son": 76.959
+    },
+    {
+     "kelime": "→",
+     "bas": 76.959,
+     "son": 77.153
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 77.153,
+     "son": 77.734
+    },
+    {
+     "kelime": "→",
+     "bas": 77.734,
+     "son": 77.928
+    },
+    {
+     "kelime": "meyve",
+     "bas": 77.928,
+     "son": 78.315
+    },
+    {
+     "kelime": "ve",
+     "bas": 78.315,
+     "son": 78.509
+    },
+    {
+     "kelime": "tohum",
+     "bas": 78.509,
+     "son": 78.896
+    },
+    {
+     "kelime": "→",
+     "bas": 78.896,
+     "son": 79.09
+    },
+    {
+     "kelime": "çimlenme",
+     "bas": 79.09,
+     "son": 79.671
+    },
+    {
+     "kelime": "→",
+     "bas": 79.671,
+     "son": 79.865
+    },
+    {
+     "kelime": "yeni",
+     "bas": 79.865,
+     "son": 80.252
+    },
+    {
+     "kelime": "bitki.",
+     "bas": 80.252,
+     "son": 80.756
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Tohumla üreme eşeylidir.",
+   "bas": 81.106,
+   "son": 83.697,
+   "kelimeler": [
+    {
+     "kelime": "Tohumla",
+     "bas": 81.106,
+     "son": 81.839
+    },
+    {
+     "kelime": "üreme",
+     "bas": 81.839,
+     "son": 82.573
+    },
+    {
+     "kelime": "eşeylidir.",
+     "bas": 82.573,
+     "son": 83.697
+    }
+   ]
+  }
+ ]
+}

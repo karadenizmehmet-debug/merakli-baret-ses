@@ -1,0 +1,932 @@
+{
+ "sure": 77.049,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Bazen gündüz ortalık birden kararır, bazen de dolunay kızıla boyanır.",
+   "bas": 0.0,
+   "son": 4.552,
+   "kelimeler": [
+    {
+     "kelime": "Bazen",
+     "bas": 0.0,
+     "son": 0.361
+    },
+    {
+     "kelime": "gündüz",
+     "bas": 0.361,
+     "son": 0.723
+    },
+    {
+     "kelime": "ortalık",
+     "bas": 0.723,
+     "son": 1.264
+    },
+    {
+     "kelime": "birden",
+     "bas": 1.264,
+     "son": 1.626
+    },
+    {
+     "kelime": "kararır,",
+     "bas": 1.626,
+     "son": 2.276
+    },
+    {
+     "kelime": "bazen",
+     "bas": 2.276,
+     "son": 2.637
+    },
+    {
+     "kelime": "de",
+     "bas": 2.637,
+     "son": 2.818
+    },
+    {
+     "kelime": "dolunay",
+     "bas": 2.818,
+     "son": 3.36
+    },
+    {
+     "kelime": "kızıla",
+     "bas": 3.36,
+     "son": 3.902
+    },
+    {
+     "kelime": "boyanır.",
+     "bas": 3.902,
+     "son": 4.552
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Bunlar tutulma olaylarıdır.",
+   "bas": 4.902,
+   "son": 7.805,
+   "kelimeler": [
+    {
+     "kelime": "Bunlar",
+     "bas": 4.902,
+     "son": 5.45
+    },
+    {
+     "kelime": "tutulma",
+     "bas": 5.45,
+     "son": 6.271
+    },
+    {
+     "kelime": "olaylarıdır.",
+     "bas": 6.271,
+     "son": 7.805
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Hepsi Güneş, Dünya ve Ay'ın sıralanmasıyla ilgilidir.",
+   "bas": 8.155,
+   "son": 12.008,
+   "kelimeler": [
+    {
+     "kelime": "Hepsi",
+     "bas": 8.155,
+     "son": 8.536
+    },
+    {
+     "kelime": "Güneş,",
+     "bas": 8.536,
+     "son": 9.032
+    },
+    {
+     "kelime": "Dünya",
+     "bas": 9.032,
+     "son": 9.414
+    },
+    {
+     "kelime": "ve",
+     "bas": 9.414,
+     "son": 9.604
+    },
+    {
+     "kelime": "Ay'ın",
+     "bas": 9.604,
+     "son": 9.986
+    },
+    {
+     "kelime": "sıralanmasıyla",
+     "bas": 9.986,
+     "son": 11.131
+    },
+    {
+     "kelime": "ilgilidir.",
+     "bas": 11.131,
+     "son": 12.008
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Güneş ışık kaynağıdır.",
+   "bas": 12.358,
+   "son": 13.799,
+   "kelimeler": [
+    {
+     "kelime": "Güneş",
+     "bas": 12.358,
+     "son": 12.693
+    },
+    {
+     "kelime": "ışık",
+     "bas": 12.693,
+     "son": 13.028
+    },
+    {
+     "kelime": "kaynağıdır.",
+     "bas": 13.028,
+     "son": 13.799
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Dünya ve Ay ise ışık kaynağı değildir; Güneş'ten gelen ışığı yansıtırlar ve arkalarında bir gölge oluşur.",
+   "bas": 14.149,
+   "son": 20.221,
+   "kelimeler": [
+    {
+     "kelime": "Dünya",
+     "bas": 14.149,
+     "son": 14.459
+    },
+    {
+     "kelime": "ve",
+     "bas": 14.459,
+     "son": 14.614
+    },
+    {
+     "kelime": "Ay",
+     "bas": 14.614,
+     "son": 14.769
+    },
+    {
+     "kelime": "ise",
+     "bas": 14.769,
+     "son": 15.079
+    },
+    {
+     "kelime": "ışık",
+     "bas": 15.079,
+     "son": 15.388
+    },
+    {
+     "kelime": "kaynağı",
+     "bas": 15.388,
+     "son": 15.853
+    },
+    {
+     "kelime": "değildir;",
+     "bas": 15.853,
+     "son": 16.411
+    },
+    {
+     "kelime": "Güneş'ten",
+     "bas": 16.411,
+     "son": 16.875
+    },
+    {
+     "kelime": "gelen",
+     "bas": 16.875,
+     "son": 17.185
+    },
+    {
+     "kelime": "ışığı",
+     "bas": 17.185,
+     "son": 17.65
+    },
+    {
+     "kelime": "yansıtırlar",
+     "bas": 17.65,
+     "son": 18.269
+    },
+    {
+     "kelime": "ve",
+     "bas": 18.269,
+     "son": 18.424
+    },
+    {
+     "kelime": "arkalarında",
+     "bas": 18.424,
+     "son": 19.198
+    },
+    {
+     "kelime": "bir",
+     "bas": 19.198,
+     "son": 19.353
+    },
+    {
+     "kelime": "gölge",
+     "bas": 19.353,
+     "son": 19.663
+    },
+    {
+     "kelime": "oluşur.",
+     "bas": 19.663,
+     "son": 20.221
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Ay, Güneş ile Dünya'nın arasına girer.",
+   "bas": 20.571,
+   "son": 23.053,
+   "kelimeler": [
+    {
+     "kelime": "Ay,",
+     "bas": 20.571,
+     "son": 20.832
+    },
+    {
+     "kelime": "Güneş",
+     "bas": 20.832,
+     "son": 21.159
+    },
+    {
+     "kelime": "ile",
+     "bas": 21.159,
+     "son": 21.485
+    },
+    {
+     "kelime": "Dünya'nın",
+     "bas": 21.485,
+     "son": 21.975
+    },
+    {
+     "kelime": "arasına",
+     "bas": 21.975,
+     "son": 22.628
+    },
+    {
+     "kelime": "girer.",
+     "bas": 22.628,
+     "son": 23.053
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Ay'ın gölgesi Dünya'ya düşer ve Güneş Dünya'dan bakınca kısmen ya da tamamen görünmez olur.",
+   "bas": 23.403,
+   "son": 29.046,
+   "kelimeler": [
+    {
+     "kelime": "Ay'ın",
+     "bas": 23.403,
+     "son": 23.76
+    },
+    {
+     "kelime": "gölgesi",
+     "bas": 23.76,
+     "son": 24.296
+    },
+    {
+     "kelime": "Dünya'ya",
+     "bas": 24.296,
+     "son": 24.832
+    },
+    {
+     "kelime": "düşer",
+     "bas": 24.832,
+     "son": 25.189
+    },
+    {
+     "kelime": "ve",
+     "bas": 25.189,
+     "son": 25.368
+    },
+    {
+     "kelime": "Güneş",
+     "bas": 25.368,
+     "son": 25.725
+    },
+    {
+     "kelime": "Dünya'dan",
+     "bas": 25.725,
+     "son": 26.261
+    },
+    {
+     "kelime": "bakınca",
+     "bas": 26.261,
+     "son": 26.796
+    },
+    {
+     "kelime": "kısmen",
+     "bas": 26.796,
+     "son": 27.153
+    },
+    {
+     "kelime": "ya",
+     "bas": 27.153,
+     "son": 27.332
+    },
+    {
+     "kelime": "da",
+     "bas": 27.332,
+     "son": 27.511
+    },
+    {
+     "kelime": "tamamen",
+     "bas": 27.511,
+     "son": 28.046
+    },
+    {
+     "kelime": "görünmez",
+     "bas": 28.046,
+     "son": 28.582
+    },
+    {
+     "kelime": "olur.",
+     "bas": 28.582,
+     "son": 29.046
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Sıralama: Güneş – Ay – Dünya.",
+   "bas": 29.396,
+   "son": 32.099,
+   "kelimeler": [
+    {
+     "kelime": "Sıralama:",
+     "bas": 29.396,
+     "son": 30.415
+    },
+    {
+     "kelime": "Güneş",
+     "bas": 30.415,
+     "son": 30.858
+    },
+    {
+     "kelime": "–",
+     "bas": 30.858,
+     "son": 31.08
+    },
+    {
+     "kelime": "Ay",
+     "bas": 31.08,
+     "son": 31.301
+    },
+    {
+     "kelime": "–",
+     "bas": 31.301,
+     "son": 31.523
+    },
+    {
+     "kelime": "Dünya.",
+     "bas": 31.523,
+     "son": 32.099
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Dünya'dan bakan biri Güneş'in önünden kara bir diskin geçtiğini görür.",
+   "bas": 32.449,
+   "son": 36.437,
+   "kelimeler": [
+    {
+     "kelime": "Dünya'dan",
+     "bas": 32.449,
+     "son": 32.935
+    },
+    {
+     "kelime": "bakan",
+     "bas": 32.935,
+     "son": 33.259
+    },
+    {
+     "kelime": "biri",
+     "bas": 33.259,
+     "son": 33.584
+    },
+    {
+     "kelime": "Güneş'in",
+     "bas": 33.584,
+     "son": 34.07
+    },
+    {
+     "kelime": "önünden",
+     "bas": 34.07,
+     "son": 34.556
+    },
+    {
+     "kelime": "kara",
+     "bas": 34.556,
+     "son": 34.881
+    },
+    {
+     "kelime": "bir",
+     "bas": 34.881,
+     "son": 35.043
+    },
+    {
+     "kelime": "diskin",
+     "bas": 35.043,
+     "son": 35.367
+    },
+    {
+     "kelime": "geçtiğini",
+     "bas": 35.367,
+     "son": 36.016
+    },
+    {
+     "kelime": "görür.",
+     "bas": 36.016,
+     "son": 36.437
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Gündüz kısa bir süre kararır.",
+   "bas": 36.787,
+   "son": 38.708,
+   "kelimeler": [
+    {
+     "kelime": "Gündüz",
+     "bas": 36.787,
+     "son": 37.149
+    },
+    {
+     "kelime": "kısa",
+     "bas": 37.149,
+     "son": 37.512
+    },
+    {
+     "kelime": "bir",
+     "bas": 37.512,
+     "son": 37.693
+    },
+    {
+     "kelime": "süre",
+     "bas": 37.693,
+     "son": 38.055
+    },
+    {
+     "kelime": "kararır.",
+     "bas": 38.055,
+     "son": 38.708
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Güneş tutulmasına asla çıplak gözle bakılmaz; özel gözlük gerekir.",
+   "bas": 39.058,
+   "son": 43.694,
+   "kelimeler": [
+    {
+     "kelime": "Güneş",
+     "bas": 39.058,
+     "son": 39.441
+    },
+    {
+     "kelime": "tutulmasına",
+     "bas": 39.441,
+     "son": 40.399
+    },
+    {
+     "kelime": "asla",
+     "bas": 40.399,
+     "son": 40.782
+    },
+    {
+     "kelime": "çıplak",
+     "bas": 40.782,
+     "son": 41.165
+    },
+    {
+     "kelime": "gözle",
+     "bas": 41.165,
+     "son": 41.548
+    },
+    {
+     "kelime": "bakılmaz;",
+     "bas": 41.548,
+     "son": 42.238
+    },
+    {
+     "kelime": "özel",
+     "bas": 42.238,
+     "son": 42.621
+    },
+    {
+     "kelime": "gözlük",
+     "bas": 42.621,
+     "son": 43.004
+    },
+    {
+     "kelime": "gerekir.",
+     "bas": 43.004,
+     "son": 43.694
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Dünya, Güneş ile Ay'ın arasına girer.",
+   "bas": 44.044,
+   "son": 46.809,
+   "kelimeler": [
+    {
+     "kelime": "Dünya,",
+     "bas": 44.044,
+     "son": 44.517
+    },
+    {
+     "kelime": "Güneş",
+     "bas": 44.517,
+     "son": 44.88
+    },
+    {
+     "kelime": "ile",
+     "bas": 44.88,
+     "son": 45.244
+    },
+    {
+     "kelime": "Ay'ın",
+     "bas": 45.244,
+     "son": 45.608
+    },
+    {
+     "kelime": "arasına",
+     "bas": 45.608,
+     "son": 46.336
+    },
+    {
+     "kelime": "girer.",
+     "bas": 46.336,
+     "son": 46.809
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Dünya'nın gölgesi Ay'ın üzerine düşer.",
+   "bas": 47.159,
+   "son": 49.578,
+   "kelimeler": [
+    {
+     "kelime": "Dünya'nın",
+     "bas": 47.159,
+     "son": 47.656
+    },
+    {
+     "kelime": "gölgesi",
+     "bas": 47.656,
+     "son": 48.153
+    },
+    {
+     "kelime": "Ay'ın",
+     "bas": 48.153,
+     "son": 48.485
+    },
+    {
+     "kelime": "üzerine",
+     "bas": 48.485,
+     "son": 49.148
+    },
+    {
+     "kelime": "düşer.",
+     "bas": 49.148,
+     "son": 49.578
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Ay kaybolmaz; bakır kırmızısı bir renge bürünür.",
+   "bas": 49.928,
+   "son": 53.48,
+   "kelimeler": [
+    {
+     "kelime": "Ay",
+     "bas": 49.928,
+     "son": 50.135
+    },
+    {
+     "kelime": "kaybolmaz;",
+     "bas": 50.135,
+     "son": 50.878
+    },
+    {
+     "kelime": "bakır",
+     "bas": 50.878,
+     "son": 51.291
+    },
+    {
+     "kelime": "kırmızısı",
+     "bas": 51.291,
+     "son": 52.117
+    },
+    {
+     "kelime": "bir",
+     "bas": 52.117,
+     "son": 52.324
+    },
+    {
+     "kelime": "renge",
+     "bas": 52.324,
+     "son": 52.737
+    },
+    {
+     "kelime": "bürünür.",
+     "bas": 52.737,
+     "son": 53.48
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Sıralama: Güneş – Dünya – Ay.",
+   "bas": 53.83,
+   "son": 56.149,
+   "kelimeler": [
+    {
+     "kelime": "Sıralama:",
+     "bas": 53.83,
+     "son": 54.704
+    },
+    {
+     "kelime": "Güneş",
+     "bas": 54.704,
+     "son": 55.084
+    },
+    {
+     "kelime": "–",
+     "bas": 55.084,
+     "son": 55.275
+    },
+    {
+     "kelime": "Dünya",
+     "bas": 55.275,
+     "son": 55.655
+    },
+    {
+     "kelime": "–",
+     "bas": 55.655,
+     "son": 55.845
+    },
+    {
+     "kelime": "Ay.",
+     "bas": 55.845,
+     "son": 56.149
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Güneş tutulması yeni ay evresinde ve gündüz; Ay tutulması dolunay evresinde ve gece olur.",
+   "bas": 56.499,
+   "son": 62.218,
+   "kelimeler": [
+    {
+     "kelime": "Güneş",
+     "bas": 56.499,
+     "son": 56.833
+    },
+    {
+     "kelime": "tutulması",
+     "bas": 56.833,
+     "son": 57.502
+    },
+    {
+     "kelime": "yeni",
+     "bas": 57.502,
+     "son": 57.836
+    },
+    {
+     "kelime": "ay",
+     "bas": 57.836,
+     "son": 58.004
+    },
+    {
+     "kelime": "evresinde",
+     "bas": 58.004,
+     "son": 58.673
+    },
+    {
+     "kelime": "ve",
+     "bas": 58.673,
+     "son": 58.84
+    },
+    {
+     "kelime": "gündüz;",
+     "bas": 58.84,
+     "son": 59.275
+    },
+    {
+     "kelime": "Ay",
+     "bas": 59.275,
+     "son": 59.442
+    },
+    {
+     "kelime": "tutulması",
+     "bas": 59.442,
+     "son": 60.111
+    },
+    {
+     "kelime": "dolunay",
+     "bas": 60.111,
+     "son": 60.612
+    },
+    {
+     "kelime": "evresinde",
+     "bas": 60.612,
+     "son": 61.281
+    },
+    {
+     "kelime": "ve",
+     "bas": 61.281,
+     "son": 61.449
+    },
+    {
+     "kelime": "gece",
+     "bas": 61.449,
+     "son": 61.783
+    },
+    {
+     "kelime": "olur.",
+     "bas": 61.783,
+     "son": 62.218
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Arada kalan cisim, gölgeyi oluşturan cisimdir.",
+   "bas": 62.568,
+   "son": 65.833,
+   "kelimeler": [
+    {
+     "kelime": "Arada",
+     "bas": 62.568,
+     "son": 63.106
+    },
+    {
+     "kelime": "kalan",
+     "bas": 63.106,
+     "son": 63.465
+    },
+    {
+     "kelime": "cisim,",
+     "bas": 63.465,
+     "son": 63.931
+    },
+    {
+     "kelime": "gölgeyi",
+     "bas": 63.931,
+     "son": 64.469
+    },
+    {
+     "kelime": "oluşturan",
+     "bas": 64.469,
+     "son": 65.187
+    },
+    {
+     "kelime": "cisimdir.",
+     "bas": 65.187,
+     "son": 65.833
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Dikkat! Her yeni ayda Güneş tutulması, her dolunayda Ay tutulması olmaz.",
+   "bas": 66.183,
+   "son": 70.928,
+   "kelimeler": [
+    {
+     "kelime": "Dikkat!",
+     "bas": 66.183,
+     "son": 66.643
+    },
+    {
+     "kelime": "Her",
+     "bas": 66.643,
+     "son": 66.82
+    },
+    {
+     "kelime": "yeni",
+     "bas": 66.82,
+     "son": 67.174
+    },
+    {
+     "kelime": "ayda",
+     "bas": 67.174,
+     "son": 67.528
+    },
+    {
+     "kelime": "Güneş",
+     "bas": 67.528,
+     "son": 67.882
+    },
+    {
+     "kelime": "tutulması,",
+     "bas": 67.882,
+     "son": 68.697
+    },
+    {
+     "kelime": "her",
+     "bas": 68.697,
+     "son": 68.874
+    },
+    {
+     "kelime": "dolunayda",
+     "bas": 68.874,
+     "son": 69.582
+    },
+    {
+     "kelime": "Ay",
+     "bas": 69.582,
+     "son": 69.759
+    },
+    {
+     "kelime": "tutulması",
+     "bas": 69.759,
+     "son": 70.467
+    },
+    {
+     "kelime": "olmaz.",
+     "bas": 70.467,
+     "son": 70.928
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Çünkü Ay'ın yörüngesi biraz eğiktir; üçünün tam aynı hizaya gelmesi gerekir.",
+   "bas": 71.278,
+   "son": 76.699,
+   "kelimeler": [
+    {
+     "kelime": "Çünkü",
+     "bas": 71.278,
+     "son": 71.649
+    },
+    {
+     "kelime": "Ay'ın",
+     "bas": 71.649,
+     "son": 72.02
+    },
+    {
+     "kelime": "yörüngesi",
+     "bas": 72.02,
+     "son": 72.763
+    },
+    {
+     "kelime": "biraz",
+     "bas": 72.763,
+     "son": 73.134
+    },
+    {
+     "kelime": "eğiktir;",
+     "bas": 73.134,
+     "son": 73.803
+    },
+    {
+     "kelime": "üçünün",
+     "bas": 73.803,
+     "son": 74.36
+    },
+    {
+     "kelime": "tam",
+     "bas": 74.36,
+     "son": 74.545
+    },
+    {
+     "kelime": "aynı",
+     "bas": 74.545,
+     "son": 74.917
+    },
+    {
+     "kelime": "hizaya",
+     "bas": 74.917,
+     "son": 75.474
+    },
+    {
+     "kelime": "gelmesi",
+     "bas": 75.474,
+     "son": 76.031
+    },
+    {
+     "kelime": "gerekir.",
+     "bas": 76.031,
+     "son": 76.699
+    }
+   ]
+  }
+ ]
+}

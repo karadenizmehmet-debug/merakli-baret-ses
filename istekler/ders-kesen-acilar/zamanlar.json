@@ -1,0 +1,922 @@
+{
+ "sure": 89.051,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Demir yolu rayları gibi hiç kesişmeyen doğrulara paralel doğrular denir.",
+   "bas": 0.0,
+   "son": 4.816,
+   "kelimeler": [
+    {
+     "kelime": "Demir",
+     "bas": 0.0,
+     "son": 0.362
+    },
+    {
+     "kelime": "yolu",
+     "bas": 0.362,
+     "son": 0.724
+    },
+    {
+     "kelime": "rayları",
+     "bas": 0.724,
+     "son": 1.267
+    },
+    {
+     "kelime": "gibi",
+     "bas": 1.267,
+     "son": 1.629
+    },
+    {
+     "kelime": "hiç",
+     "bas": 1.629,
+     "son": 1.81
+    },
+    {
+     "kelime": "kesişmeyen",
+     "bas": 1.81,
+     "son": 2.535
+    },
+    {
+     "kelime": "doğrulara",
+     "bas": 2.535,
+     "son": 3.259
+    },
+    {
+     "kelime": "paralel",
+     "bas": 3.259,
+     "son": 3.802
+    },
+    {
+     "kelime": "doğrular",
+     "bas": 3.802,
+     "son": 4.345
+    },
+    {
+     "kelime": "denir.",
+     "bas": 4.345,
+     "son": 4.816
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Onları kesen doğruya kesen denir.",
+   "bas": 5.166,
+   "son": 7.879,
+   "kelimeler": [
+    {
+     "kelime": "Onları",
+     "bas": 5.166,
+     "son": 5.812
+    },
+    {
+     "kelime": "kesen",
+     "bas": 5.812,
+     "son": 6.242
+    },
+    {
+     "kelime": "doğruya",
+     "bas": 6.242,
+     "son": 6.888
+    },
+    {
+     "kelime": "kesen",
+     "bas": 6.888,
+     "son": 7.319
+    },
+    {
+     "kelime": "denir.",
+     "bas": 7.319,
+     "son": 7.879
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Kesen, iki kesişme noktasında toplam sekiz açı oluşturur.",
+   "bas": 8.229,
+   "son": 12.28,
+   "kelimeler": [
+    {
+     "kelime": "Kesen,",
+     "bas": 8.229,
+     "son": 8.703
+    },
+    {
+     "kelime": "iki",
+     "bas": 8.703,
+     "son": 9.068
+    },
+    {
+     "kelime": "kesişme",
+     "bas": 9.068,
+     "son": 9.616
+    },
+    {
+     "kelime": "noktasında",
+     "bas": 9.616,
+     "son": 10.346
+    },
+    {
+     "kelime": "toplam",
+     "bas": 10.346,
+     "son": 10.711
+    },
+    {
+     "kelime": "sekiz",
+     "bas": 10.711,
+     "son": 11.076
+    },
+    {
+     "kelime": "açı",
+     "bas": 11.076,
+     "son": 11.441
+    },
+    {
+     "kelime": "oluşturur.",
+     "bas": 11.441,
+     "son": 12.28
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Kesen 60° ile geçerse sekiz açının hepsi ya 60° ya da 120° olur.",
+   "bas": 12.63,
+   "son": 18.855,
+   "kelimeler": [
+    {
+     "kelime": "Kesen",
+     "bas": 12.63,
+     "son": 13.181
+    },
+    {
+     "kelime": "60°",
+     "bas": 13.181,
+     "son": 13.456
+    },
+    {
+     "kelime": "ile",
+     "bas": 13.456,
+     "son": 14.007
+    },
+    {
+     "kelime": "geçerse",
+     "bas": 14.007,
+     "son": 14.834
+    },
+    {
+     "kelime": "sekiz",
+     "bas": 14.834,
+     "son": 15.385
+    },
+    {
+     "kelime": "açının",
+     "bas": 15.385,
+     "son": 16.211
+    },
+    {
+     "kelime": "hepsi",
+     "bas": 16.211,
+     "son": 16.762
+    },
+    {
+     "kelime": "ya",
+     "bas": 16.762,
+     "son": 17.037
+    },
+    {
+     "kelime": "60°",
+     "bas": 17.037,
+     "son": 17.313
+    },
+    {
+     "kelime": "ya",
+     "bas": 17.313,
+     "son": 17.588
+    },
+    {
+     "kelime": "da",
+     "bas": 17.588,
+     "son": 17.864
+    },
+    {
+     "kelime": "120°",
+     "bas": 17.864,
+     "son": 18.139
+    },
+    {
+     "kelime": "olur.",
+     "bas": 18.139,
+     "son": 18.855
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Dar görünenler birbirine, geniş görünenler birbirine eşittir.",
+   "bas": 19.205,
+   "son": 23.664,
+   "kelimeler": [
+    {
+     "kelime": "Dar",
+     "bas": 19.205,
+     "son": 19.397
+    },
+    {
+     "kelime": "görünenler",
+     "bas": 19.397,
+     "son": 20.166
+    },
+    {
+     "kelime": "birbirine,",
+     "bas": 20.166,
+     "son": 21.05
+    },
+    {
+     "kelime": "geniş",
+     "bas": 21.05,
+     "son": 21.435
+    },
+    {
+     "kelime": "görünenler",
+     "bas": 21.435,
+     "son": 22.204
+    },
+    {
+     "kelime": "birbirine",
+     "bas": 22.204,
+     "son": 22.972
+    },
+    {
+     "kelime": "eşittir.",
+     "bas": 22.972,
+     "son": 23.664
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "60 + 120 = 180.",
+   "bas": 24.014,
+   "son": 27.282,
+   "kelimeler": [
+    {
+     "kelime": "60",
+     "bas": 24.014,
+     "son": 24.598
+    },
+    {
+     "kelime": "+",
+     "bas": 24.598,
+     "son": 25.181
+    },
+    {
+     "kelime": "120",
+     "bas": 25.181,
+     "son": 25.765
+    },
+    {
+     "kelime": "=",
+     "bas": 25.765,
+     "son": 26.348
+    },
+    {
+     "kelime": "180.",
+     "bas": 26.348,
+     "son": 27.282
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Yöndeş açılar kesenin aynı tarafında, iki köşede aynı konumdadır.",
+   "bas": 27.632,
+   "son": 31.905,
+   "kelimeler": [
+    {
+     "kelime": "Yöndeş",
+     "bas": 27.632,
+     "son": 27.958
+    },
+    {
+     "kelime": "açılar",
+     "bas": 27.958,
+     "son": 28.447
+    },
+    {
+     "kelime": "kesenin",
+     "bas": 28.447,
+     "son": 28.937
+    },
+    {
+     "kelime": "aynı",
+     "bas": 28.937,
+     "son": 29.263
+    },
+    {
+     "kelime": "tarafında,",
+     "bas": 29.263,
+     "son": 30.013
+    },
+    {
+     "kelime": "iki",
+     "bas": 30.013,
+     "son": 30.339
+    },
+    {
+     "kelime": "köşede",
+     "bas": 30.339,
+     "son": 30.828
+    },
+    {
+     "kelime": "aynı",
+     "bas": 30.828,
+     "son": 31.155
+    },
+    {
+     "kelime": "konumdadır.",
+     "bas": 31.155,
+     "son": 31.905
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Üstteki köşeyi aşağı kaydırsan üst üste gelirler: eşittirler.",
+   "bas": 32.255,
+   "son": 38.239,
+   "kelimeler": [
+    {
+     "kelime": "Üstteki",
+     "bas": 32.255,
+     "son": 33.029
+    },
+    {
+     "kelime": "köşeyi",
+     "bas": 33.029,
+     "son": 33.802
+    },
+    {
+     "kelime": "aşağı",
+     "bas": 33.802,
+     "son": 34.576
+    },
+    {
+     "kelime": "kaydırsan",
+     "bas": 34.576,
+     "son": 35.35
+    },
+    {
+     "kelime": "üst",
+     "bas": 35.35,
+     "son": 35.608
+    },
+    {
+     "kelime": "üste",
+     "bas": 35.608,
+     "son": 36.124
+    },
+    {
+     "kelime": "gelirler:",
+     "bas": 36.124,
+     "son": 37.052
+    },
+    {
+     "kelime": "eşittirler.",
+     "bas": 37.052,
+     "son": 38.239
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "İç ters açılar iki paralelin arasında ve kesenin farklı taraflarındadır.",
+   "bas": 38.589,
+   "son": 43.27,
+   "kelimeler": [
+    {
+     "kelime": "İç",
+     "bas": 38.589,
+     "son": 38.758
+    },
+    {
+     "kelime": "ters",
+     "bas": 38.758,
+     "son": 38.928
+    },
+    {
+     "kelime": "açılar",
+     "bas": 38.928,
+     "son": 39.437
+    },
+    {
+     "kelime": "iki",
+     "bas": 39.437,
+     "son": 39.776
+    },
+    {
+     "kelime": "paralelin",
+     "bas": 39.776,
+     "son": 40.454
+    },
+    {
+     "kelime": "arasında",
+     "bas": 40.454,
+     "son": 41.133
+    },
+    {
+     "kelime": "ve",
+     "bas": 41.133,
+     "son": 41.302
+    },
+    {
+     "kelime": "kesenin",
+     "bas": 41.302,
+     "son": 41.811
+    },
+    {
+     "kelime": "farklı",
+     "bas": 41.811,
+     "son": 42.15
+    },
+    {
+     "kelime": "taraflarındadır.",
+     "bas": 42.15,
+     "son": 43.27
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Z harfinin köşeleri gibi: eşittirler.",
+   "bas": 43.62,
+   "son": 47.478,
+   "kelimeler": [
+    {
+     "kelime": "Z",
+     "bas": 43.62,
+     "son": 43.873
+    },
+    {
+     "kelime": "harfinin",
+     "bas": 43.873,
+     "son": 44.635
+    },
+    {
+     "kelime": "köşeleri",
+     "bas": 44.635,
+     "son": 45.65
+    },
+    {
+     "kelime": "gibi:",
+     "bas": 45.65,
+     "son": 46.31
+    },
+    {
+     "kelime": "eşittirler.",
+     "bas": 46.31,
+     "son": 47.478
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Dış ters açılar iki paralelin dışında ve kesenin farklı taraflarındadır.",
+   "bas": 47.828,
+   "son": 52.962,
+   "kelimeler": [
+    {
+     "kelime": "Dış",
+     "bas": 47.828,
+     "son": 48.021
+    },
+    {
+     "kelime": "ters",
+     "bas": 48.021,
+     "son": 48.214
+    },
+    {
+     "kelime": "açılar",
+     "bas": 48.214,
+     "son": 48.793
+    },
+    {
+     "kelime": "iki",
+     "bas": 48.793,
+     "son": 49.179
+    },
+    {
+     "kelime": "paralelin",
+     "bas": 49.179,
+     "son": 49.951
+    },
+    {
+     "kelime": "dışında",
+     "bas": 49.951,
+     "son": 50.53
+    },
+    {
+     "kelime": "ve",
+     "bas": 50.53,
+     "son": 50.723
+    },
+    {
+     "kelime": "kesenin",
+     "bas": 50.723,
+     "son": 51.302
+    },
+    {
+     "kelime": "farklı",
+     "bas": 51.302,
+     "son": 51.688
+    },
+    {
+     "kelime": "taraflarındadır.",
+     "bas": 51.688,
+     "son": 52.962
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Onlar da eşittir.",
+   "bas": 53.312,
+   "son": 54.384,
+   "kelimeler": [
+    {
+     "kelime": "Onlar",
+     "bas": 53.312,
+     "son": 53.637
+    },
+    {
+     "kelime": "da",
+     "bas": 53.637,
+     "son": 53.799
+    },
+    {
+     "kelime": "eşittir.",
+     "bas": 53.799,
+     "son": 54.384
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Aynı köşede bir doğru üzerinde yan yana duran iki açının toplamı 180°'dir.",
+   "bas": 54.734,
+   "son": 59.914,
+   "kelimeler": [
+    {
+     "kelime": "Aynı",
+     "bas": 54.734,
+     "son": 55.123
+    },
+    {
+     "kelime": "köşede",
+     "bas": 55.123,
+     "son": 55.708
+    },
+    {
+     "kelime": "bir",
+     "bas": 55.708,
+     "son": 55.902
+    },
+    {
+     "kelime": "doğru",
+     "bas": 55.902,
+     "son": 56.292
+    },
+    {
+     "kelime": "üzerinde",
+     "bas": 56.292,
+     "son": 57.071
+    },
+    {
+     "kelime": "yan",
+     "bas": 57.071,
+     "son": 57.265
+    },
+    {
+     "kelime": "yana",
+     "bas": 57.265,
+     "son": 57.655
+    },
+    {
+     "kelime": "duran",
+     "bas": 57.655,
+     "son": 58.044
+    },
+    {
+     "kelime": "iki",
+     "bas": 58.044,
+     "son": 58.434
+    },
+    {
+     "kelime": "açının",
+     "bas": 58.434,
+     "son": 59.018
+    },
+    {
+     "kelime": "toplamı",
+     "bas": 59.018,
+     "son": 59.602
+    },
+    {
+     "kelime": "180°'dir.",
+     "bas": 59.602,
+     "son": 59.914
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Bunlara komşu bütünler açılar denir.",
+   "bas": 60.264,
+   "son": 62.363,
+   "kelimeler": [
+    {
+     "kelime": "Bunlara",
+     "bas": 60.264,
+     "son": 60.727
+    },
+    {
+     "kelime": "komşu",
+     "bas": 60.727,
+     "son": 61.035
+    },
+    {
+     "kelime": "bütünler",
+     "bas": 61.035,
+     "son": 61.498
+    },
+    {
+     "kelime": "açılar",
+     "bas": 61.498,
+     "son": 61.961
+    },
+    {
+     "kelime": "denir.",
+     "bas": 61.961,
+     "son": 62.363
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "d₁ // d₂ ve bir açı 72° ise öbür açıları bul.",
+   "bas": 62.713,
+   "son": 68.522,
+   "kelimeler": [
+    {
+     "kelime": "d₁",
+     "bas": 62.713,
+     "son": 63.043
+    },
+    {
+     "kelime": "//",
+     "bas": 63.043,
+     "son": 63.373
+    },
+    {
+     "kelime": "d₂",
+     "bas": 63.373,
+     "son": 63.703
+    },
+    {
+     "kelime": "ve",
+     "bas": 63.703,
+     "son": 64.033
+    },
+    {
+     "kelime": "bir",
+     "bas": 64.033,
+     "son": 64.363
+    },
+    {
+     "kelime": "açı",
+     "bas": 64.363,
+     "son": 65.023
+    },
+    {
+     "kelime": "72°",
+     "bas": 65.023,
+     "son": 65.353
+    },
+    {
+     "kelime": "ise",
+     "bas": 65.353,
+     "son": 66.013
+    },
+    {
+     "kelime": "öbür",
+     "bas": 66.013,
+     "son": 66.673
+    },
+    {
+     "kelime": "açıları",
+     "bas": 66.673,
+     "son": 67.994
+    },
+    {
+     "kelime": "bul.",
+     "bas": 67.994,
+     "son": 68.522
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Ona eş olanlar 72°, yanındakiler 180 − 72 = 108°.",
+   "bas": 68.872,
+   "son": 75.925,
+   "kelimeler": [
+    {
+     "kelime": "Ona",
+     "bas": 68.872,
+     "son": 69.647
+    },
+    {
+     "kelime": "eş",
+     "bas": 69.647,
+     "son": 70.034
+    },
+    {
+     "kelime": "olanlar",
+     "bas": 70.034,
+     "son": 71.197
+    },
+    {
+     "kelime": "72°,",
+     "bas": 71.197,
+     "son": 71.817
+    },
+    {
+     "kelime": "yanındakiler",
+     "bas": 71.817,
+     "son": 73.755
+    },
+    {
+     "kelime": "180",
+     "bas": 73.755,
+     "son": 74.142
+    },
+    {
+     "kelime": "−",
+     "bas": 74.142,
+     "son": 74.53
+    },
+    {
+     "kelime": "72",
+     "bas": 74.53,
+     "son": 74.917
+    },
+    {
+     "kelime": "=",
+     "bas": 74.917,
+     "son": 75.305
+    },
+    {
+     "kelime": "108°.",
+     "bas": 75.305,
+     "son": 75.925
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Tek bir açı bilmek hepsini bulmaya yeter!",
+   "bas": 76.275,
+   "son": 78.545,
+   "kelimeler": [
+    {
+     "kelime": "Tek",
+     "bas": 76.275,
+     "son": 76.43
+    },
+    {
+     "kelime": "bir",
+     "bas": 76.43,
+     "son": 76.586
+    },
+    {
+     "kelime": "açı",
+     "bas": 76.586,
+     "son": 76.897
+    },
+    {
+     "kelime": "bilmek",
+     "bas": 76.897,
+     "son": 77.208
+    },
+    {
+     "kelime": "hepsini",
+     "bas": 77.208,
+     "son": 77.674
+    },
+    {
+     "kelime": "bulmaya",
+     "bas": 77.674,
+     "son": 78.141
+    },
+    {
+     "kelime": "yeter!",
+     "bas": 78.141,
+     "son": 78.545
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Dikkat! Bu eşitlikler yalnızca doğrular paralel olduğunda geçerlidir.",
+   "bas": 78.895,
+   "son": 84.496,
+   "kelimeler": [
+    {
+     "kelime": "Dikkat!",
+     "bas": 78.895,
+     "son": 79.473
+    },
+    {
+     "kelime": "Bu",
+     "bas": 79.473,
+     "son": 79.695
+    },
+    {
+     "kelime": "eşitlikler",
+     "bas": 79.695,
+     "son": 80.584
+    },
+    {
+     "kelime": "yalnızca",
+     "bas": 80.584,
+     "son": 81.251
+    },
+    {
+     "kelime": "doğrular",
+     "bas": 81.251,
+     "son": 81.918
+    },
+    {
+     "kelime": "paralel",
+     "bas": 81.918,
+     "son": 82.585
+    },
+    {
+     "kelime": "olduğunda",
+     "bas": 82.585,
+     "son": 83.474
+    },
+    {
+     "kelime": "geçerlidir.",
+     "bas": 83.474,
+     "son": 84.496
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Doğrular paralel değilse yöndeş açılar eşit olmaz.",
+   "bas": 84.846,
+   "son": 88.701,
+   "kelimeler": [
+    {
+     "kelime": "Doğrular",
+     "bas": 84.846,
+     "son": 85.468
+    },
+    {
+     "kelime": "paralel",
+     "bas": 85.468,
+     "son": 86.089
+    },
+    {
+     "kelime": "değilse",
+     "bas": 86.089,
+     "son": 86.711
+    },
+    {
+     "kelime": "yöndeş",
+     "bas": 86.711,
+     "son": 87.126
+    },
+    {
+     "kelime": "açılar",
+     "bas": 87.126,
+     "son": 87.747
+    },
+    {
+     "kelime": "eşit",
+     "bas": 87.747,
+     "son": 88.162
+    },
+    {
+     "kelime": "olmaz.",
+     "bas": 88.162,
+     "son": 88.701
+    }
+   ]
+  }
+ ]
+}

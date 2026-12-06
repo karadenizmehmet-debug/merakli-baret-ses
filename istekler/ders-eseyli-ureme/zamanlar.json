@@ -1,0 +1,1115 @@
+{
+ "sure": 99.546,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Her canlı bir gün ölür.",
+   "bas": 0.0,
+   "son": 3.661,
+   "kelimeler": [
+    {
+     "kelime": "Her",
+     "bas": 0.0,
+     "son": 0.482
+    },
+    {
+     "kelime": "canlı",
+     "bas": 0.482,
+     "son": 1.445
+    },
+    {
+     "kelime": "bir",
+     "bas": 1.445,
+     "son": 1.927
+    },
+    {
+     "kelime": "gün",
+     "bas": 1.927,
+     "son": 2.409
+    },
+    {
+     "kelime": "ölür.",
+     "bas": 2.409,
+     "son": 3.661
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Türünün devam etmesi için kendine benzer yeni bireyler oluşturur.",
+   "bas": 4.011,
+   "son": 7.669,
+   "kelimeler": [
+    {
+     "kelime": "Türünün",
+     "bas": 4.011,
+     "son": 4.457
+    },
+    {
+     "kelime": "devam",
+     "bas": 4.457,
+     "son": 4.755
+    },
+    {
+     "kelime": "etmesi",
+     "bas": 4.755,
+     "son": 5.201
+    },
+    {
+     "kelime": "için",
+     "bas": 5.201,
+     "son": 5.498
+    },
+    {
+     "kelime": "kendine",
+     "bas": 5.498,
+     "son": 5.944
+    },
+    {
+     "kelime": "benzer",
+     "bas": 5.944,
+     "son": 6.242
+    },
+    {
+     "kelime": "yeni",
+     "bas": 6.242,
+     "son": 6.539
+    },
+    {
+     "kelime": "bireyler",
+     "bas": 6.539,
+     "son": 6.985
+    },
+    {
+     "kelime": "oluşturur.",
+     "bas": 6.985,
+     "son": 7.669
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Buna üreme denir.",
+   "bas": 8.019,
+   "son": 9.046,
+   "kelimeler": [
+    {
+     "kelime": "Buna",
+     "bas": 8.019,
+     "son": 8.29
+    },
+    {
+     "kelime": "üreme",
+     "bas": 8.29,
+     "son": 8.695
+    },
+    {
+     "kelime": "denir.",
+     "bas": 8.695,
+     "son": 9.046
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Eşeyli üremede iki ata vardır: bir dişi ve bir erkek.",
+   "bas": 9.396,
+   "son": 13.077,
+   "kelimeler": [
+    {
+     "kelime": "Eşeyli",
+     "bas": 9.396,
+     "son": 9.917
+    },
+    {
+     "kelime": "üremede",
+     "bas": 9.917,
+     "son": 10.612
+    },
+    {
+     "kelime": "iki",
+     "bas": 10.612,
+     "son": 10.959
+    },
+    {
+     "kelime": "ata",
+     "bas": 10.959,
+     "son": 11.306
+    },
+    {
+     "kelime": "vardır:",
+     "bas": 11.306,
+     "son": 11.758
+    },
+    {
+     "kelime": "bir",
+     "bas": 11.758,
+     "son": 11.931
+    },
+    {
+     "kelime": "dişi",
+     "bas": 11.931,
+     "son": 12.279
+    },
+    {
+     "kelime": "ve",
+     "bas": 12.279,
+     "son": 12.452
+    },
+    {
+     "kelime": "bir",
+     "bas": 12.452,
+     "son": 12.626
+    },
+    {
+     "kelime": "erkek.",
+     "bas": 12.626,
+     "son": 13.077
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Yavru, bu iki atadan oluşur.",
+   "bas": 13.427,
+   "son": 15.564,
+   "kelimeler": [
+    {
+     "kelime": "Yavru,",
+     "bas": 13.427,
+     "son": 13.883
+    },
+    {
+     "kelime": "bu",
+     "bas": 13.883,
+     "son": 14.058
+    },
+    {
+     "kelime": "iki",
+     "bas": 14.058,
+     "son": 14.408
+    },
+    {
+     "kelime": "atadan",
+     "bas": 14.408,
+     "son": 14.934
+    },
+    {
+     "kelime": "oluşur.",
+     "bas": 14.934,
+     "son": 15.564
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Dişi bireyde yumurta hücresi, erkek bireyde sperm hücresi oluşur.",
+   "bas": 15.914,
+   "son": 19.926,
+   "kelimeler": [
+    {
+     "kelime": "Dişi",
+     "bas": 15.914,
+     "son": 16.246
+    },
+    {
+     "kelime": "bireyde",
+     "bas": 16.246,
+     "son": 16.743
+    },
+    {
+     "kelime": "yumurta",
+     "bas": 16.743,
+     "son": 17.24
+    },
+    {
+     "kelime": "hücresi,",
+     "bas": 17.24,
+     "son": 17.837
+    },
+    {
+     "kelime": "erkek",
+     "bas": 17.837,
+     "son": 18.169
+    },
+    {
+     "kelime": "bireyde",
+     "bas": 18.169,
+     "son": 18.666
+    },
+    {
+     "kelime": "sperm",
+     "bas": 18.666,
+     "son": 18.832
+    },
+    {
+     "kelime": "hücresi",
+     "bas": 18.832,
+     "son": 19.329
+    },
+    {
+     "kelime": "oluşur.",
+     "bas": 19.329,
+     "son": 19.926
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Bunlara üreme hücresi denir.",
+   "bas": 20.276,
+   "son": 22.07,
+   "kelimeler": [
+    {
+     "kelime": "Bunlara",
+     "bas": 20.276,
+     "son": 20.74
+    },
+    {
+     "kelime": "üreme",
+     "bas": 20.74,
+     "son": 21.204
+    },
+    {
+     "kelime": "hücresi",
+     "bas": 21.204,
+     "son": 21.668
+    },
+    {
+     "kelime": "denir.",
+     "bas": 21.668,
+     "son": 22.07
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Sperm, yumurtaya ulaşıp onunla birleşir.",
+   "bas": 22.42,
+   "son": 25.324,
+   "kelimeler": [
+    {
+     "kelime": "Sperm,",
+     "bas": 22.42,
+     "son": 22.726
+    },
+    {
+     "kelime": "yumurtaya",
+     "bas": 22.726,
+     "son": 23.49
+    },
+    {
+     "kelime": "ulaşıp",
+     "bas": 23.49,
+     "son": 24.063
+    },
+    {
+     "kelime": "onunla",
+     "bas": 24.063,
+     "son": 24.636
+    },
+    {
+     "kelime": "birleşir.",
+     "bas": 24.636,
+     "son": 25.324
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Bu birleşmeye döllenme denir.",
+   "bas": 25.674,
+   "son": 27.397,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 25.674,
+     "son": 25.836
+    },
+    {
+     "kelime": "birleşmeye",
+     "bas": 25.836,
+     "son": 26.487
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 26.487,
+     "son": 26.974
+    },
+    {
+     "kelime": "denir.",
+     "bas": 26.974,
+     "son": 27.397
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Döllenmeyle oluşan ilk hücreye zigot denir.",
+   "bas": 27.747,
+   "son": 30.85,
+   "kelimeler": [
+    {
+     "kelime": "Döllenmeyle",
+     "bas": 27.747,
+     "son": 28.543
+    },
+    {
+     "kelime": "oluşan",
+     "bas": 28.543,
+     "son": 29.139
+    },
+    {
+     "kelime": "ilk",
+     "bas": 29.139,
+     "son": 29.338
+    },
+    {
+     "kelime": "hücreye",
+     "bas": 29.338,
+     "son": 29.935
+    },
+    {
+     "kelime": "zigot",
+     "bas": 29.935,
+     "son": 30.333
+    },
+    {
+     "kelime": "denir.",
+     "bas": 30.333,
+     "son": 30.85
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Zigot defalarca bölünerek çoğalır.",
+   "bas": 31.2,
+   "son": 35.465,
+   "kelimeler": [
+    {
+     "kelime": "Zigot",
+     "bas": 31.2,
+     "son": 31.827
+    },
+    {
+     "kelime": "defalarca",
+     "bas": 31.827,
+     "son": 33.082
+    },
+    {
+     "kelime": "bölünerek",
+     "bas": 33.082,
+     "son": 34.336
+    },
+    {
+     "kelime": "çoğalır.",
+     "bas": 34.336,
+     "son": 35.465
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Hücre sayısı artar, canlı büyür ve gelişir.",
+   "bas": 35.815,
+   "son": 38.717,
+   "kelimeler": [
+    {
+     "kelime": "Hücre",
+     "bas": 35.815,
+     "son": 36.174
+    },
+    {
+     "kelime": "sayısı",
+     "bas": 36.174,
+     "son": 36.711
+    },
+    {
+     "kelime": "artar,",
+     "bas": 36.711,
+     "son": 37.177
+    },
+    {
+     "kelime": "canlı",
+     "bas": 37.177,
+     "son": 37.535
+    },
+    {
+     "kelime": "büyür",
+     "bas": 37.535,
+     "son": 37.893
+    },
+    {
+     "kelime": "ve",
+     "bas": 37.893,
+     "son": 38.072
+    },
+    {
+     "kelime": "gelişir.",
+     "bas": 38.072,
+     "son": 38.717
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Sonunda yeni bir birey oluşur.",
+   "bas": 39.067,
+   "son": 40.872,
+   "kelimeler": [
+    {
+     "kelime": "Sonunda",
+     "bas": 39.067,
+     "son": 39.534
+    },
+    {
+     "kelime": "yeni",
+     "bas": 39.534,
+     "son": 39.845
+    },
+    {
+     "kelime": "bir",
+     "bas": 39.845,
+     "son": 40.001
+    },
+    {
+     "kelime": "birey",
+     "bas": 40.001,
+     "son": 40.312
+    },
+    {
+     "kelime": "oluşur.",
+     "bas": 40.312,
+     "son": 40.872
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Yavru, özelliklerinin bir kısmını anneden, bir kısmını babadan alır.",
+   "bas": 41.222,
+   "son": 46.036,
+   "kelimeler": [
+    {
+     "kelime": "Yavru,",
+     "bas": 41.222,
+     "son": 41.707
+    },
+    {
+     "kelime": "özelliklerinin",
+     "bas": 41.707,
+     "son": 42.827
+    },
+    {
+     "kelime": "bir",
+     "bas": 42.827,
+     "son": 43.013
+    },
+    {
+     "kelime": "kısmını",
+     "bas": 43.013,
+     "son": 43.573
+    },
+    {
+     "kelime": "anneden,",
+     "bas": 43.573,
+     "son": 44.245
+    },
+    {
+     "kelime": "bir",
+     "bas": 44.245,
+     "son": 44.431
+    },
+    {
+     "kelime": "kısmını",
+     "bas": 44.431,
+     "son": 44.991
+    },
+    {
+     "kelime": "babadan",
+     "bas": 44.991,
+     "son": 45.551
+    },
+    {
+     "kelime": "alır.",
+     "bas": 45.551,
+     "son": 46.036
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Bu yüzden ikisine de benzer ama hiçbirinin aynısı değildir.",
+   "bas": 46.386,
+   "son": 50.443,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 46.386,
+     "son": 46.566
+    },
+    {
+     "kelime": "yüzden",
+     "bas": 46.566,
+     "son": 46.925
+    },
+    {
+     "kelime": "ikisine",
+     "bas": 46.925,
+     "son": 47.643
+    },
+    {
+     "kelime": "de",
+     "bas": 47.643,
+     "son": 47.822
+    },
+    {
+     "kelime": "benzer",
+     "bas": 47.822,
+     "son": 48.181
+    },
+    {
+     "kelime": "ama",
+     "bas": 48.181,
+     "son": 48.54
+    },
+    {
+     "kelime": "hiçbirinin",
+     "bas": 48.54,
+     "son": 49.258
+    },
+    {
+     "kelime": "aynısı",
+     "bas": 49.258,
+     "son": 49.797
+    },
+    {
+     "kelime": "değildir.",
+     "bas": 49.797,
+     "son": 50.443
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Aynı anne ve babanın çocukları bile birbirinden farklıdır.",
+   "bas": 50.793,
+   "son": 54.668,
+   "kelimeler": [
+    {
+     "kelime": "Aynı",
+     "bas": 50.793,
+     "son": 51.152
+    },
+    {
+     "kelime": "anne",
+     "bas": 51.152,
+     "son": 51.511
+    },
+    {
+     "kelime": "ve",
+     "bas": 51.511,
+     "son": 51.69
+    },
+    {
+     "kelime": "babanın",
+     "bas": 51.69,
+     "son": 52.228
+    },
+    {
+     "kelime": "çocukları",
+     "bas": 52.228,
+     "son": 52.946
+    },
+    {
+     "kelime": "bile",
+     "bas": 52.946,
+     "son": 53.304
+    },
+    {
+     "kelime": "birbirinden",
+     "bas": 53.304,
+     "son": 54.022
+    },
+    {
+     "kelime": "farklıdır.",
+     "bas": 54.022,
+     "son": 54.668
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Bireyler arasındaki bu farklılıklara çeşitlilik denir.",
+   "bas": 55.018,
+   "son": 58.133,
+   "kelimeler": [
+    {
+     "kelime": "Bireyler",
+     "bas": 55.018,
+     "son": 55.471
+    },
+    {
+     "kelime": "arasındaki",
+     "bas": 55.471,
+     "son": 56.227
+    },
+    {
+     "kelime": "bu",
+     "bas": 56.227,
+     "son": 56.379
+    },
+    {
+     "kelime": "farklılıklara",
+     "bas": 56.379,
+     "son": 57.135
+    },
+    {
+     "kelime": "çeşitlilik",
+     "bas": 57.135,
+     "son": 57.74
+    },
+    {
+     "kelime": "denir.",
+     "bas": 57.74,
+     "son": 58.133
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Çeşitlilik çok önemlidir.",
+   "bas": 58.483,
+   "son": 60.057,
+   "kelimeler": [
+    {
+     "kelime": "Çeşitlilik",
+     "bas": 58.483,
+     "son": 59.139
+    },
+    {
+     "kelime": "çok",
+     "bas": 59.139,
+     "son": 59.302
+    },
+    {
+     "kelime": "önemlidir.",
+     "bas": 59.302,
+     "son": 60.057
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Ortam değiştiğinde ya da bir hastalık çıktığında bazı bireyler dayanıklı olur ve tür yaşamaya devam eder.",
+   "bas": 60.407,
+   "son": 67.594,
+   "kelimeler": [
+    {
+     "kelime": "Ortam",
+     "bas": 60.407,
+     "son": 60.779
+    },
+    {
+     "kelime": "değiştiğinde",
+     "bas": 60.779,
+     "son": 61.71
+    },
+    {
+     "kelime": "ya",
+     "bas": 61.71,
+     "son": 61.896
+    },
+    {
+     "kelime": "da",
+     "bas": 61.896,
+     "son": 62.082
+    },
+    {
+     "kelime": "bir",
+     "bas": 62.082,
+     "son": 62.269
+    },
+    {
+     "kelime": "hastalık",
+     "bas": 62.269,
+     "son": 62.827
+    },
+    {
+     "kelime": "çıktığında",
+     "bas": 62.827,
+     "son": 63.572
+    },
+    {
+     "kelime": "bazı",
+     "bas": 63.572,
+     "son": 63.944
+    },
+    {
+     "kelime": "bireyler",
+     "bas": 63.944,
+     "son": 64.503
+    },
+    {
+     "kelime": "dayanıklı",
+     "bas": 64.503,
+     "son": 65.248
+    },
+    {
+     "kelime": "olur",
+     "bas": 65.248,
+     "son": 65.62
+    },
+    {
+     "kelime": "ve",
+     "bas": 65.62,
+     "son": 65.806
+    },
+    {
+     "kelime": "tür",
+     "bas": 65.806,
+     "son": 65.993
+    },
+    {
+     "kelime": "yaşamaya",
+     "bas": 65.993,
+     "son": 66.737
+    },
+    {
+     "kelime": "devam",
+     "bas": 66.737,
+     "son": 67.11
+    },
+    {
+     "kelime": "eder.",
+     "bas": 67.11,
+     "son": 67.594
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Döllenme vücudun içinde ya da dışında olabilir.",
+   "bas": 67.944,
+   "son": 70.812,
+   "kelimeler": [
+    {
+     "kelime": "Döllenme",
+     "bas": 67.944,
+     "son": 68.406
+    },
+    {
+     "kelime": "vücudun",
+     "bas": 68.406,
+     "son": 68.869
+    },
+    {
+     "kelime": "içinde",
+     "bas": 68.869,
+     "son": 69.332
+    },
+    {
+     "kelime": "ya",
+     "bas": 69.332,
+     "son": 69.486
+    },
+    {
+     "kelime": "da",
+     "bas": 69.486,
+     "son": 69.64
+    },
+    {
+     "kelime": "dışında",
+     "bas": 69.64,
+     "son": 70.102
+    },
+    {
+     "kelime": "olabilir.",
+     "bas": 70.102,
+     "son": 70.812
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "İnsan, kedi ve tavukta iç döllenme; çoğu balık ve kurbağada suda dış döllenme olur.",
+   "bas": 71.162,
+   "son": 77.234,
+   "kelimeler": [
+    {
+     "kelime": "İnsan,",
+     "bas": 71.162,
+     "son": 71.674
+    },
+    {
+     "kelime": "kedi",
+     "bas": 71.674,
+     "son": 72.068
+    },
+    {
+     "kelime": "ve",
+     "bas": 72.068,
+     "son": 72.266
+    },
+    {
+     "kelime": "tavukta",
+     "bas": 72.266,
+     "son": 72.857
+    },
+    {
+     "kelime": "iç",
+     "bas": 72.857,
+     "son": 73.054
+    },
+    {
+     "kelime": "döllenme;",
+     "bas": 73.054,
+     "son": 73.764
+    },
+    {
+     "kelime": "çoğu",
+     "bas": 73.764,
+     "son": 74.158
+    },
+    {
+     "kelime": "balık",
+     "bas": 74.158,
+     "son": 74.552
+    },
+    {
+     "kelime": "ve",
+     "bas": 74.552,
+     "son": 74.75
+    },
+    {
+     "kelime": "kurbağada",
+     "bas": 74.75,
+     "son": 75.538
+    },
+    {
+     "kelime": "suda",
+     "bas": 75.538,
+     "son": 75.932
+    },
+    {
+     "kelime": "dış",
+     "bas": 75.932,
+     "son": 76.13
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 76.13,
+     "son": 76.721
+    },
+    {
+     "kelime": "olur.",
+     "bas": 76.721,
+     "son": 77.234
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "Dikkat! Yumurtlamak eşeysiz üreme demek değildir.",
+   "bas": 77.584,
+   "son": 80.725,
+   "kelimeler": [
+    {
+     "kelime": "Dikkat!",
+     "bas": 77.584,
+     "son": 78.032
+    },
+    {
+     "kelime": "Yumurtlamak",
+     "bas": 78.032,
+     "son": 78.723
+    },
+    {
+     "kelime": "eşeysiz",
+     "bas": 78.723,
+     "son": 79.241
+    },
+    {
+     "kelime": "üreme",
+     "bas": 79.241,
+     "son": 79.759
+    },
+    {
+     "kelime": "demek",
+     "bas": 79.759,
+     "son": 80.104
+    },
+    {
+     "kelime": "değildir.",
+     "bas": 80.104,
+     "son": 80.725
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "Tavuk, balık ve kurbağa yumurtlar ama döllenme olduğu için eşeyli ürer.",
+   "bas": 81.075,
+   "son": 87.385,
+   "kelimeler": [
+    {
+     "kelime": "Tavuk,",
+     "bas": 81.075,
+     "son": 81.678
+    },
+    {
+     "kelime": "balık",
+     "bas": 81.678,
+     "son": 82.142
+    },
+    {
+     "kelime": "ve",
+     "bas": 82.142,
+     "son": 82.374
+    },
+    {
+     "kelime": "kurbağa",
+     "bas": 82.374,
+     "son": 83.07
+    },
+    {
+     "kelime": "yumurtlar",
+     "bas": 83.07,
+     "son": 83.766
+    },
+    {
+     "kelime": "ama",
+     "bas": 83.766,
+     "son": 84.23
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 84.23,
+     "son": 84.926
+    },
+    {
+     "kelime": "olduğu",
+     "bas": 84.926,
+     "son": 85.622
+    },
+    {
+     "kelime": "için",
+     "bas": 85.622,
+     "son": 86.086
+    },
+    {
+     "kelime": "eşeyli",
+     "bas": 86.086,
+     "son": 86.782
+    },
+    {
+     "kelime": "ürer.",
+     "bas": 86.782,
+     "son": 87.385
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "metin": "Eşeyli üreme: iki ata, üreme hücreleri, döllenme.",
+   "bas": 87.735,
+   "son": 92.636,
+   "kelimeler": [
+    {
+     "kelime": "Eşeyli",
+     "bas": 87.735,
+     "son": 88.391
+    },
+    {
+     "kelime": "üreme:",
+     "bas": 88.391,
+     "son": 89.179
+    },
+    {
+     "kelime": "iki",
+     "bas": 89.179,
+     "son": 89.617
+    },
+    {
+     "kelime": "ata,",
+     "bas": 89.617,
+     "son": 90.185
+    },
+    {
+     "kelime": "üreme",
+     "bas": 90.185,
+     "son": 90.842
+    },
+    {
+     "kelime": "hücreleri,",
+     "bas": 90.842,
+     "son": 91.848
+    },
+    {
+     "kelime": "döllenme.",
+     "bas": 91.848,
+     "son": 92.636
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "metin": "Yavru atalarına benzer ama aynısı değildir; bu da çeşitliliği sağlar.",
+   "bas": 92.986,
+   "son": 99.196,
+   "kelimeler": [
+    {
+     "kelime": "Yavru",
+     "bas": 92.986,
+     "son": 93.443
+    },
+    {
+     "kelime": "atalarına",
+     "bas": 93.443,
+     "son": 94.584
+    },
+    {
+     "kelime": "benzer",
+     "bas": 94.584,
+     "son": 95.041
+    },
+    {
+     "kelime": "ama",
+     "bas": 95.041,
+     "son": 95.497
+    },
+    {
+     "kelime": "aynısı",
+     "bas": 95.497,
+     "son": 96.182
+    },
+    {
+     "kelime": "değildir;",
+     "bas": 96.182,
+     "son": 97.004
+    },
+    {
+     "kelime": "bu",
+     "bas": 97.004,
+     "son": 97.232
+    },
+    {
+     "kelime": "da",
+     "bas": 97.232,
+     "son": 97.461
+    },
+    {
+     "kelime": "çeşitliliği",
+     "bas": 97.461,
+     "son": 98.602
+    },
+    {
+     "kelime": "sağlar.",
+     "bas": 98.602,
+     "son": 99.196
+    }
+   ]
+  }
+ ]
+}

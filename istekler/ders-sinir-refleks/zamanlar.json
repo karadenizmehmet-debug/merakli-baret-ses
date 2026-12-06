@@ -1,0 +1,771 @@
+{
+ "sure": 72.78,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Sinir sistemi vücudumuzun yönetim merkezidir.",
+   "bas": 0.0,
+   "son": 2.787,
+   "kelimeler": [
+    {
+     "kelime": "Sinir",
+     "bas": 0.0,
+     "son": 0.317
+    },
+    {
+     "kelime": "sistemi",
+     "bas": 0.317,
+     "son": 0.792
+    },
+    {
+     "kelime": "vücudumuzun",
+     "bas": 0.792,
+     "son": 1.583
+    },
+    {
+     "kelime": "yönetim",
+     "bas": 1.583,
+     "son": 2.059
+    },
+    {
+     "kelime": "merkezidir.",
+     "bas": 2.059,
+     "son": 2.787
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Çevremizi algılamamızı, düşünmemizi ve hareket etmemizi sağlar.",
+   "bas": 3.137,
+   "son": 8.414,
+   "kelimeler": [
+    {
+     "kelime": "Çevremizi",
+     "bas": 3.137,
+     "son": 3.943
+    },
+    {
+     "kelime": "algılamamızı,",
+     "bas": 3.943,
+     "son": 5.272
+    },
+    {
+     "kelime": "düşünmemizi",
+     "bas": 5.272,
+     "son": 6.279
+    },
+    {
+     "kelime": "ve",
+     "bas": 6.279,
+     "son": 6.48
+    },
+    {
+     "kelime": "hareket",
+     "bas": 6.48,
+     "son": 7.085
+    },
+    {
+     "kelime": "etmemizi",
+     "bas": 7.085,
+     "son": 7.89
+    },
+    {
+     "kelime": "sağlar.",
+     "bas": 7.89,
+     "son": 8.414
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Merkezî sinir sistemi beyin, beyincik, omurilik soğanı ve omurilikten oluşur; karar verir.",
+   "bas": 8.764,
+   "son": 14.849,
+   "kelimeler": [
+    {
+     "kelime": "Merkezî",
+     "bas": 8.764,
+     "son": 9.279
+    },
+    {
+     "kelime": "sinir",
+     "bas": 9.279,
+     "son": 9.623
+    },
+    {
+     "kelime": "sistemi",
+     "bas": 9.623,
+     "son": 10.139
+    },
+    {
+     "kelime": "beyin,",
+     "bas": 10.139,
+     "son": 10.586
+    },
+    {
+     "kelime": "beyincik,",
+     "bas": 10.586,
+     "son": 11.205
+    },
+    {
+     "kelime": "omurilik",
+     "bas": 11.205,
+     "son": 11.892
+    },
+    {
+     "kelime": "soğanı",
+     "bas": 11.892,
+     "son": 12.408
+    },
+    {
+     "kelime": "ve",
+     "bas": 12.408,
+     "son": 12.58
+    },
+    {
+     "kelime": "omurilikten",
+     "bas": 12.58,
+     "son": 13.439
+    },
+    {
+     "kelime": "oluşur;",
+     "bas": 13.439,
+     "son": 14.058
+    },
+    {
+     "kelime": "karar",
+     "bas": 14.058,
+     "son": 14.402
+    },
+    {
+     "kelime": "verir.",
+     "bas": 14.402,
+     "son": 14.849
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Çevresel sinir sistemi ise bütün vücuda dağılan sinirlerdir; haberleri taşır.",
+   "bas": 15.199,
+   "son": 20.532,
+   "kelimeler": [
+    {
+     "kelime": "Çevresel",
+     "bas": 15.199,
+     "son": 15.747
+    },
+    {
+     "kelime": "sinir",
+     "bas": 15.747,
+     "son": 16.112
+    },
+    {
+     "kelime": "sistemi",
+     "bas": 16.112,
+     "son": 16.66
+    },
+    {
+     "kelime": "ise",
+     "bas": 16.66,
+     "son": 17.025
+    },
+    {
+     "kelime": "bütün",
+     "bas": 17.025,
+     "son": 17.391
+    },
+    {
+     "kelime": "vücuda",
+     "bas": 17.391,
+     "son": 17.938
+    },
+    {
+     "kelime": "dağılan",
+     "bas": 17.938,
+     "son": 18.486
+    },
+    {
+     "kelime": "sinirlerdir;",
+     "bas": 18.486,
+     "son": 19.327
+    },
+    {
+     "kelime": "haberleri",
+     "bas": 19.327,
+     "son": 20.057
+    },
+    {
+     "kelime": "taşır.",
+     "bas": 20.057,
+     "son": 20.532
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Beyin düşünür, öğrenir, hatırlar.",
+   "bas": 20.882,
+   "son": 23.43,
+   "kelimeler": [
+    {
+     "kelime": "Beyin",
+     "bas": 20.882,
+     "son": 21.28
+    },
+    {
+     "kelime": "düşünür,",
+     "bas": 21.28,
+     "son": 21.997
+    },
+    {
+     "kelime": "öğrenir,",
+     "bas": 21.997,
+     "son": 22.713
+    },
+    {
+     "kelime": "hatırlar.",
+     "bas": 22.713,
+     "son": 23.43
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Beyincik dengeyi sağlar.",
+   "bas": 23.78,
+   "son": 25.266,
+   "kelimeler": [
+    {
+     "kelime": "Beyincik",
+     "bas": 23.78,
+     "son": 24.298
+    },
+    {
+     "kelime": "dengeyi",
+     "bas": 24.298,
+     "son": 24.816
+    },
+    {
+     "kelime": "sağlar.",
+     "bas": 24.816,
+     "son": 25.266
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Omurilik soğanı kalp atışı ve solunum gibi istemsiz işleri yönetir.",
+   "bas": 25.616,
+   "son": 29.664,
+   "kelimeler": [
+    {
+     "kelime": "Omurilik",
+     "bas": 25.616,
+     "son": 26.224
+    },
+    {
+     "kelime": "soğanı",
+     "bas": 26.224,
+     "son": 26.681
+    },
+    {
+     "kelime": "kalp",
+     "bas": 26.681,
+     "son": 26.833
+    },
+    {
+     "kelime": "atışı",
+     "bas": 26.833,
+     "son": 27.29
+    },
+    {
+     "kelime": "ve",
+     "bas": 27.29,
+     "son": 27.442
+    },
+    {
+     "kelime": "solunum",
+     "bas": 27.442,
+     "son": 27.898
+    },
+    {
+     "kelime": "gibi",
+     "bas": 27.898,
+     "son": 28.203
+    },
+    {
+     "kelime": "istemsiz",
+     "bas": 28.203,
+     "son": 28.659
+    },
+    {
+     "kelime": "işleri",
+     "bas": 28.659,
+     "son": 29.116
+    },
+    {
+     "kelime": "yönetir.",
+     "bas": 29.116,
+     "son": 29.664
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Omurilik refleks merkezidir.",
+   "bas": 30.014,
+   "son": 31.78,
+   "kelimeler": [
+    {
+     "kelime": "Omurilik",
+     "bas": 30.014,
+     "son": 30.68
+    },
+    {
+     "kelime": "refleks",
+     "bas": 30.68,
+     "son": 31.013
+    },
+    {
+     "kelime": "merkezidir.",
+     "bas": 31.013,
+     "son": 31.78
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Elin sıcak ütüye değdiğinde haber omuriliğe gider, omurilik hemen “elini çek!” emrini verir.",
+   "bas": 32.13,
+   "son": 38.045,
+   "kelimeler": [
+    {
+     "kelime": "Elin",
+     "bas": 32.13,
+     "son": 32.457
+    },
+    {
+     "kelime": "sıcak",
+     "bas": 32.457,
+     "son": 32.784
+    },
+    {
+     "kelime": "ütüye",
+     "bas": 32.784,
+     "son": 33.274
+    },
+    {
+     "kelime": "değdiğinde",
+     "bas": 33.274,
+     "son": 33.927
+    },
+    {
+     "kelime": "haber",
+     "bas": 33.927,
+     "son": 34.254
+    },
+    {
+     "kelime": "omuriliğe",
+     "bas": 34.254,
+     "son": 35.071
+    },
+    {
+     "kelime": "gider,",
+     "bas": 35.071,
+     "son": 35.496
+    },
+    {
+     "kelime": "omurilik",
+     "bas": 35.496,
+     "son": 36.15
+    },
+    {
+     "kelime": "hemen",
+     "bas": 36.15,
+     "son": 36.477
+    },
+    {
+     "kelime": "“elini",
+     "bas": 36.477,
+     "son": 36.967
+    },
+    {
+     "kelime": "çek!”",
+     "bas": 36.967,
+     "son": 37.13
+    },
+    {
+     "kelime": "emrini",
+     "bas": 37.13,
+     "son": 37.62
+    },
+    {
+     "kelime": "verir.",
+     "bas": 37.62,
+     "son": 38.045
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Beyne gidip dönmeyi beklemez.",
+   "bas": 38.395,
+   "son": 40.715,
+   "kelimeler": [
+    {
+     "kelime": "Beyne",
+     "bas": 38.395,
+     "son": 38.833
+    },
+    {
+     "kelime": "gidip",
+     "bas": 38.833,
+     "son": 39.271
+    },
+    {
+     "kelime": "dönmeyi",
+     "bas": 39.271,
+     "son": 39.927
+    },
+    {
+     "kelime": "beklemez.",
+     "bas": 39.927,
+     "son": 40.715
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Bu çok hızlı, istemsiz tepkiye refleks denir.",
+   "bas": 41.065,
+   "son": 43.66,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 41.065,
+     "son": 41.236
+    },
+    {
+     "kelime": "çok",
+     "bas": 41.236,
+     "son": 41.407
+    },
+    {
+     "kelime": "hızlı,",
+     "bas": 41.407,
+     "son": 41.851
+    },
+    {
+     "kelime": "istemsiz",
+     "bas": 41.851,
+     "son": 42.363
+    },
+    {
+     "kelime": "tepkiye",
+     "bas": 42.363,
+     "son": 42.875
+    },
+    {
+     "kelime": "refleks",
+     "bas": 42.875,
+     "son": 43.216
+    },
+    {
+     "kelime": "denir.",
+     "bas": 43.216,
+     "son": 43.66
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Refleks örnekleri: göze yaklaşan cisimle göz kırpma, çiviye basınca ayağı kaldırma, dizine hafifçe vurulunca bacağın sıçraması.",
+   "bas": 44.01,
+   "son": 52.538,
+   "kelimeler": [
+    {
+     "kelime": "Refleks",
+     "bas": 44.01,
+     "son": 44.362
+    },
+    {
+     "kelime": "örnekleri:",
+     "bas": 44.362,
+     "son": 45.173
+    },
+    {
+     "kelime": "göze",
+     "bas": 45.173,
+     "son": 45.525
+    },
+    {
+     "kelime": "yaklaşan",
+     "bas": 45.525,
+     "son": 46.054
+    },
+    {
+     "kelime": "cisimle",
+     "bas": 46.054,
+     "son": 46.582
+    },
+    {
+     "kelime": "göz",
+     "bas": 46.582,
+     "son": 46.759
+    },
+    {
+     "kelime": "kırpma,",
+     "bas": 46.759,
+     "son": 47.217
+    },
+    {
+     "kelime": "çiviye",
+     "bas": 47.217,
+     "son": 47.745
+    },
+    {
+     "kelime": "basınca",
+     "bas": 47.745,
+     "son": 48.274
+    },
+    {
+     "kelime": "ayağı",
+     "bas": 48.274,
+     "son": 48.802
+    },
+    {
+     "kelime": "kaldırma,",
+     "bas": 48.802,
+     "son": 49.437
+    },
+    {
+     "kelime": "dizine",
+     "bas": 49.437,
+     "son": 49.965
+    },
+    {
+     "kelime": "hafifçe",
+     "bas": 49.965,
+     "son": 50.494
+    },
+    {
+     "kelime": "vurulunca",
+     "bas": 50.494,
+     "son": 51.199
+    },
+    {
+     "kelime": "bacağın",
+     "bas": 51.199,
+     "son": 51.727
+    },
+    {
+     "kelime": "sıçraması.",
+     "bas": 51.727,
+     "son": 52.538
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Dikkat! Bisiklet sürmek, klavyede hızlı yazmak refleks değildir.",
+   "bas": 52.888,
+   "son": 57.423,
+   "kelimeler": [
+    {
+     "kelime": "Dikkat!",
+     "bas": 52.888,
+     "son": 53.455
+    },
+    {
+     "kelime": "Bisiklet",
+     "bas": 53.455,
+     "son": 54.109
+    },
+    {
+     "kelime": "sürmek,",
+     "bas": 54.109,
+     "son": 54.676
+    },
+    {
+     "kelime": "klavyede",
+     "bas": 54.676,
+     "son": 55.33
+    },
+    {
+     "kelime": "hızlı",
+     "bas": 55.33,
+     "son": 55.766
+    },
+    {
+     "kelime": "yazmak",
+     "bas": 55.766,
+     "son": 56.202
+    },
+    {
+     "kelime": "refleks",
+     "bas": 56.202,
+     "son": 56.638
+    },
+    {
+     "kelime": "değildir.",
+     "bas": 56.638,
+     "son": 57.423
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Bunlar öğrenilmiş alışkanlıklardır.",
+   "bas": 57.773,
+   "son": 60.071,
+   "kelimeler": [
+    {
+     "kelime": "Bunlar",
+     "bas": 57.773,
+     "son": 58.138
+    },
+    {
+     "kelime": "öğrenilmiş",
+     "bas": 58.138,
+     "son": 58.867
+    },
+    {
+     "kelime": "alışkanlıklardır.",
+     "bas": 58.867,
+     "son": 60.071
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Refleks doğuştan gelir, öğrenilmez.",
+   "bas": 60.421,
+   "son": 62.953,
+   "kelimeler": [
+    {
+     "kelime": "Refleks",
+     "bas": 60.421,
+     "son": 60.836
+    },
+    {
+     "kelime": "doğuştan",
+     "bas": 60.836,
+     "son": 61.459
+    },
+    {
+     "kelime": "gelir,",
+     "bas": 61.459,
+     "son": 61.998
+    },
+    {
+     "kelime": "öğrenilmez.",
+     "bas": 61.998,
+     "son": 62.953
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Merkezî sinir sistemi karar verir, çevresel sinir sistemi haberi taşır.",
+   "bas": 63.303,
+   "son": 67.963,
+   "kelimeler": [
+    {
+     "kelime": "Merkezî",
+     "bas": 63.303,
+     "son": 63.837
+    },
+    {
+     "kelime": "sinir",
+     "bas": 63.837,
+     "son": 64.192
+    },
+    {
+     "kelime": "sistemi",
+     "bas": 64.192,
+     "son": 64.726
+    },
+    {
+     "kelime": "karar",
+     "bas": 64.726,
+     "son": 65.082
+    },
+    {
+     "kelime": "verir,",
+     "bas": 65.082,
+     "son": 65.544
+    },
+    {
+     "kelime": "çevresel",
+     "bas": 65.544,
+     "son": 66.078
+    },
+    {
+     "kelime": "sinir",
+     "bas": 66.078,
+     "son": 66.434
+    },
+    {
+     "kelime": "sistemi",
+     "bas": 66.434,
+     "son": 66.967
+    },
+    {
+     "kelime": "haberi",
+     "bas": 66.967,
+     "son": 67.501
+    },
+    {
+     "kelime": "taşır.",
+     "bas": 67.501,
+     "son": 67.963
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Refleks; istemsiz, hızlı ve doğuştandır, omurilik yönetir.",
+   "bas": 68.313,
+   "son": 72.43,
+   "kelimeler": [
+    {
+     "kelime": "Refleks;",
+     "bas": 68.313,
+     "son": 68.813
+    },
+    {
+     "kelime": "istemsiz,",
+     "bas": 68.813,
+     "son": 69.506
+    },
+    {
+     "kelime": "hızlı",
+     "bas": 69.506,
+     "son": 69.891
+    },
+    {
+     "kelime": "ve",
+     "bas": 69.891,
+     "son": 70.083
+    },
+    {
+     "kelime": "doğuştandır,",
+     "bas": 70.083,
+     "son": 70.968
+    },
+    {
+     "kelime": "omurilik",
+     "bas": 70.968,
+     "son": 71.737
+    },
+    {
+     "kelime": "yönetir.",
+     "bas": 71.737,
+     "son": 72.43
+    }
+   ]
+  }
+ ]
+}

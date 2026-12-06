@@ -1,0 +1,999 @@
+{
+ "sure": 91.003,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Bazı canlılar yavru oluşturmak için bir eşe ihtiyaç duymaz.",
+   "bas": 0.0,
+   "son": 4.067,
+   "kelimeler": [
+    {
+     "kelime": "Bazı",
+     "bas": 0.0,
+     "son": 0.377
+    },
+    {
+     "kelime": "canlılar",
+     "bas": 0.377,
+     "son": 0.941
+    },
+    {
+     "kelime": "yavru",
+     "bas": 0.941,
+     "son": 1.318
+    },
+    {
+     "kelime": "oluşturmak",
+     "bas": 1.318,
+     "son": 2.071
+    },
+    {
+     "kelime": "için",
+     "bas": 2.071,
+     "son": 2.448
+    },
+    {
+     "kelime": "bir",
+     "bas": 2.448,
+     "son": 2.636
+    },
+    {
+     "kelime": "eşe",
+     "bas": 2.636,
+     "son": 3.013
+    },
+    {
+     "kelime": "ihtiyaç",
+     "bas": 3.013,
+     "son": 3.577
+    },
+    {
+     "kelime": "duymaz.",
+     "bas": 3.577,
+     "son": 4.067
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Tek bir ata kendi başına yeni bireyler oluşturur.",
+   "bas": 4.417,
+   "son": 7.248,
+   "kelimeler": [
+    {
+     "kelime": "Tek",
+     "bas": 4.417,
+     "son": 4.569
+    },
+    {
+     "kelime": "bir",
+     "bas": 4.569,
+     "son": 4.721
+    },
+    {
+     "kelime": "ata",
+     "bas": 4.721,
+     "son": 5.026
+    },
+    {
+     "kelime": "kendi",
+     "bas": 5.026,
+     "son": 5.33
+    },
+    {
+     "kelime": "başına",
+     "bas": 5.33,
+     "son": 5.787
+    },
+    {
+     "kelime": "yeni",
+     "bas": 5.787,
+     "son": 6.091
+    },
+    {
+     "kelime": "bireyler",
+     "bas": 6.091,
+     "son": 6.548
+    },
+    {
+     "kelime": "oluşturur.",
+     "bas": 6.548,
+     "son": 7.248
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Buna eşeysiz üreme denir.",
+   "bas": 7.598,
+   "son": 10.867,
+   "kelimeler": [
+    {
+     "kelime": "Buna",
+     "bas": 7.598,
+     "son": 8.215
+    },
+    {
+     "kelime": "eşeysiz",
+     "bas": 8.215,
+     "son": 9.14
+    },
+    {
+     "kelime": "üreme",
+     "bas": 9.14,
+     "son": 10.065
+    },
+    {
+     "kelime": "denir.",
+     "bas": 10.065,
+     "son": 10.867
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Eşeysiz üremede üreme hücresi yoktur, döllenme olmaz.",
+   "bas": 11.217,
+   "son": 15.372,
+   "kelimeler": [
+    {
+     "kelime": "Eşeysiz",
+     "bas": 11.217,
+     "son": 11.805
+    },
+    {
+     "kelime": "üremede",
+     "bas": 11.805,
+     "son": 12.589
+    },
+    {
+     "kelime": "üreme",
+     "bas": 12.589,
+     "son": 13.177
+    },
+    {
+     "kelime": "hücresi",
+     "bas": 13.177,
+     "son": 13.765
+    },
+    {
+     "kelime": "yoktur,",
+     "bas": 13.765,
+     "son": 14.275
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 14.275,
+     "son": 14.863
+    },
+    {
+     "kelime": "olmaz.",
+     "bas": 14.863,
+     "son": 15.372
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Yavru, atasının tıpatıp aynısıdır.",
+   "bas": 15.722,
+   "son": 18.444,
+   "kelimeler": [
+    {
+     "kelime": "Yavru,",
+     "bas": 15.722,
+     "son": 16.221
+    },
+    {
+     "kelime": "atasının",
+     "bas": 16.221,
+     "son": 16.987
+    },
+    {
+     "kelime": "tıpatıp",
+     "bas": 16.987,
+     "son": 17.562
+    },
+    {
+     "kelime": "aynısıdır.",
+     "bas": 17.562,
+     "son": 18.444
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Fotokopi makinesi gibi düşün!",
+   "bas": 18.794,
+   "son": 20.491,
+   "kelimeler": [
+    {
+     "kelime": "Fotokopi",
+     "bas": 18.794,
+     "son": 19.333
+    },
+    {
+     "kelime": "makinesi",
+     "bas": 19.333,
+     "son": 19.872
+    },
+    {
+     "kelime": "gibi",
+     "bas": 19.872,
+     "son": 20.141
+    },
+    {
+     "kelime": "düşün!",
+     "bas": 20.141,
+     "son": 20.491
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Bölünme: Tek hücreli canlı ikiye ayrılır.",
+   "bas": 20.841,
+   "son": 23.714,
+   "kelimeler": [
+    {
+     "kelime": "Bölünme:",
+     "bas": 20.841,
+     "son": 21.48
+    },
+    {
+     "kelime": "Tek",
+     "bas": 21.48,
+     "son": 21.657
+    },
+    {
+     "kelime": "hücreli",
+     "bas": 21.657,
+     "son": 22.189
+    },
+    {
+     "kelime": "canlı",
+     "bas": 22.189,
+     "son": 22.544
+    },
+    {
+     "kelime": "ikiye",
+     "bas": 22.544,
+     "son": 23.076
+    },
+    {
+     "kelime": "ayrılır.",
+     "bas": 23.076,
+     "son": 23.714
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Ata ortadan kalkar, yerine iki yeni canlı oluşur.",
+   "bas": 24.064,
+   "son": 27.531,
+   "kelimeler": [
+    {
+     "kelime": "Ata",
+     "bas": 24.064,
+     "son": 24.407
+    },
+    {
+     "kelime": "ortadan",
+     "bas": 24.407,
+     "son": 24.922
+    },
+    {
+     "kelime": "kalkar,",
+     "bas": 24.922,
+     "son": 25.368
+    },
+    {
+     "kelime": "yerine",
+     "bas": 25.368,
+     "son": 25.883
+    },
+    {
+     "kelime": "iki",
+     "bas": 25.883,
+     "son": 26.226
+    },
+    {
+     "kelime": "yeni",
+     "bas": 26.226,
+     "son": 26.57
+    },
+    {
+     "kelime": "canlı",
+     "bas": 26.57,
+     "son": 26.913
+    },
+    {
+     "kelime": "oluşur.",
+     "bas": 26.913,
+     "son": 27.531
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Örnek: amip, bakteri, öglena, terliksi hayvan.",
+   "bas": 27.881,
+   "son": 32.134,
+   "kelimeler": [
+    {
+     "kelime": "Örnek:",
+     "bas": 27.881,
+     "son": 28.495
+    },
+    {
+     "kelime": "amip,",
+     "bas": 28.495,
+     "son": 29.109
+    },
+    {
+     "kelime": "bakteri,",
+     "bas": 29.109,
+     "son": 29.96
+    },
+    {
+     "kelime": "öglena,",
+     "bas": 29.96,
+     "son": 30.811
+    },
+    {
+     "kelime": "terliksi",
+     "bas": 30.811,
+     "son": 31.519
+    },
+    {
+     "kelime": "hayvan.",
+     "bas": 31.519,
+     "son": 32.134
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Tomurcuklanma: Atanın vücudunda bir çıkıntı (tomurcuk) oluşur.",
+   "bas": 32.484,
+   "son": 36.811,
+   "kelimeler": [
+    {
+     "kelime": "Tomurcuklanma:",
+     "bas": 32.484,
+     "son": 33.528
+    },
+    {
+     "kelime": "Atanın",
+     "bas": 33.528,
+     "son": 34.088
+    },
+    {
+     "kelime": "vücudunda",
+     "bas": 34.088,
+     "son": 34.834
+    },
+    {
+     "kelime": "bir",
+     "bas": 34.834,
+     "son": 35.021
+    },
+    {
+     "kelime": "çıkıntı",
+     "bas": 35.021,
+     "son": 35.58
+    },
+    {
+     "kelime": "(tomurcuk)",
+     "bas": 35.58,
+     "son": 36.14
+    },
+    {
+     "kelime": "oluşur.",
+     "bas": 36.14,
+     "son": 36.811
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Tomurcuk büyür; ayrılır ya da bağlı kalır.",
+   "bas": 37.161,
+   "son": 40.342,
+   "kelimeler": [
+    {
+     "kelime": "Tomurcuk",
+     "bas": 37.161,
+     "son": 37.789
+    },
+    {
+     "kelime": "büyür;",
+     "bas": 37.789,
+     "son": 38.333
+    },
+    {
+     "kelime": "ayrılır",
+     "bas": 38.333,
+     "son": 38.961
+    },
+    {
+     "kelime": "ya",
+     "bas": 38.961,
+     "son": 39.17
+    },
+    {
+     "kelime": "da",
+     "bas": 39.17,
+     "son": 39.38
+    },
+    {
+     "kelime": "bağlı",
+     "bas": 39.38,
+     "son": 39.798
+    },
+    {
+     "kelime": "kalır.",
+     "bas": 39.798,
+     "son": 40.342
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Örnek: bira mayası, hidra.",
+   "bas": 40.692,
+   "son": 42.879,
+   "kelimeler": [
+    {
+     "kelime": "Örnek:",
+     "bas": 40.692,
+     "son": 41.219
+    },
+    {
+     "kelime": "bira",
+     "bas": 41.219,
+     "son": 41.624
+    },
+    {
+     "kelime": "mayası,",
+     "bas": 41.624,
+     "son": 42.353
+    },
+    {
+     "kelime": "hidra.",
+     "bas": 42.353,
+     "son": 42.879
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Vejetatif üreme yalnızca bitkilerde olur.",
+   "bas": 43.229,
+   "son": 46.057,
+   "kelimeler": [
+    {
+     "kelime": "Vejetatif",
+     "bas": 43.229,
+     "son": 43.911
+    },
+    {
+     "kelime": "üreme",
+     "bas": 43.911,
+     "son": 44.422
+    },
+    {
+     "kelime": "yalnızca",
+     "bas": 44.422,
+     "son": 44.933
+    },
+    {
+     "kelime": "bitkilerde",
+     "bas": 44.933,
+     "son": 45.614
+    },
+    {
+     "kelime": "olur.",
+     "bas": 45.614,
+     "son": 46.057
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Gövde, kök ya da yaprak parçasından yeni bitki yetişir.",
+   "bas": 46.407,
+   "son": 50.177,
+   "kelimeler": [
+    {
+     "kelime": "Gövde,",
+     "bas": 46.407,
+     "son": 46.918
+    },
+    {
+     "kelime": "kök",
+     "bas": 46.918,
+     "son": 47.114
+    },
+    {
+     "kelime": "ya",
+     "bas": 47.114,
+     "son": 47.31
+    },
+    {
+     "kelime": "da",
+     "bas": 47.31,
+     "son": 47.507
+    },
+    {
+     "kelime": "yaprak",
+     "bas": 47.507,
+     "son": 47.899
+    },
+    {
+     "kelime": "parçasından",
+     "bas": 47.899,
+     "son": 48.685
+    },
+    {
+     "kelime": "yeni",
+     "bas": 48.685,
+     "son": 49.077
+    },
+    {
+     "kelime": "bitki",
+     "bas": 49.077,
+     "son": 49.47
+    },
+    {
+     "kelime": "yetişir.",
+     "bas": 49.47,
+     "son": 50.177
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Örnek: patates, çilek, söğüt, menekşe, soğan.",
+   "bas": 50.527,
+   "son": 54.684,
+   "kelimeler": [
+    {
+     "kelime": "Örnek:",
+     "bas": 50.527,
+     "son": 51.141
+    },
+    {
+     "kelime": "patates,",
+     "bas": 51.141,
+     "son": 51.991
+    },
+    {
+     "kelime": "çilek,",
+     "bas": 51.991,
+     "son": 52.605
+    },
+    {
+     "kelime": "söğüt,",
+     "bas": 52.605,
+     "son": 53.219
+    },
+    {
+     "kelime": "menekşe,",
+     "bas": 53.219,
+     "son": 54.069
+    },
+    {
+     "kelime": "soğan.",
+     "bas": 54.069,
+     "son": 54.684
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Rejenerasyon: Canlıdan kopan parça eksiklerini tamamlar ve yeni bir birey olur.",
+   "bas": 55.034,
+   "son": 60.279,
+   "kelimeler": [
+    {
+     "kelime": "Rejenerasyon:",
+     "bas": 55.034,
+     "son": 56.04
+    },
+    {
+     "kelime": "Canlıdan",
+     "bas": 56.04,
+     "son": 56.578
+    },
+    {
+     "kelime": "kopan",
+     "bas": 56.578,
+     "son": 56.938
+    },
+    {
+     "kelime": "parça",
+     "bas": 56.938,
+     "son": 57.297
+    },
+    {
+     "kelime": "eksiklerini",
+     "bas": 57.297,
+     "son": 58.195
+    },
+    {
+     "kelime": "tamamlar",
+     "bas": 58.195,
+     "son": 58.734
+    },
+    {
+     "kelime": "ve",
+     "bas": 58.734,
+     "son": 58.914
+    },
+    {
+     "kelime": "yeni",
+     "bas": 58.914,
+     "son": 59.273
+    },
+    {
+     "kelime": "bir",
+     "bas": 59.273,
+     "son": 59.453
+    },
+    {
+     "kelime": "birey",
+     "bas": 59.453,
+     "son": 59.812
+    },
+    {
+     "kelime": "olur.",
+     "bas": 59.812,
+     "son": 60.279
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Örnek: deniz yıldızı, planarya.",
+   "bas": 60.629,
+   "son": 63.109,
+   "kelimeler": [
+    {
+     "kelime": "Örnek:",
+     "bas": 60.629,
+     "son": 61.176
+    },
+    {
+     "kelime": "deniz",
+     "bas": 61.176,
+     "son": 61.596
+    },
+    {
+     "kelime": "yıldızı,",
+     "bas": 61.596,
+     "son": 62.353
+    },
+    {
+     "kelime": "planarya.",
+     "bas": 62.353,
+     "son": 63.109
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Dikkat! Kertenkelenin kopan kuyruğunu yeniden çıkarması üreme değildir.",
+   "bas": 63.459,
+   "son": 69.231,
+   "kelimeler": [
+    {
+     "kelime": "Dikkat!",
+     "bas": 63.459,
+     "son": 64.011
+    },
+    {
+     "kelime": "Kertenkelenin",
+     "bas": 64.011,
+     "son": 65.072
+    },
+    {
+     "kelime": "kopan",
+     "bas": 65.072,
+     "son": 65.496
+    },
+    {
+     "kelime": "kuyruğunu",
+     "bas": 65.496,
+     "son": 66.345
+    },
+    {
+     "kelime": "yeniden",
+     "bas": 66.345,
+     "son": 66.982
+    },
+    {
+     "kelime": "çıkarması",
+     "bas": 66.982,
+     "son": 67.831
+    },
+    {
+     "kelime": "üreme",
+     "bas": 67.831,
+     "son": 68.467
+    },
+    {
+     "kelime": "değildir.",
+     "bas": 68.467,
+     "son": 69.231
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Yeni birey oluşmaz, yalnızca onarım olur.",
+   "bas": 69.581,
+   "son": 72.221,
+   "kelimeler": [
+    {
+     "kelime": "Yeni",
+     "bas": 69.581,
+     "son": 69.907
+    },
+    {
+     "kelime": "birey",
+     "bas": 69.907,
+     "son": 70.233
+    },
+    {
+     "kelime": "oluşmaz,",
+     "bas": 70.233,
+     "son": 70.82
+    },
+    {
+     "kelime": "yalnızca",
+     "bas": 70.82,
+     "son": 71.309
+    },
+    {
+     "kelime": "onarım",
+     "bas": 71.309,
+     "son": 71.797
+    },
+    {
+     "kelime": "olur.",
+     "bas": 71.797,
+     "son": 72.221
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Eşeysiz üreme hızlıdır: kısa sürede çok sayıda birey oluşur.",
+   "bas": 72.571,
+   "son": 76.47,
+   "kelimeler": [
+    {
+     "kelime": "Eşeysiz",
+     "bas": 72.571,
+     "son": 73.054
+    },
+    {
+     "kelime": "üreme",
+     "bas": 73.054,
+     "son": 73.538
+    },
+    {
+     "kelime": "hızlıdır:",
+     "bas": 73.538,
+     "son": 74.118
+    },
+    {
+     "kelime": "kısa",
+     "bas": 74.118,
+     "son": 74.44
+    },
+    {
+     "kelime": "sürede",
+     "bas": 74.44,
+     "son": 74.923
+    },
+    {
+     "kelime": "çok",
+     "bas": 74.923,
+     "son": 75.084
+    },
+    {
+     "kelime": "sayıda",
+     "bas": 75.084,
+     "son": 75.567
+    },
+    {
+     "kelime": "birey",
+     "bas": 75.567,
+     "son": 75.89
+    },
+    {
+     "kelime": "oluşur.",
+     "bas": 75.89,
+     "son": 76.47
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "Ama hepsi aynı olduğu için çeşitlilik yoktur; bir hastalık hepsini birden etkileyebilir.",
+   "bas": 76.82,
+   "son": 81.809,
+   "kelimeler": [
+    {
+     "kelime": "Ama",
+     "bas": 76.82,
+     "son": 77.12
+    },
+    {
+     "kelime": "hepsi",
+     "bas": 77.12,
+     "son": 77.421
+    },
+    {
+     "kelime": "aynı",
+     "bas": 77.421,
+     "son": 77.721
+    },
+    {
+     "kelime": "olduğu",
+     "bas": 77.721,
+     "son": 78.172
+    },
+    {
+     "kelime": "için",
+     "bas": 78.172,
+     "son": 78.473
+    },
+    {
+     "kelime": "çeşitlilik",
+     "bas": 78.473,
+     "son": 79.074
+    },
+    {
+     "kelime": "yoktur;",
+     "bas": 79.074,
+     "son": 79.465
+    },
+    {
+     "kelime": "bir",
+     "bas": 79.465,
+     "son": 79.615
+    },
+    {
+     "kelime": "hastalık",
+     "bas": 79.615,
+     "son": 80.066
+    },
+    {
+     "kelime": "hepsini",
+     "bas": 80.066,
+     "son": 80.517
+    },
+    {
+     "kelime": "birden",
+     "bas": 80.517,
+     "son": 80.817
+    },
+    {
+     "kelime": "etkileyebilir.",
+     "bas": 80.817,
+     "son": 81.809
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "Eşeyli üremede iki ata ve döllenme vardır, yavru farklıdır.",
+   "bas": 82.159,
+   "son": 86.298,
+   "kelimeler": [
+    {
+     "kelime": "Eşeyli",
+     "bas": 82.159,
+     "son": 82.694
+    },
+    {
+     "kelime": "üremede",
+     "bas": 82.694,
+     "son": 83.408
+    },
+    {
+     "kelime": "iki",
+     "bas": 83.408,
+     "son": 83.765
+    },
+    {
+     "kelime": "ata",
+     "bas": 83.765,
+     "son": 84.121
+    },
+    {
+     "kelime": "ve",
+     "bas": 84.121,
+     "son": 84.3
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 84.3,
+     "son": 84.835
+    },
+    {
+     "kelime": "vardır,",
+     "bas": 84.835,
+     "son": 85.299
+    },
+    {
+     "kelime": "yavru",
+     "bas": 85.299,
+     "son": 85.655
+    },
+    {
+     "kelime": "farklıdır.",
+     "bas": 85.655,
+     "son": 86.298
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "Eşeysiz üremede tek ata vardır, döllenme yoktur, yavru aynıdır.",
+   "bas": 86.648,
+   "son": 90.653,
+   "kelimeler": [
+    {
+     "kelime": "Eşeysiz",
+     "bas": 86.648,
+     "son": 87.152
+    },
+    {
+     "kelime": "üremede",
+     "bas": 87.152,
+     "son": 87.826
+    },
+    {
+     "kelime": "tek",
+     "bas": 87.826,
+     "son": 87.994
+    },
+    {
+     "kelime": "ata",
+     "bas": 87.994,
+     "son": 88.331
+    },
+    {
+     "kelime": "vardır,",
+     "bas": 88.331,
+     "son": 88.768
+    },
+    {
+     "kelime": "döllenme",
+     "bas": 88.768,
+     "son": 89.273
+    },
+    {
+     "kelime": "yoktur,",
+     "bas": 89.273,
+     "son": 89.71
+    },
+    {
+     "kelime": "yavru",
+     "bas": 89.71,
+     "son": 90.047
+    },
+    {
+     "kelime": "aynıdır.",
+     "bas": 90.047,
+     "son": 90.653
+    }
+   ]
+  }
+ ]
+}

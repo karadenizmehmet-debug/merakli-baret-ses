@@ -1,0 +1,943 @@
+{
+ "sure": 81.553,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Bisiklet tekerleği bir tam tur dönünce ne kadar yol alır?",
+   "bas": 0.0,
+   "son": 3.245,
+   "kelimeler": [
+    {
+     "kelime": "Bisiklet",
+     "bas": 0.0,
+     "son": 0.497
+    },
+    {
+     "kelime": "tekerleği",
+     "bas": 0.497,
+     "son": 1.159
+    },
+    {
+     "kelime": "bir",
+     "bas": 1.159,
+     "son": 1.325
+    },
+    {
+     "kelime": "tam",
+     "bas": 1.325,
+     "son": 1.49
+    },
+    {
+     "kelime": "tur",
+     "bas": 1.49,
+     "son": 1.656
+    },
+    {
+     "kelime": "dönünce",
+     "bas": 1.656,
+     "son": 2.153
+    },
+    {
+     "kelime": "ne",
+     "bas": 2.153,
+     "son": 2.318
+    },
+    {
+     "kelime": "kadar",
+     "bas": 2.318,
+     "son": 2.649
+    },
+    {
+     "kelime": "yol",
+     "bas": 2.649,
+     "son": 2.815
+    },
+    {
+     "kelime": "alır?",
+     "bas": 2.815,
+     "son": 3.245
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Bu sorunun cevabı matematiğin en ünlü sayılarından birinde saklı: pi.",
+   "bas": 3.595,
+   "son": 8.032,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 3.595,
+     "son": 3.759
+    },
+    {
+     "kelime": "sorunun",
+     "bas": 3.759,
+     "son": 4.248
+    },
+    {
+     "kelime": "cevabı",
+     "bas": 4.248,
+     "son": 4.737
+    },
+    {
+     "kelime": "matematiğin",
+     "bas": 4.737,
+     "son": 5.553
+    },
+    {
+     "kelime": "en",
+     "bas": 5.553,
+     "son": 5.716
+    },
+    {
+     "kelime": "ünlü",
+     "bas": 5.716,
+     "son": 6.042
+    },
+    {
+     "kelime": "sayılarından",
+     "bas": 6.042,
+     "son": 6.858
+    },
+    {
+     "kelime": "birinde",
+     "bas": 6.858,
+     "son": 7.347
+    },
+    {
+     "kelime": "saklı:",
+     "bas": 7.347,
+     "son": 7.771
+    },
+    {
+     "kelime": "pi.",
+     "bas": 7.771,
+     "son": 8.032
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Çemberin ortasındaki noktaya merkez, merkezden çembere uzanan parçaya yarıçap (r), merkezden geçip çemberin iki ucunu birleştirene çap denir.",
+   "bas": 8.382,
+   "son": 16.846,
+   "kelimeler": [
+    {
+     "kelime": "Çemberin",
+     "bas": 8.382,
+     "son": 8.873
+    },
+    {
+     "kelime": "ortasındaki",
+     "bas": 8.873,
+     "son": 9.689
+    },
+    {
+     "kelime": "noktaya",
+     "bas": 9.689,
+     "son": 10.18
+    },
+    {
+     "kelime": "merkez,",
+     "bas": 10.18,
+     "son": 10.604
+    },
+    {
+     "kelime": "merkezden",
+     "bas": 10.604,
+     "son": 11.095
+    },
+    {
+     "kelime": "çembere",
+     "bas": 11.095,
+     "son": 11.585
+    },
+    {
+     "kelime": "uzanan",
+     "bas": 11.585,
+     "son": 12.075
+    },
+    {
+     "kelime": "parçaya",
+     "bas": 12.075,
+     "son": 12.565
+    },
+    {
+     "kelime": "yarıçap",
+     "bas": 12.565,
+     "son": 13.055
+    },
+    {
+     "kelime": "(r),",
+     "bas": 13.055,
+     "son": 13.317
+    },
+    {
+     "kelime": "merkezden",
+     "bas": 13.317,
+     "son": 13.807
+    },
+    {
+     "kelime": "geçip",
+     "bas": 13.807,
+     "son": 14.134
+    },
+    {
+     "kelime": "çemberin",
+     "bas": 14.134,
+     "son": 14.624
+    },
+    {
+     "kelime": "iki",
+     "bas": 14.624,
+     "son": 14.951
+    },
+    {
+     "kelime": "ucunu",
+     "bas": 14.951,
+     "son": 15.441
+    },
+    {
+     "kelime": "birleştirene",
+     "bas": 15.441,
+     "son": 16.258
+    },
+    {
+     "kelime": "çap",
+     "bas": 16.258,
+     "son": 16.421
+    },
+    {
+     "kelime": "denir.",
+     "bas": 16.421,
+     "son": 16.846
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Çap = 2r.",
+   "bas": 17.196,
+   "son": 18.377,
+   "kelimeler": [
+    {
+     "kelime": "Çap",
+     "bas": 17.196,
+     "son": 17.524
+    },
+    {
+     "kelime": "=",
+     "bas": 17.524,
+     "son": 17.852
+    },
+    {
+     "kelime": "2r.",
+     "bas": 17.852,
+     "son": 18.377
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Tekerleği bir tam tur yuvarlayalım.",
+   "bas": 18.727,
+   "son": 20.674,
+   "kelimeler": [
+    {
+     "kelime": "Tekerleği",
+     "bas": 18.727,
+     "son": 19.345
+    },
+    {
+     "kelime": "bir",
+     "bas": 19.345,
+     "son": 19.5
+    },
+    {
+     "kelime": "tam",
+     "bas": 19.5,
+     "son": 19.654
+    },
+    {
+     "kelime": "tur",
+     "bas": 19.654,
+     "son": 19.809
+    },
+    {
+     "kelime": "yuvarlayalım.",
+     "bas": 19.809,
+     "son": 20.674
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Turuncu çizgi, tekerleğin çevresi kadardır.",
+   "bas": 21.024,
+   "son": 23.926,
+   "kelimeler": [
+    {
+     "kelime": "Turuncu",
+     "bas": 21.024,
+     "son": 21.561
+    },
+    {
+     "kelime": "çizgi,",
+     "bas": 21.561,
+     "son": 22.027
+    },
+    {
+     "kelime": "tekerleğin",
+     "bas": 22.027,
+     "son": 22.744
+    },
+    {
+     "kelime": "çevresi",
+     "bas": 22.744,
+     "son": 23.281
+    },
+    {
+     "kelime": "kadardır.",
+     "bas": 23.281,
+     "son": 23.926
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Bu yol çapın 3 katından biraz fazla çıkıyor!",
+   "bas": 24.276,
+   "son": 26.997,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 24.276,
+     "son": 24.45
+    },
+    {
+     "kelime": "yol",
+     "bas": 24.45,
+     "son": 24.625
+    },
+    {
+     "kelime": "çapın",
+     "bas": 24.625,
+     "son": 24.974
+    },
+    {
+     "kelime": "3",
+     "bas": 24.974,
+     "son": 25.148
+    },
+    {
+     "kelime": "katından",
+     "bas": 25.148,
+     "son": 25.672
+    },
+    {
+     "kelime": "biraz",
+     "bas": 25.672,
+     "son": 26.02
+    },
+    {
+     "kelime": "fazla",
+     "bas": 26.02,
+     "son": 26.369
+    },
+    {
+     "kelime": "çıkıyor!",
+     "bas": 26.369,
+     "son": 26.997
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Küçük bir bardak, büyük bir tepsi ya da dev bir dönme dolap...",
+   "bas": 27.347,
+   "son": 31.394,
+   "kelimeler": [
+    {
+     "kelime": "Küçük",
+     "bas": 27.347,
+     "son": 27.769
+    },
+    {
+     "kelime": "bir",
+     "bas": 27.769,
+     "son": 27.98
+    },
+    {
+     "kelime": "bardak,",
+     "bas": 27.98,
+     "son": 28.528
+    },
+    {
+     "kelime": "büyük",
+     "bas": 28.528,
+     "son": 28.949
+    },
+    {
+     "kelime": "bir",
+     "bas": 28.949,
+     "son": 29.16
+    },
+    {
+     "kelime": "tepsi",
+     "bas": 29.16,
+     "son": 29.582
+    },
+    {
+     "kelime": "ya",
+     "bas": 29.582,
+     "son": 29.792
+    },
+    {
+     "kelime": "da",
+     "bas": 29.792,
+     "son": 30.003
+    },
+    {
+     "kelime": "dev",
+     "bas": 30.003,
+     "son": 30.214
+    },
+    {
+     "kelime": "bir",
+     "bas": 30.214,
+     "son": 30.425
+    },
+    {
+     "kelime": "dönme",
+     "bas": 30.425,
+     "son": 30.846
+    },
+    {
+     "kelime": "dolap...",
+     "bas": 30.846,
+     "son": 31.394
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Hangi çemberi ölçersen ölç, çevre ÷ çap her zaman yaklaşık 3,14 çıkar.",
+   "bas": 31.744,
+   "son": 37.947,
+   "kelimeler": [
+    {
+     "kelime": "Hangi",
+     "bas": 31.744,
+     "son": 32.279
+    },
+    {
+     "kelime": "çemberi",
+     "bas": 32.279,
+     "son": 33.081
+    },
+    {
+     "kelime": "ölçersen",
+     "bas": 33.081,
+     "son": 33.883
+    },
+    {
+     "kelime": "ölç,",
+     "bas": 33.883,
+     "son": 34.311
+    },
+    {
+     "kelime": "çevre",
+     "bas": 34.311,
+     "son": 34.845
+    },
+    {
+     "kelime": "÷",
+     "bas": 34.845,
+     "son": 35.113
+    },
+    {
+     "kelime": "çap",
+     "bas": 35.113,
+     "son": 35.38
+    },
+    {
+     "kelime": "her",
+     "bas": 35.38,
+     "son": 35.647
+    },
+    {
+     "kelime": "zaman",
+     "bas": 35.647,
+     "son": 36.182
+    },
+    {
+     "kelime": "yaklaşık",
+     "bas": 36.182,
+     "son": 36.984
+    },
+    {
+     "kelime": "3,14",
+     "bas": 36.984,
+     "son": 37.252
+    },
+    {
+     "kelime": "çıkar.",
+     "bas": 37.252,
+     "son": 37.947
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Bu sayıya π (pi) denir.",
+   "bas": 38.297,
+   "son": 39.505,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 38.297,
+     "son": 38.437
+    },
+    {
+     "kelime": "sayıya",
+     "bas": 38.437,
+     "son": 38.858
+    },
+    {
+     "kelime": "π",
+     "bas": 38.858,
+     "son": 38.999
+    },
+    {
+     "kelime": "(pi)",
+     "bas": 38.999,
+     "son": 39.139
+    },
+    {
+     "kelime": "denir.",
+     "bas": 39.139,
+     "son": 39.505
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Çevre = π × çap olduğuna göre, çap = 2r yazarsak: Ç = 2 · π · r.",
+   "bas": 39.855,
+   "son": 49.062,
+   "kelimeler": [
+    {
+     "kelime": "Çevre",
+     "bas": 39.855,
+     "son": 40.542
+    },
+    {
+     "kelime": "=",
+     "bas": 40.542,
+     "son": 40.885
+    },
+    {
+     "kelime": "π",
+     "bas": 40.885,
+     "son": 41.229
+    },
+    {
+     "kelime": "×",
+     "bas": 41.229,
+     "son": 41.572
+    },
+    {
+     "kelime": "çap",
+     "bas": 41.572,
+     "son": 41.916
+    },
+    {
+     "kelime": "olduğuna",
+     "bas": 41.916,
+     "son": 43.29
+    },
+    {
+     "kelime": "göre,",
+     "bas": 43.29,
+     "son": 44.183
+    },
+    {
+     "kelime": "çap",
+     "bas": 44.183,
+     "son": 44.527
+    },
+    {
+     "kelime": "=",
+     "bas": 44.527,
+     "son": 44.87
+    },
+    {
+     "kelime": "2r",
+     "bas": 44.87,
+     "son": 45.214
+    },
+    {
+     "kelime": "yazarsak:",
+     "bas": 45.214,
+     "son": 46.451
+    },
+    {
+     "kelime": "Ç",
+     "bas": 46.451,
+     "son": 46.794
+    },
+    {
+     "kelime": "=",
+     "bas": 46.794,
+     "son": 47.138
+    },
+    {
+     "kelime": "2",
+     "bas": 47.138,
+     "son": 47.481
+    },
+    {
+     "kelime": "·",
+     "bas": 47.481,
+     "son": 47.825
+    },
+    {
+     "kelime": "π",
+     "bas": 47.825,
+     "son": 48.168
+    },
+    {
+     "kelime": "·",
+     "bas": 48.168,
+     "son": 48.512
+    },
+    {
+     "kelime": "r.",
+     "bas": 48.512,
+     "son": 49.062
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Hesaplarda π yerine genellikle 3,14 ya da 3 kullanılır.",
+   "bas": 49.412,
+   "son": 54.024,
+   "kelimeler": [
+    {
+     "kelime": "Hesaplarda",
+     "bas": 49.412,
+     "son": 50.307
+    },
+    {
+     "kelime": "π",
+     "bas": 50.307,
+     "son": 50.531
+    },
+    {
+     "kelime": "yerine",
+     "bas": 50.531,
+     "son": 51.203
+    },
+    {
+     "kelime": "genellikle",
+     "bas": 51.203,
+     "son": 52.098
+    },
+    {
+     "kelime": "3,14",
+     "bas": 52.098,
+     "son": 52.322
+    },
+    {
+     "kelime": "ya",
+     "bas": 52.322,
+     "son": 52.546
+    },
+    {
+     "kelime": "da",
+     "bas": 52.546,
+     "son": 52.77
+    },
+    {
+     "kelime": "3",
+     "bas": 52.77,
+     "son": 52.994
+    },
+    {
+     "kelime": "kullanılır.",
+     "bas": 52.994,
+     "son": 54.024
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Yarıçapı 30 cm olan bisiklet tekerleği bir turda 2 · 3 · 30 = 180 cm yol alır (π = 3).",
+   "bas": 54.374,
+   "son": 64.016,
+   "kelimeler": [
+    {
+     "kelime": "Yarıçapı",
+     "bas": 54.374,
+     "son": 55.557
+    },
+    {
+     "kelime": "30",
+     "bas": 55.557,
+     "son": 55.853
+    },
+    {
+     "kelime": "cm",
+     "bas": 55.853,
+     "son": 56.148
+    },
+    {
+     "kelime": "olan",
+     "bas": 56.148,
+     "son": 56.74
+    },
+    {
+     "kelime": "bisiklet",
+     "bas": 56.74,
+     "son": 57.627
+    },
+    {
+     "kelime": "tekerleği",
+     "bas": 57.627,
+     "son": 58.81
+    },
+    {
+     "kelime": "bir",
+     "bas": 58.81,
+     "son": 59.106
+    },
+    {
+     "kelime": "turda",
+     "bas": 59.106,
+     "son": 59.698
+    },
+    {
+     "kelime": "2",
+     "bas": 59.698,
+     "son": 59.993
+    },
+    {
+     "kelime": "·",
+     "bas": 59.993,
+     "son": 60.289
+    },
+    {
+     "kelime": "3",
+     "bas": 60.289,
+     "son": 60.585
+    },
+    {
+     "kelime": "·",
+     "bas": 60.585,
+     "son": 60.881
+    },
+    {
+     "kelime": "30",
+     "bas": 60.881,
+     "son": 61.176
+    },
+    {
+     "kelime": "=",
+     "bas": 61.176,
+     "son": 61.472
+    },
+    {
+     "kelime": "180",
+     "bas": 61.472,
+     "son": 61.768
+    },
+    {
+     "kelime": "cm",
+     "bas": 61.768,
+     "son": 62.064
+    },
+    {
+     "kelime": "yol",
+     "bas": 62.064,
+     "son": 62.36
+    },
+    {
+     "kelime": "alır",
+     "bas": 62.36,
+     "son": 62.951
+    },
+    {
+     "kelime": "(π",
+     "bas": 62.951,
+     "son": 63.247
+    },
+    {
+     "kelime": "=",
+     "bas": 63.247,
+     "son": 63.543
+    },
+    {
+     "kelime": "3).",
+     "bas": 63.543,
+     "son": 64.016
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "10 tur dönerse 1800 cm, yani 18 m gider!",
+   "bas": 64.366,
+   "son": 70.044,
+   "kelimeler": [
+    {
+     "kelime": "10",
+     "bas": 64.366,
+     "son": 64.766
+    },
+    {
+     "kelime": "tur",
+     "bas": 64.766,
+     "son": 65.166
+    },
+    {
+     "kelime": "dönerse",
+     "bas": 65.166,
+     "son": 66.365
+    },
+    {
+     "kelime": "1800",
+     "bas": 66.365,
+     "son": 66.765
+    },
+    {
+     "kelime": "cm,",
+     "bas": 66.765,
+     "son": 67.405
+    },
+    {
+     "kelime": "yani",
+     "bas": 67.405,
+     "son": 68.204
+    },
+    {
+     "kelime": "18",
+     "bas": 68.204,
+     "son": 68.604
+    },
+    {
+     "kelime": "m",
+     "bas": 68.604,
+     "son": 69.004
+    },
+    {
+     "kelime": "gider!",
+     "bas": 69.004,
+     "son": 70.044
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Dikkat! π, çevrenin çapa bölümüdür; çapın çevreye bölümü değil.",
+   "bas": 70.394,
+   "son": 76.056,
+   "kelimeler": [
+    {
+     "kelime": "Dikkat!",
+     "bas": 70.394,
+     "son": 70.997
+    },
+    {
+     "kelime": "π,",
+     "bas": 70.997,
+     "son": 71.368
+    },
+    {
+     "kelime": "çevrenin",
+     "bas": 71.368,
+     "son": 72.065
+    },
+    {
+     "kelime": "çapa",
+     "bas": 72.065,
+     "son": 72.529
+    },
+    {
+     "kelime": "bölümüdür;",
+     "bas": 72.529,
+     "son": 73.596
+    },
+    {
+     "kelime": "çapın",
+     "bas": 73.596,
+     "son": 74.06
+    },
+    {
+     "kelime": "çevreye",
+     "bas": 74.06,
+     "son": 74.757
+    },
+    {
+     "kelime": "bölümü",
+     "bas": 74.757,
+     "son": 75.453
+    },
+    {
+     "kelime": "değil.",
+     "bas": 75.453,
+     "son": 76.056
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Ve π her çemberde aynıdır; çember büyüdükçe büyümez.",
+   "bas": 76.406,
+   "son": 81.203,
+   "kelimeler": [
+    {
+     "kelime": "Ve",
+     "bas": 76.406,
+     "son": 76.656
+    },
+    {
+     "kelime": "π",
+     "bas": 76.656,
+     "son": 76.906
+    },
+    {
+     "kelime": "her",
+     "bas": 76.906,
+     "son": 77.156
+    },
+    {
+     "kelime": "çemberde",
+     "bas": 77.156,
+     "son": 77.905
+    },
+    {
+     "kelime": "aynıdır;",
+     "bas": 77.905,
+     "son": 78.805
+    },
+    {
+     "kelime": "çember",
+     "bas": 78.805,
+     "son": 79.304
+    },
+    {
+     "kelime": "büyüdükçe",
+     "bas": 79.304,
+     "son": 80.303
+    },
+    {
+     "kelime": "büyümez.",
+     "bas": 80.303,
+     "son": 81.203
+    }
+   ]
+  }
+ ]
+}

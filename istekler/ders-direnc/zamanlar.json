@@ -1,0 +1,827 @@
+{
+ "sure": 80.302,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Kablonun içinde bakır, dışında plastik vardır.",
+   "bas": 0.0,
+   "son": 2.81,
+   "kelimeler": [
+    {
+     "kelime": "Kablonun",
+     "bas": 0.0,
+     "son": 0.52
+    },
+    {
+     "kelime": "içinde",
+     "bas": 0.52,
+     "son": 1.041
+    },
+    {
+     "kelime": "bakır,",
+     "bas": 1.041,
+     "son": 1.492
+    },
+    {
+     "kelime": "dışında",
+     "bas": 1.492,
+     "son": 2.012
+    },
+    {
+     "kelime": "plastik",
+     "bas": 2.012,
+     "son": 2.359
+    },
+    {
+     "kelime": "vardır.",
+     "bas": 2.359,
+     "son": 2.81
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Bakır elektriği iletir (iletken); plastik iletmez (yalıtkan) ve bizi elektrik çarpmasından korur.",
+   "bas": 3.16,
+   "son": 9.736,
+   "kelimeler": [
+    {
+     "kelime": "Bakır",
+     "bas": 3.16,
+     "son": 3.556
+    },
+    {
+     "kelime": "elektriği",
+     "bas": 3.556,
+     "son": 4.348
+    },
+    {
+     "kelime": "iletir",
+     "bas": 4.348,
+     "son": 4.942
+    },
+    {
+     "kelime": "(iletken);",
+     "bas": 4.942,
+     "son": 5.655
+    },
+    {
+     "kelime": "plastik",
+     "bas": 5.655,
+     "son": 6.052
+    },
+    {
+     "kelime": "iletmez",
+     "bas": 6.052,
+     "son": 6.646
+    },
+    {
+     "kelime": "(yalıtkan)",
+     "bas": 6.646,
+     "son": 7.24
+    },
+    {
+     "kelime": "ve",
+     "bas": 7.24,
+     "son": 7.438
+    },
+    {
+     "kelime": "bizi",
+     "bas": 7.438,
+     "son": 7.834
+    },
+    {
+     "kelime": "elektrik",
+     "bas": 7.834,
+     "son": 8.428
+    },
+    {
+     "kelime": "çarpmasından",
+     "bas": 8.428,
+     "son": 9.221
+    },
+    {
+     "kelime": "korur.",
+     "bas": 9.221,
+     "son": 9.736
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Elektrik akımı maddenin içinden geçerken bir zorlukla karşılaşır.",
+   "bas": 10.086,
+   "son": 15.495,
+   "kelimeler": [
+    {
+     "kelime": "Elektrik",
+     "bas": 10.086,
+     "son": 10.773
+    },
+    {
+     "kelime": "akımı",
+     "bas": 10.773,
+     "son": 11.461
+    },
+    {
+     "kelime": "maddenin",
+     "bas": 11.461,
+     "son": 12.149
+    },
+    {
+     "kelime": "içinden",
+     "bas": 12.149,
+     "son": 12.836
+    },
+    {
+     "kelime": "geçerken",
+     "bas": 12.836,
+     "son": 13.524
+    },
+    {
+     "kelime": "bir",
+     "bas": 13.524,
+     "son": 13.753
+    },
+    {
+     "kelime": "zorlukla",
+     "bas": 13.753,
+     "son": 14.441
+    },
+    {
+     "kelime": "karşılaşır.",
+     "bas": 14.441,
+     "son": 15.495
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Buna direnç denir.",
+   "bas": 15.845,
+   "son": 18.44,
+   "kelimeler": [
+    {
+     "kelime": "Buna",
+     "bas": 15.845,
+     "son": 16.632
+    },
+    {
+     "kelime": "direnç",
+     "bas": 16.632,
+     "son": 17.418
+    },
+    {
+     "kelime": "denir.",
+     "bas": 17.418,
+     "son": 18.44
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Kalabalık bir koridordan geçmeyi düşün: ne kadar kalabalıksa geçmek o kadar zordur.",
+   "bas": 18.79,
+   "son": 23.861,
+   "kelimeler": [
+    {
+     "kelime": "Kalabalık",
+     "bas": 18.79,
+     "son": 19.462
+    },
+    {
+     "kelime": "bir",
+     "bas": 19.462,
+     "son": 19.63
+    },
+    {
+     "kelime": "koridordan",
+     "bas": 19.63,
+     "son": 20.302
+    },
+    {
+     "kelime": "geçmeyi",
+     "bas": 20.302,
+     "son": 20.805
+    },
+    {
+     "kelime": "düşün:",
+     "bas": 20.805,
+     "son": 21.242
+    },
+    {
+     "kelime": "ne",
+     "bas": 21.242,
+     "son": 21.41
+    },
+    {
+     "kelime": "kadar",
+     "bas": 21.41,
+     "son": 21.746
+    },
+    {
+     "kelime": "kalabalıksa",
+     "bas": 21.746,
+     "son": 22.585
+    },
+    {
+     "kelime": "geçmek",
+     "bas": 22.585,
+     "son": 22.921
+    },
+    {
+     "kelime": "o",
+     "bas": 22.921,
+     "son": 23.089
+    },
+    {
+     "kelime": "kadar",
+     "bas": 23.089,
+     "son": 23.425
+    },
+    {
+     "kelime": "zordur.",
+     "bas": 23.425,
+     "son": 23.861
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Tel uzadıkça direnç artar.",
+   "bas": 24.211,
+   "son": 26.345,
+   "kelimeler": [
+    {
+     "kelime": "Tel",
+     "bas": 24.211,
+     "son": 24.433
+    },
+    {
+     "kelime": "uzadıkça",
+     "bas": 24.433,
+     "son": 25.323
+    },
+    {
+     "kelime": "direnç",
+     "bas": 25.323,
+     "son": 25.767
+    },
+    {
+     "kelime": "artar.",
+     "bas": 25.767,
+     "son": 26.345
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Akım daha uzun yol gider, daha çok zorlanır.",
+   "bas": 26.695,
+   "son": 30.311,
+   "kelimeler": [
+    {
+     "kelime": "Akım",
+     "bas": 26.695,
+     "son": 27.142
+    },
+    {
+     "kelime": "daha",
+     "bas": 27.142,
+     "son": 27.588
+    },
+    {
+     "kelime": "uzun",
+     "bas": 27.588,
+     "son": 28.034
+    },
+    {
+     "kelime": "yol",
+     "bas": 28.034,
+     "son": 28.257
+    },
+    {
+     "kelime": "gider,",
+     "bas": 28.257,
+     "son": 28.838
+    },
+    {
+     "kelime": "daha",
+     "bas": 28.838,
+     "son": 29.284
+    },
+    {
+     "kelime": "çok",
+     "bas": 29.284,
+     "son": 29.507
+    },
+    {
+     "kelime": "zorlanır.",
+     "bas": 29.507,
+     "son": 30.311
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Ampul sönükleşir.",
+   "bas": 30.661,
+   "son": 31.826,
+   "kelimeler": [
+    {
+     "kelime": "Ampul",
+     "bas": 30.661,
+     "son": 31.014
+    },
+    {
+     "kelime": "sönükleşir.",
+     "bas": 31.014,
+     "son": 31.826
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Tel kalınlaştıkça direnç azalır.",
+   "bas": 32.176,
+   "son": 36.493,
+   "kelimeler": [
+    {
+     "kelime": "Tel",
+     "bas": 32.176,
+     "son": 32.548
+    },
+    {
+     "kelime": "kalınlaştıkça",
+     "bas": 32.548,
+     "son": 34.409
+    },
+    {
+     "kelime": "direnç",
+     "bas": 34.409,
+     "son": 35.153
+    },
+    {
+     "kelime": "azalır.",
+     "bas": 35.153,
+     "son": 36.493
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Geniş bir koridor gibi: aynı anda daha çok yük geçer.",
+   "bas": 36.843,
+   "son": 40.394,
+   "kelimeler": [
+    {
+     "kelime": "Geniş",
+     "bas": 36.843,
+     "son": 37.213
+    },
+    {
+     "kelime": "bir",
+     "bas": 37.213,
+     "son": 37.398
+    },
+    {
+     "kelime": "koridor",
+     "bas": 37.398,
+     "son": 37.953
+    },
+    {
+     "kelime": "gibi:",
+     "bas": 37.953,
+     "son": 38.434
+    },
+    {
+     "kelime": "aynı",
+     "bas": 38.434,
+     "son": 38.803
+    },
+    {
+     "kelime": "anda",
+     "bas": 38.803,
+     "son": 39.173
+    },
+    {
+     "kelime": "daha",
+     "bas": 39.173,
+     "son": 39.543
+    },
+    {
+     "kelime": "çok",
+     "bas": 39.543,
+     "son": 39.728
+    },
+    {
+     "kelime": "yük",
+     "bas": 39.728,
+     "son": 39.913
+    },
+    {
+     "kelime": "geçer.",
+     "bas": 39.913,
+     "son": 40.394
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Ampul parlaklaşır.",
+   "bas": 40.744,
+   "son": 42.253,
+   "kelimeler": [
+    {
+     "kelime": "Ampul",
+     "bas": 40.744,
+     "son": 41.201
+    },
+    {
+     "kelime": "parlaklaşır.",
+     "bas": 41.201,
+     "son": 42.253
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Aynı uzunluk ve kalınlıktaki teller bile farklı direnç gösterir.",
+   "bas": 42.603,
+   "son": 46.434,
+   "kelimeler": [
+    {
+     "kelime": "Aynı",
+     "bas": 42.603,
+     "son": 42.942
+    },
+    {
+     "kelime": "uzunluk",
+     "bas": 42.942,
+     "son": 43.451
+    },
+    {
+     "kelime": "ve",
+     "bas": 43.451,
+     "son": 43.62
+    },
+    {
+     "kelime": "kalınlıktaki",
+     "bas": 43.62,
+     "son": 44.468
+    },
+    {
+     "kelime": "teller",
+     "bas": 44.468,
+     "son": 44.807
+    },
+    {
+     "kelime": "bile",
+     "bas": 44.807,
+     "son": 45.146
+    },
+    {
+     "kelime": "farklı",
+     "bas": 45.146,
+     "son": 45.485
+    },
+    {
+     "kelime": "direnç",
+     "bas": 45.485,
+     "son": 45.824
+    },
+    {
+     "kelime": "gösterir.",
+     "bas": 45.824,
+     "son": 46.434
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Bakır az, nikel-krom çok direnç gösterir.",
+   "bas": 46.784,
+   "son": 49.208,
+   "kelimeler": [
+    {
+     "kelime": "Bakır",
+     "bas": 46.784,
+     "son": 47.151
+    },
+    {
+     "kelime": "az,",
+     "bas": 47.151,
+     "son": 47.445
+    },
+    {
+     "kelime": "nikel-krom",
+     "bas": 47.445,
+     "son": 47.996
+    },
+    {
+     "kelime": "çok",
+     "bas": 47.996,
+     "son": 48.179
+    },
+    {
+     "kelime": "direnç",
+     "bas": 48.179,
+     "son": 48.547
+    },
+    {
+     "kelime": "gösterir.",
+     "bas": 48.547,
+     "son": 49.208
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Ütü ve ısıtıcılarda nikel-krom tel kullanılır; tel ısınır.",
+   "bas": 49.558,
+   "son": 54.531,
+   "kelimeler": [
+    {
+     "kelime": "Ütü",
+     "bas": 49.558,
+     "son": 50.006
+    },
+    {
+     "kelime": "ve",
+     "bas": 50.006,
+     "son": 50.23
+    },
+    {
+     "kelime": "ısıtıcılarda",
+     "bas": 50.23,
+     "son": 51.574
+    },
+    {
+     "kelime": "nikel-krom",
+     "bas": 51.574,
+     "son": 52.246
+    },
+    {
+     "kelime": "tel",
+     "bas": 52.246,
+     "son": 52.47
+    },
+    {
+     "kelime": "kullanılır;",
+     "bas": 52.47,
+     "son": 53.5
+    },
+    {
+     "kelime": "tel",
+     "bas": 53.5,
+     "son": 53.724
+    },
+    {
+     "kelime": "ısınır.",
+     "bas": 53.724,
+     "son": 54.531
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Sürgüyü kaydırarak akımın geçtiği telin uzunluğunu değiştiren araca reosta denir.",
+   "bas": 54.881,
+   "son": 60.76,
+   "kelimeler": [
+    {
+     "kelime": "Sürgüyü",
+     "bas": 54.881,
+     "son": 55.422
+    },
+    {
+     "kelime": "kaydırarak",
+     "bas": 55.422,
+     "son": 56.143
+    },
+    {
+     "kelime": "akımın",
+     "bas": 56.143,
+     "son": 56.684
+    },
+    {
+     "kelime": "geçtiği",
+     "bas": 56.684,
+     "son": 57.225
+    },
+    {
+     "kelime": "telin",
+     "bas": 57.225,
+     "son": 57.586
+    },
+    {
+     "kelime": "uzunluğunu",
+     "bas": 57.586,
+     "son": 58.488
+    },
+    {
+     "kelime": "değiştiren",
+     "bas": 58.488,
+     "son": 59.209
+    },
+    {
+     "kelime": "araca",
+     "bas": 59.209,
+     "son": 59.75
+    },
+    {
+     "kelime": "reosta",
+     "bas": 59.75,
+     "son": 60.291
+    },
+    {
+     "kelime": "denir.",
+     "bas": 60.291,
+     "son": 60.76
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Sürgü telin uzun kısmına gidince direnç artar, ampul sönükleşir.",
+   "bas": 61.11,
+   "son": 65.505,
+   "kelimeler": [
+    {
+     "kelime": "Sürgü",
+     "bas": 61.11,
+     "son": 61.489
+    },
+    {
+     "kelime": "telin",
+     "bas": 61.489,
+     "son": 61.868
+    },
+    {
+     "kelime": "uzun",
+     "bas": 61.868,
+     "son": 62.247
+    },
+    {
+     "kelime": "kısmına",
+     "bas": 62.247,
+     "son": 62.815
+    },
+    {
+     "kelime": "gidince",
+     "bas": 62.815,
+     "son": 63.384
+    },
+    {
+     "kelime": "direnç",
+     "bas": 63.384,
+     "son": 63.762
+    },
+    {
+     "kelime": "artar,",
+     "bas": 63.762,
+     "son": 64.255
+    },
+    {
+     "kelime": "ampul",
+     "bas": 64.255,
+     "son": 64.634
+    },
+    {
+     "kelime": "sönükleşir.",
+     "bas": 64.634,
+     "son": 65.505
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Işık ayarlı lambalar böyle çalışır.",
+   "bas": 65.855,
+   "son": 70.578,
+   "kelimeler": [
+    {
+     "kelime": "Işık",
+     "bas": 65.855,
+     "son": 66.55
+    },
+    {
+     "kelime": "ayarlı",
+     "bas": 66.55,
+     "son": 67.591
+    },
+    {
+     "kelime": "lambalar",
+     "bas": 67.591,
+     "son": 68.633
+    },
+    {
+     "kelime": "böyle",
+     "bas": 68.633,
+     "son": 69.328
+    },
+    {
+     "kelime": "çalışır.",
+     "bas": 69.328,
+     "son": 70.578
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Direnç; telin uzunluğu artınca artar, kalınlığı artınca azalır ve telin cinsine bağlıdır.",
+   "bas": 70.928,
+   "son": 77.03,
+   "kelimeler": [
+    {
+     "kelime": "Direnç;",
+     "bas": 70.928,
+     "son": 71.397
+    },
+    {
+     "kelime": "telin",
+     "bas": 71.397,
+     "son": 71.758
+    },
+    {
+     "kelime": "uzunluğu",
+     "bas": 71.758,
+     "son": 72.48
+    },
+    {
+     "kelime": "artınca",
+     "bas": 72.48,
+     "son": 73.022
+    },
+    {
+     "kelime": "artar,",
+     "bas": 73.022,
+     "son": 73.491
+    },
+    {
+     "kelime": "kalınlığı",
+     "bas": 73.491,
+     "son": 74.213
+    },
+    {
+     "kelime": "artınca",
+     "bas": 74.213,
+     "son": 74.755
+    },
+    {
+     "kelime": "azalır",
+     "bas": 74.755,
+     "son": 75.296
+    },
+    {
+     "kelime": "ve",
+     "bas": 75.296,
+     "son": 75.477
+    },
+    {
+     "kelime": "telin",
+     "bas": 75.477,
+     "son": 75.838
+    },
+    {
+     "kelime": "cinsine",
+     "bas": 75.838,
+     "son": 76.38
+    },
+    {
+     "kelime": "bağlıdır.",
+     "bas": 76.38,
+     "son": 77.03
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Direnç arttıkça ampul sönükleşir.",
+   "bas": 77.38,
+   "son": 79.952,
+   "kelimeler": [
+    {
+     "kelime": "Direnç",
+     "bas": 77.38,
+     "son": 77.823
+    },
+    {
+     "kelime": "arttıkça",
+     "bas": 77.823,
+     "son": 78.488
+    },
+    {
+     "kelime": "ampul",
+     "bas": 78.488,
+     "son": 78.932
+    },
+    {
+     "kelime": "sönükleşir.",
+     "bas": 78.932,
+     "son": 79.952
+    }
+   ]
+  }
+ ]
+}

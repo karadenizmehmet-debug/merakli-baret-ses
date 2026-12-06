@@ -1,0 +1,1010 @@
+{
+ "sure": 82.062,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Kibrit çöpleriyle yan yana kareler yapıyoruz.",
+   "bas": 0.0,
+   "son": 2.594,
+   "kelimeler": [
+    {
+     "kelime": "Kibrit",
+     "bas": 0.0,
+     "son": 0.312
+    },
+    {
+     "kelime": "çöpleriyle",
+     "bas": 0.312,
+     "son": 0.937
+    },
+    {
+     "kelime": "yan",
+     "bas": 0.937,
+     "son": 1.094
+    },
+    {
+     "kelime": "yana",
+     "bas": 1.094,
+     "son": 1.406
+    },
+    {
+     "kelime": "kareler",
+     "bas": 1.406,
+     "son": 1.875
+    },
+    {
+     "kelime": "yapıyoruz.",
+     "bas": 1.875,
+     "son": 2.594
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "1 kare için 4, 2 kare için 7, 3 kare için 10 çöp gerekiyor.",
+   "bas": 2.944,
+   "son": 7.673,
+   "kelimeler": [
+    {
+     "kelime": "1",
+     "bas": 2.944,
+     "son": 3.134
+    },
+    {
+     "kelime": "kare",
+     "bas": 3.134,
+     "son": 3.516
+    },
+    {
+     "kelime": "için",
+     "bas": 3.516,
+     "son": 3.897
+    },
+    {
+     "kelime": "4,",
+     "bas": 3.897,
+     "son": 4.202
+    },
+    {
+     "kelime": "2",
+     "bas": 4.202,
+     "son": 4.393
+    },
+    {
+     "kelime": "kare",
+     "bas": 4.393,
+     "son": 4.774
+    },
+    {
+     "kelime": "için",
+     "bas": 4.774,
+     "son": 5.156
+    },
+    {
+     "kelime": "7,",
+     "bas": 5.156,
+     "son": 5.461
+    },
+    {
+     "kelime": "3",
+     "bas": 5.461,
+     "son": 5.651
+    },
+    {
+     "kelime": "kare",
+     "bas": 5.651,
+     "son": 6.033
+    },
+    {
+     "kelime": "için",
+     "bas": 6.033,
+     "son": 6.414
+    },
+    {
+     "kelime": "10",
+     "bas": 6.414,
+     "son": 6.605
+    },
+    {
+     "kelime": "çöp",
+     "bas": 6.605,
+     "son": 6.796
+    },
+    {
+     "kelime": "gerekiyor.",
+     "bas": 6.796,
+     "son": 7.673
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "100 kare için kaç çöp gerekir?",
+   "bas": 8.023,
+   "son": 9.808,
+   "kelimeler": [
+    {
+     "kelime": "100",
+     "bas": 8.023,
+     "son": 8.191
+    },
+    {
+     "kelime": "kare",
+     "bas": 8.191,
+     "son": 8.528
+    },
+    {
+     "kelime": "için",
+     "bas": 8.528,
+     "son": 8.865
+    },
+    {
+     "kelime": "kaç",
+     "bas": 8.865,
+     "son": 9.033
+    },
+    {
+     "kelime": "çöp",
+     "bas": 9.033,
+     "son": 9.202
+    },
+    {
+     "kelime": "gerekir?",
+     "bas": 9.202,
+     "son": 9.808
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Tek tek saymadan bulalım!",
+   "bas": 10.158,
+   "son": 13.528,
+   "kelimeler": [
+    {
+     "kelime": "Tek",
+     "bas": 10.158,
+     "son": 10.55
+    },
+    {
+     "kelime": "tek",
+     "bas": 10.55,
+     "son": 10.942
+    },
+    {
+     "kelime": "saymadan",
+     "bas": 10.942,
+     "son": 12.117
+    },
+    {
+     "kelime": "bulalım!",
+     "bas": 12.117,
+     "son": 13.528
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Her adımda 3 çöp ekleniyor: bir üst, bir alt, bir yan.",
+   "bas": 13.878,
+   "son": 17.862,
+   "kelimeler": [
+    {
+     "kelime": "Her",
+     "bas": 13.878,
+     "son": 14.095
+    },
+    {
+     "kelime": "adımda",
+     "bas": 14.095,
+     "son": 14.744
+    },
+    {
+     "kelime": "3",
+     "bas": 14.744,
+     "son": 14.961
+    },
+    {
+     "kelime": "çöp",
+     "bas": 14.961,
+     "son": 15.177
+    },
+    {
+     "kelime": "ekleniyor:",
+     "bas": 15.177,
+     "son": 16.173
+    },
+    {
+     "kelime": "bir",
+     "bas": 16.173,
+     "son": 16.39
+    },
+    {
+     "kelime": "üst,",
+     "bas": 16.39,
+     "son": 16.736
+    },
+    {
+     "kelime": "bir",
+     "bas": 16.736,
+     "son": 16.952
+    },
+    {
+     "kelime": "alt,",
+     "bas": 16.952,
+     "son": 17.299
+    },
+    {
+     "kelime": "bir",
+     "bas": 17.299,
+     "son": 17.515
+    },
+    {
+     "kelime": "yan.",
+     "bas": 17.515,
+     "son": 17.862
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Sabit artış miktarı bize kuralın ilk parçasını verir: 3n.",
+   "bas": 18.212,
+   "son": 23.523,
+   "kelimeler": [
+    {
+     "kelime": "Sabit",
+     "bas": 18.212,
+     "son": 18.713
+    },
+    {
+     "kelime": "artış",
+     "bas": 18.713,
+     "son": 19.214
+    },
+    {
+     "kelime": "miktarı",
+     "bas": 19.214,
+     "son": 19.966
+    },
+    {
+     "kelime": "bize",
+     "bas": 19.966,
+     "son": 20.467
+    },
+    {
+     "kelime": "kuralın",
+     "bas": 20.467,
+     "son": 21.218
+    },
+    {
+     "kelime": "ilk",
+     "bas": 21.218,
+     "son": 21.469
+    },
+    {
+     "kelime": "parçasını",
+     "bas": 21.469,
+     "son": 22.471
+    },
+    {
+     "kelime": "verir:",
+     "bas": 22.471,
+     "son": 23.122
+    },
+    {
+     "kelime": "3n.",
+     "bas": 23.122,
+     "son": 23.523
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Adım sayısına n diyelim.",
+   "bas": 23.873,
+   "son": 25.468,
+   "kelimeler": [
+    {
+     "kelime": "Adım",
+     "bas": 23.873,
+     "son": 24.174
+    },
+    {
+     "kelime": "sayısına",
+     "bas": 24.174,
+     "son": 24.776
+    },
+    {
+     "kelime": "n",
+     "bas": 24.776,
+     "son": 24.926
+    },
+    {
+     "kelime": "diyelim.",
+     "bas": 24.926,
+     "son": 25.468
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Fark 3 olduğu için kural 3n ile başlar.",
+   "bas": 25.818,
+   "son": 28.614,
+   "kelimeler": [
+    {
+     "kelime": "Fark",
+     "bas": 25.818,
+     "son": 26.01
+    },
+    {
+     "kelime": "3",
+     "bas": 26.01,
+     "son": 26.201
+    },
+    {
+     "kelime": "olduğu",
+     "bas": 26.201,
+     "son": 26.776
+    },
+    {
+     "kelime": "için",
+     "bas": 26.776,
+     "son": 27.159
+    },
+    {
+     "kelime": "kural",
+     "bas": 27.159,
+     "son": 27.542
+    },
+    {
+     "kelime": "3n",
+     "bas": 27.542,
+     "son": 27.733
+    },
+    {
+     "kelime": "ile",
+     "bas": 27.733,
+     "son": 28.116
+    },
+    {
+     "kelime": "başlar.",
+     "bas": 28.116,
+     "son": 28.614
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Ama 1. adımda 3·1 = 3 eder, oysa 4 çöp var.",
+   "bas": 28.964,
+   "son": 33.321,
+   "kelimeler": [
+    {
+     "kelime": "Ama",
+     "bas": 28.964,
+     "son": 29.453
+    },
+    {
+     "kelime": "1.",
+     "bas": 29.453,
+     "son": 29.845
+    },
+    {
+     "kelime": "adımda",
+     "bas": 29.845,
+     "son": 30.58
+    },
+    {
+     "kelime": "3·1",
+     "bas": 30.58,
+     "son": 30.824
+    },
+    {
+     "kelime": "=",
+     "bas": 30.824,
+     "son": 31.069
+    },
+    {
+     "kelime": "3",
+     "bas": 31.069,
+     "son": 31.314
+    },
+    {
+     "kelime": "eder,",
+     "bas": 31.314,
+     "son": 31.95
+    },
+    {
+     "kelime": "oysa",
+     "bas": 31.95,
+     "son": 32.44
+    },
+    {
+     "kelime": "4",
+     "bas": 32.44,
+     "son": 32.685
+    },
+    {
+     "kelime": "çöp",
+     "bas": 32.685,
+     "son": 32.93
+    },
+    {
+     "kelime": "var.",
+     "bas": 32.93,
+     "son": 33.321
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "1 eksik: kural 3n + 1.",
+   "bas": 33.671,
+   "son": 36.079,
+   "kelimeler": [
+    {
+     "kelime": "1",
+     "bas": 33.671,
+     "son": 33.933
+    },
+    {
+     "kelime": "eksik:",
+     "bas": 33.933,
+     "son": 34.613
+    },
+    {
+     "kelime": "kural",
+     "bas": 34.613,
+     "son": 35.137
+    },
+    {
+     "kelime": "3n",
+     "bas": 35.137,
+     "son": 35.398
+    },
+    {
+     "kelime": "+",
+     "bas": 35.398,
+     "son": 35.66
+    },
+    {
+     "kelime": "1.",
+     "bas": 35.66,
+     "son": 36.079
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Artık tek işlemle istediğimiz adımı buluruz.",
+   "bas": 36.429,
+   "son": 39.219,
+   "kelimeler": [
+    {
+     "kelime": "Artık",
+     "bas": 36.429,
+     "son": 36.746
+    },
+    {
+     "kelime": "tek",
+     "bas": 36.746,
+     "son": 36.904
+    },
+    {
+     "kelime": "işlemle",
+     "bas": 36.904,
+     "son": 37.38
+    },
+    {
+     "kelime": "istediğimiz",
+     "bas": 37.38,
+     "son": 38.173
+    },
+    {
+     "kelime": "adımı",
+     "bas": 38.173,
+     "son": 38.649
+    },
+    {
+     "kelime": "buluruz.",
+     "bas": 38.649,
+     "son": 39.219
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "100. adım için n yerine 100 yaz: 3·100 + 1 = 301 çöp.",
+   "bas": 39.569,
+   "son": 44.183,
+   "kelimeler": [
+    {
+     "kelime": "100.",
+     "bas": 39.569,
+     "son": 39.962
+    },
+    {
+     "kelime": "adım",
+     "bas": 39.962,
+     "son": 40.453
+    },
+    {
+     "kelime": "için",
+     "bas": 40.453,
+     "son": 40.944
+    },
+    {
+     "kelime": "n",
+     "bas": 40.944,
+     "son": 41.189
+    },
+    {
+     "kelime": "yerine",
+     "bas": 41.189,
+     "son": 41.925
+    },
+    {
+     "kelime": "100",
+     "bas": 41.925,
+     "son": 42.171
+    },
+    {
+     "kelime": "yaz:",
+     "bas": 42.171,
+     "son": 42.563
+    },
+    {
+     "kelime": "3·100",
+     "bas": 42.563,
+     "son": 42.809
+    },
+    {
+     "kelime": "+",
+     "bas": 42.809,
+     "son": 43.054
+    },
+    {
+     "kelime": "1",
+     "bas": 43.054,
+     "son": 43.3
+    },
+    {
+     "kelime": "=",
+     "bas": 43.3,
+     "son": 43.545
+    },
+    {
+     "kelime": "301",
+     "bas": 43.545,
+     "son": 43.79
+    },
+    {
+     "kelime": "çöp.",
+     "bas": 43.79,
+     "son": 44.183
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Saymaya gerek yok!",
+   "bas": 44.533,
+   "son": 45.734,
+   "kelimeler": [
+    {
+     "kelime": "Saymaya",
+     "bas": 44.533,
+     "son": 45.079
+    },
+    {
+     "kelime": "gerek",
+     "bas": 45.079,
+     "son": 45.443
+    },
+    {
+     "kelime": "yok!",
+     "bas": 45.443,
+     "son": 45.734
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Kuralı mutlaka başka bir adımla kontrol et.",
+   "bas": 46.084,
+   "son": 49.314,
+   "kelimeler": [
+    {
+     "kelime": "Kuralı",
+     "bas": 46.084,
+     "son": 46.705
+    },
+    {
+     "kelime": "mutlaka",
+     "bas": 46.705,
+     "son": 47.326
+    },
+    {
+     "kelime": "başka",
+     "bas": 47.326,
+     "son": 47.74
+    },
+    {
+     "kelime": "bir",
+     "bas": 47.74,
+     "son": 47.947
+    },
+    {
+     "kelime": "adımla",
+     "bas": 47.947,
+     "son": 48.569
+    },
+    {
+     "kelime": "kontrol",
+     "bas": 48.569,
+     "son": 48.983
+    },
+    {
+     "kelime": "et.",
+     "bas": 48.983,
+     "son": 49.314
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "4. adım: 3·4 + 1 = 13.",
+   "bas": 49.664,
+   "son": 52.778,
+   "kelimeler": [
+    {
+     "kelime": "4.",
+     "bas": 49.664,
+     "son": 50.173
+    },
+    {
+     "kelime": "adım:",
+     "bas": 50.173,
+     "son": 50.999
+    },
+    {
+     "kelime": "3·4",
+     "bas": 50.999,
+     "son": 51.317
+    },
+    {
+     "kelime": "+",
+     "bas": 51.317,
+     "son": 51.634
+    },
+    {
+     "kelime": "1",
+     "bas": 51.634,
+     "son": 51.952
+    },
+    {
+     "kelime": "=",
+     "bas": 51.952,
+     "son": 52.27
+    },
+    {
+     "kelime": "13.",
+     "bas": 52.27,
+     "son": 52.778
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Tablodaki 13 ile aynı ✓.",
+   "bas": 53.128,
+   "son": 54.674,
+   "kelimeler": [
+    {
+     "kelime": "Tablodaki",
+     "bas": 53.128,
+     "son": 53.712
+    },
+    {
+     "kelime": "13",
+     "bas": 53.712,
+     "son": 53.857
+    },
+    {
+     "kelime": "ile",
+     "bas": 53.857,
+     "son": 54.149
+    },
+    {
+     "kelime": "aynı",
+     "bas": 54.149,
+     "son": 54.441
+    },
+    {
+     "kelime": "✓.",
+     "bas": 54.441,
+     "son": 54.674
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Kural doğru!",
+   "bas": 55.024,
+   "son": 56.467,
+   "kelimeler": [
+    {
+     "kelime": "Kural",
+     "bas": 55.024,
+     "son": 55.652
+    },
+    {
+     "kelime": "doğru!",
+     "bas": 55.652,
+     "son": 56.467
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Kural bulma yolu: 1) ardışık terimler arasındaki farkı bul, 2) fark n'nin katsayısı olur, 3) ilk terimle karşılaştırıp düzelt, 4) başka bir terimle kontrol et.",
+   "bas": 56.817,
+   "son": 68.989,
+   "kelimeler": [
+    {
+     "kelime": "Kural",
+     "bas": 56.817,
+     "son": 57.26
+    },
+    {
+     "kelime": "bulma",
+     "bas": 57.26,
+     "son": 57.702
+    },
+    {
+     "kelime": "yolu:",
+     "bas": 57.702,
+     "son": 58.278
+    },
+    {
+     "kelime": "1)",
+     "bas": 58.278,
+     "son": 58.499
+    },
+    {
+     "kelime": "ardışık",
+     "bas": 58.499,
+     "son": 59.163
+    },
+    {
+     "kelime": "terimler",
+     "bas": 59.163,
+     "son": 59.827
+    },
+    {
+     "kelime": "arasındaki",
+     "bas": 59.827,
+     "son": 60.933
+    },
+    {
+     "kelime": "farkı",
+     "bas": 60.933,
+     "son": 61.376
+    },
+    {
+     "kelime": "bul,",
+     "bas": 61.376,
+     "son": 61.73
+    },
+    {
+     "kelime": "2)",
+     "bas": 61.73,
+     "son": 61.952
+    },
+    {
+     "kelime": "fark",
+     "bas": 61.952,
+     "son": 62.173
+    },
+    {
+     "kelime": "n'nin",
+     "bas": 62.173,
+     "son": 62.394
+    },
+    {
+     "kelime": "katsayısı",
+     "bas": 62.394,
+     "son": 63.279
+    },
+    {
+     "kelime": "olur,",
+     "bas": 63.279,
+     "son": 63.855
+    },
+    {
+     "kelime": "3)",
+     "bas": 63.855,
+     "son": 64.076
+    },
+    {
+     "kelime": "ilk",
+     "bas": 64.076,
+     "son": 64.297
+    },
+    {
+     "kelime": "terimle",
+     "bas": 64.297,
+     "son": 64.961
+    },
+    {
+     "kelime": "karşılaştırıp",
+     "bas": 64.961,
+     "son": 66.068
+    },
+    {
+     "kelime": "düzelt,",
+     "bas": 66.068,
+     "son": 66.643
+    },
+    {
+     "kelime": "4)",
+     "bas": 66.643,
+     "son": 66.865
+    },
+    {
+     "kelime": "başka",
+     "bas": 66.865,
+     "son": 67.307
+    },
+    {
+     "kelime": "bir",
+     "bas": 67.307,
+     "son": 67.529
+    },
+    {
+     "kelime": "terimle",
+     "bas": 67.529,
+     "son": 68.193
+    },
+    {
+     "kelime": "kontrol",
+     "bas": 68.193,
+     "son": 68.635
+    },
+    {
+     "kelime": "et.",
+     "bas": 68.635,
+     "son": 68.989
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Dikkat! Her adımda 3 artıyorsa kural n + 3 değildir.",
+   "bas": 69.339,
+   "son": 73.849,
+   "kelimeler": [
+    {
+     "kelime": "Dikkat!",
+     "bas": 69.339,
+     "son": 69.92
+    },
+    {
+     "kelime": "Her",
+     "bas": 69.92,
+     "son": 70.143
+    },
+    {
+     "kelime": "adımda",
+     "bas": 70.143,
+     "son": 70.813
+    },
+    {
+     "kelime": "3",
+     "bas": 70.813,
+     "son": 71.036
+    },
+    {
+     "kelime": "artıyorsa",
+     "bas": 71.036,
+     "son": 71.929
+    },
+    {
+     "kelime": "kural",
+     "bas": 71.929,
+     "son": 72.375
+    },
+    {
+     "kelime": "n",
+     "bas": 72.375,
+     "son": 72.599
+    },
+    {
+     "kelime": "+",
+     "bas": 72.599,
+     "son": 72.822
+    },
+    {
+     "kelime": "3",
+     "bas": 72.822,
+     "son": 73.045
+    },
+    {
+     "kelime": "değildir.",
+     "bas": 73.045,
+     "son": 73.849
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Sabit artış her zaman n'nin önüne (katsayı olarak) yazılır: 3n + ...",
+   "bas": 74.199,
+   "son": 81.712,
+   "kelimeler": [
+    {
+     "kelime": "Sabit",
+     "bas": 74.199,
+     "son": 74.82
+    },
+    {
+     "kelime": "artış",
+     "bas": 74.82,
+     "son": 75.441
+    },
+    {
+     "kelime": "her",
+     "bas": 75.441,
+     "son": 75.751
+    },
+    {
+     "kelime": "zaman",
+     "bas": 75.751,
+     "son": 76.372
+    },
+    {
+     "kelime": "n'nin",
+     "bas": 76.372,
+     "son": 76.683
+    },
+    {
+     "kelime": "önüne",
+     "bas": 76.683,
+     "son": 77.614
+    },
+    {
+     "kelime": "(katsayı",
+     "bas": 77.614,
+     "son": 78.545
+    },
+    {
+     "kelime": "olarak)",
+     "bas": 78.545,
+     "son": 79.477
+    },
+    {
+     "kelime": "yazılır:",
+     "bas": 79.477,
+     "son": 80.594
+    },
+    {
+     "kelime": "3n",
+     "bas": 80.594,
+     "son": 80.905
+    },
+    {
+     "kelime": "+",
+     "bas": 80.905,
+     "son": 81.215
+    },
+    {
+     "kelime": "...",
+     "bas": 81.215,
+     "son": 81.712
+    }
+   ]
+  }
+ ]
+}

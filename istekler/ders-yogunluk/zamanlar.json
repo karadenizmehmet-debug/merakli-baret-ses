@@ -1,0 +1,1218 @@
+{
+ "sure": 115.212,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "Bir kilo pamuk mu ağırdır, bir kilo demir mi?",
+   "bas": 0.0,
+   "son": 2.743,
+   "kelimeler": [
+    {
+     "kelime": "Bir",
+     "bas": 0.0,
+     "son": 0.169
+    },
+    {
+     "kelime": "kilo",
+     "bas": 0.169,
+     "son": 0.508
+    },
+    {
+     "kelime": "pamuk",
+     "bas": 0.508,
+     "son": 0.847
+    },
+    {
+     "kelime": "mu",
+     "bas": 0.847,
+     "son": 1.016
+    },
+    {
+     "kelime": "ağırdır,",
+     "bas": 1.016,
+     "son": 1.625
+    },
+    {
+     "kelime": "bir",
+     "bas": 1.625,
+     "son": 1.795
+    },
+    {
+     "kelime": "kilo",
+     "bas": 1.795,
+     "son": 2.133
+    },
+    {
+     "kelime": "demir",
+     "bas": 2.133,
+     "son": 2.472
+    },
+    {
+     "kelime": "mi?",
+     "bas": 2.472,
+     "son": 2.743
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "İkisi de 1 kg!",
+   "bas": 3.093,
+   "son": 4.979,
+   "kelimeler": [
+    {
+     "kelime": "İkisi",
+     "bas": 3.093,
+     "son": 3.95
+    },
+    {
+     "kelime": "de",
+     "bas": 3.95,
+     "son": 4.236
+    },
+    {
+     "kelime": "1",
+     "bas": 4.236,
+     "son": 4.521
+    },
+    {
+     "kelime": "kg!",
+     "bas": 4.521,
+     "son": 4.979
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Ama pamuk koca bir çuval doldurur, demir avucuna sığar.",
+   "bas": 5.329,
+   "son": 9.859,
+   "kelimeler": [
+    {
+     "kelime": "Ama",
+     "bas": 5.329,
+     "son": 5.756
+    },
+    {
+     "kelime": "pamuk",
+     "bas": 5.756,
+     "son": 6.183
+    },
+    {
+     "kelime": "koca",
+     "bas": 6.183,
+     "son": 6.611
+    },
+    {
+     "kelime": "bir",
+     "bas": 6.611,
+     "son": 6.825
+    },
+    {
+     "kelime": "çuval",
+     "bas": 6.825,
+     "son": 7.252
+    },
+    {
+     "kelime": "doldurur,",
+     "bas": 7.252,
+     "son": 8.021
+    },
+    {
+     "kelime": "demir",
+     "bas": 8.021,
+     "son": 8.449
+    },
+    {
+     "kelime": "avucuna",
+     "bas": 8.449,
+     "son": 9.304
+    },
+    {
+     "kelime": "sığar.",
+     "bas": 9.304,
+     "son": 9.859
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Aradaki fark yoğunluktur.",
+   "bas": 10.209,
+   "son": 13.433,
+   "kelimeler": [
+    {
+     "kelime": "Aradaki",
+     "bas": 10.209,
+     "son": 11.552
+    },
+    {
+     "kelime": "fark",
+     "bas": 11.552,
+     "son": 11.888
+    },
+    {
+     "kelime": "yoğunluktur.",
+     "bas": 11.888,
+     "son": 13.433
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Aynı büyüklükteki iki kutu düşün.",
+   "bas": 13.783,
+   "son": 15.879,
+   "kelimeler": [
+    {
+     "kelime": "Aynı",
+     "bas": 13.783,
+     "son": 14.091
+    },
+    {
+     "kelime": "büyüklükteki",
+     "bas": 14.091,
+     "son": 14.861
+    },
+    {
+     "kelime": "iki",
+     "bas": 14.861,
+     "son": 15.17
+    },
+    {
+     "kelime": "kutu",
+     "bas": 15.17,
+     "son": 15.478
+    },
+    {
+     "kelime": "düşün.",
+     "bas": 15.478,
+     "son": 15.879
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Birinde tanecikler seyrek, diğerinde sıkışık.",
+   "bas": 16.229,
+   "son": 19.035,
+   "kelimeler": [
+    {
+     "kelime": "Birinde",
+     "bas": 16.229,
+     "son": 16.718
+    },
+    {
+     "kelime": "tanecikler",
+     "bas": 16.718,
+     "son": 17.371
+    },
+    {
+     "kelime": "seyrek,",
+     "bas": 17.371,
+     "son": 17.795
+    },
+    {
+     "kelime": "diğerinde",
+     "bas": 17.795,
+     "son": 18.448
+    },
+    {
+     "kelime": "sıkışık.",
+     "bas": 18.448,
+     "son": 19.035
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Birim hacimdeki madde miktarına yoğunluk denir.",
+   "bas": 19.385,
+   "son": 22.192,
+   "kelimeler": [
+    {
+     "kelime": "Birim",
+     "bas": 19.385,
+     "son": 19.704
+    },
+    {
+     "kelime": "hacimdeki",
+     "bas": 19.704,
+     "son": 20.342
+    },
+    {
+     "kelime": "madde",
+     "bas": 20.342,
+     "son": 20.661
+    },
+    {
+     "kelime": "miktarına",
+     "bas": 20.661,
+     "son": 21.299
+    },
+    {
+     "kelime": "yoğunluk",
+     "bas": 21.299,
+     "son": 21.777
+    },
+    {
+     "kelime": "denir.",
+     "bas": 21.777,
+     "son": 22.192
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Sıkışık olan daha yoğundur.",
+   "bas": 22.542,
+   "son": 24.153,
+   "kelimeler": [
+    {
+     "kelime": "Sıkışık",
+     "bas": 22.542,
+     "son": 22.998
+    },
+    {
+     "kelime": "olan",
+     "bas": 22.998,
+     "son": 23.302
+    },
+    {
+     "kelime": "daha",
+     "bas": 23.302,
+     "son": 23.606
+    },
+    {
+     "kelime": "yoğundur.",
+     "bas": 23.606,
+     "son": 24.153
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Yoğunluk, kütlenin hacme bölünmesiyle bulunur: d = m ÷ V.",
+   "bas": 24.503,
+   "son": 29.986,
+   "kelimeler": [
+    {
+     "kelime": "Yoğunluk,",
+     "bas": 24.503,
+     "son": 25.369
+    },
+    {
+     "kelime": "kütlenin",
+     "bas": 25.369,
+     "son": 26.09
+    },
+    {
+     "kelime": "hacme",
+     "bas": 26.09,
+     "son": 26.571
+    },
+    {
+     "kelime": "bölünmesiyle",
+     "bas": 26.571,
+     "son": 27.774
+    },
+    {
+     "kelime": "bulunur:",
+     "bas": 27.774,
+     "son": 28.639
+    },
+    {
+     "kelime": "d",
+     "bas": 28.639,
+     "son": 28.88
+    },
+    {
+     "kelime": "=",
+     "bas": 28.88,
+     "son": 29.12
+    },
+    {
+     "kelime": "m",
+     "bas": 29.12,
+     "son": 29.361
+    },
+    {
+     "kelime": "÷",
+     "bas": 29.361,
+     "son": 29.601
+    },
+    {
+     "kelime": "V.",
+     "bas": 29.601,
+     "son": 29.986
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Birimi g/cm³'tür. Örnek: 54 g kütleli, 20 cm³ hacimli maddenin yoğunluğu 54 ÷ 20 = 2,7 g/cm³.",
+   "bas": 30.336,
+   "son": 42.546,
+   "kelimeler": [
+    {
+     "kelime": "Birimi",
+     "bas": 30.336,
+     "son": 31.502
+    },
+    {
+     "kelime": "g/cm³'tür.",
+     "bas": 31.502,
+     "son": 32.125
+    },
+    {
+     "kelime": "Örnek:",
+     "bas": 32.125,
+     "son": 33.136
+    },
+    {
+     "kelime": "54",
+     "bas": 33.136,
+     "son": 33.525
+    },
+    {
+     "kelime": "g",
+     "bas": 33.525,
+     "son": 33.913
+    },
+    {
+     "kelime": "kütleli,",
+     "bas": 33.913,
+     "son": 35.313
+    },
+    {
+     "kelime": "20",
+     "bas": 35.313,
+     "son": 35.702
+    },
+    {
+     "kelime": "cm³",
+     "bas": 35.702,
+     "son": 36.091
+    },
+    {
+     "kelime": "hacimli",
+     "bas": 36.091,
+     "son": 37.258
+    },
+    {
+     "kelime": "maddenin",
+     "bas": 37.258,
+     "son": 38.424
+    },
+    {
+     "kelime": "yoğunluğu",
+     "bas": 38.424,
+     "son": 39.98
+    },
+    {
+     "kelime": "54",
+     "bas": 39.98,
+     "son": 40.369
+    },
+    {
+     "kelime": "÷",
+     "bas": 40.369,
+     "son": 40.758
+    },
+    {
+     "kelime": "20",
+     "bas": 40.758,
+     "son": 41.147
+    },
+    {
+     "kelime": "=",
+     "bas": 41.147,
+     "son": 41.535
+    },
+    {
+     "kelime": "2,7",
+     "bas": 41.535,
+     "son": 41.924
+    },
+    {
+     "kelime": "g/cm³.",
+     "bas": 41.924,
+     "son": 42.546
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Bir demir parçasını büyütsek kütle de hacim de aynı oranda artar.",
+   "bas": 42.896,
+   "son": 48.469,
+   "kelimeler": [
+    {
+     "kelime": "Bir",
+     "bas": 42.896,
+     "son": 43.133
+    },
+    {
+     "kelime": "demir",
+     "bas": 43.133,
+     "son": 43.605
+    },
+    {
+     "kelime": "parçasını",
+     "bas": 43.605,
+     "son": 44.549
+    },
+    {
+     "kelime": "büyütsek",
+     "bas": 44.549,
+     "son": 45.258
+    },
+    {
+     "kelime": "kütle",
+     "bas": 45.258,
+     "son": 45.73
+    },
+    {
+     "kelime": "de",
+     "bas": 45.73,
+     "son": 45.966
+    },
+    {
+     "kelime": "hacim",
+     "bas": 45.966,
+     "son": 46.438
+    },
+    {
+     "kelime": "de",
+     "bas": 46.438,
+     "son": 46.675
+    },
+    {
+     "kelime": "aynı",
+     "bas": 46.675,
+     "son": 47.147
+    },
+    {
+     "kelime": "oranda",
+     "bas": 47.147,
+     "son": 47.855
+    },
+    {
+     "kelime": "artar.",
+     "bas": 47.855,
+     "son": 48.469
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Yoğunluk değişmez: hep 7,9 g/cm³.",
+   "bas": 48.819,
+   "son": 53.063,
+   "kelimeler": [
+    {
+     "kelime": "Yoğunluk",
+     "bas": 48.819,
+     "son": 50.067
+    },
+    {
+     "kelime": "değişmez:",
+     "bas": 50.067,
+     "son": 51.565
+    },
+    {
+     "kelime": "hep",
+     "bas": 51.565,
+     "son": 51.981
+    },
+    {
+     "kelime": "7,9",
+     "bas": 51.981,
+     "son": 52.397
+    },
+    {
+     "kelime": "g/cm³.",
+     "bas": 52.397,
+     "son": 53.063
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Bu yüzden yoğunluk maddeyi tanıtan ayırt edici bir özelliktir.",
+   "bas": 53.413,
+   "son": 56.988,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 53.413,
+     "son": 53.571
+    },
+    {
+     "kelime": "yüzden",
+     "bas": 53.571,
+     "son": 53.887
+    },
+    {
+     "kelime": "yoğunluk",
+     "bas": 53.887,
+     "son": 54.362
+    },
+    {
+     "kelime": "maddeyi",
+     "bas": 54.362,
+     "son": 54.836
+    },
+    {
+     "kelime": "tanıtan",
+     "bas": 54.836,
+     "son": 55.311
+    },
+    {
+     "kelime": "ayırt",
+     "bas": 55.311,
+     "son": 55.627
+    },
+    {
+     "kelime": "edici",
+     "bas": 55.627,
+     "son": 56.102
+    },
+    {
+     "kelime": "bir",
+     "bas": 56.102,
+     "son": 56.26
+    },
+    {
+     "kelime": "özelliktir.",
+     "bas": 56.26,
+     "son": 56.988
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Bir cisim sudan daha az yoğunsa yüzer, sudan daha yoğunsa batar.",
+   "bas": 57.338,
+   "son": 61.211,
+   "kelimeler": [
+    {
+     "kelime": "Bir",
+     "bas": 57.338,
+     "son": 57.505
+    },
+    {
+     "kelime": "cisim",
+     "bas": 57.505,
+     "son": 57.839
+    },
+    {
+     "kelime": "sudan",
+     "bas": 57.839,
+     "son": 58.172
+    },
+    {
+     "kelime": "daha",
+     "bas": 58.172,
+     "son": 58.506
+    },
+    {
+     "kelime": "az",
+     "bas": 58.506,
+     "son": 58.673
+    },
+    {
+     "kelime": "yoğunsa",
+     "bas": 58.673,
+     "son": 59.174
+    },
+    {
+     "kelime": "yüzer,",
+     "bas": 59.174,
+     "son": 59.608
+    },
+    {
+     "kelime": "sudan",
+     "bas": 59.608,
+     "son": 59.942
+    },
+    {
+     "kelime": "daha",
+     "bas": 59.942,
+     "son": 60.276
+    },
+    {
+     "kelime": "yoğunsa",
+     "bas": 60.276,
+     "son": 60.777
+    },
+    {
+     "kelime": "batar.",
+     "bas": 60.777,
+     "son": 61.211
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Kocaman bir kütük yüzer ama küçücük bir çivi batar; çünkü önemli olan kütle değil, yoğunluktur.",
+   "bas": 61.561,
+   "son": 67.534,
+   "kelimeler": [
+    {
+     "kelime": "Kocaman",
+     "bas": 61.561,
+     "son": 62.076
+    },
+    {
+     "kelime": "bir",
+     "bas": 62.076,
+     "son": 62.247
+    },
+    {
+     "kelime": "kütük",
+     "bas": 62.247,
+     "son": 62.59
+    },
+    {
+     "kelime": "yüzer",
+     "bas": 62.59,
+     "son": 62.934
+    },
+    {
+     "kelime": "ama",
+     "bas": 62.934,
+     "son": 63.277
+    },
+    {
+     "kelime": "küçücük",
+     "bas": 63.277,
+     "son": 63.792
+    },
+    {
+     "kelime": "bir",
+     "bas": 63.792,
+     "son": 63.964
+    },
+    {
+     "kelime": "çivi",
+     "bas": 63.964,
+     "son": 64.307
+    },
+    {
+     "kelime": "batar;",
+     "bas": 64.307,
+     "son": 64.753
+    },
+    {
+     "kelime": "çünkü",
+     "bas": 64.753,
+     "son": 65.097
+    },
+    {
+     "kelime": "önemli",
+     "bas": 65.097,
+     "son": 65.612
+    },
+    {
+     "kelime": "olan",
+     "bas": 65.612,
+     "son": 65.955
+    },
+    {
+     "kelime": "kütle",
+     "bas": 65.955,
+     "son": 66.298
+    },
+    {
+     "kelime": "değil,",
+     "bas": 66.298,
+     "son": 66.745
+    },
+    {
+     "kelime": "yoğunluktur.",
+     "bas": 66.745,
+     "son": 67.534
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Çoğu madde donunca büzülür.",
+   "bas": 67.884,
+   "son": 70.369,
+   "kelimeler": [
+    {
+     "kelime": "Çoğu",
+     "bas": 67.884,
+     "son": 68.353
+    },
+    {
+     "kelime": "madde",
+     "bas": 68.353,
+     "son": 68.822
+    },
+    {
+     "kelime": "donunca",
+     "bas": 68.822,
+     "son": 69.525
+    },
+    {
+     "kelime": "büzülür.",
+     "bas": 69.525,
+     "son": 70.369
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Su ise donunca genleşir; tanecikleri aralıklı bir düzen kurar.",
+   "bas": 70.719,
+   "son": 75.159,
+   "kelimeler": [
+    {
+     "kelime": "Su",
+     "bas": 70.719,
+     "son": 70.903
+    },
+    {
+     "kelime": "ise",
+     "bas": 70.903,
+     "son": 71.27
+    },
+    {
+     "kelime": "donunca",
+     "bas": 71.27,
+     "son": 71.82
+    },
+    {
+     "kelime": "genleşir;",
+     "bas": 71.82,
+     "son": 72.48
+    },
+    {
+     "kelime": "tanecikleri",
+     "bas": 72.48,
+     "son": 73.398
+    },
+    {
+     "kelime": "aralıklı",
+     "bas": 73.398,
+     "son": 74.132
+    },
+    {
+     "kelime": "bir",
+     "bas": 74.132,
+     "son": 74.315
+    },
+    {
+     "kelime": "düzen",
+     "bas": 74.315,
+     "son": 74.682
+    },
+    {
+     "kelime": "kurar.",
+     "bas": 74.682,
+     "son": 75.159
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Kütle aynı, hacim büyük → buzun yoğunluğu (0,92) sudan (1) küçüktür.",
+   "bas": 75.509,
+   "son": 83.171,
+   "kelimeler": [
+    {
+     "kelime": "Kütle",
+     "bas": 75.509,
+     "son": 76.169
+    },
+    {
+     "kelime": "aynı,",
+     "bas": 76.169,
+     "son": 77.028
+    },
+    {
+     "kelime": "hacim",
+     "bas": 77.028,
+     "son": 77.689
+    },
+    {
+     "kelime": "büyük",
+     "bas": 77.689,
+     "son": 78.349
+    },
+    {
+     "kelime": "→",
+     "bas": 78.349,
+     "son": 78.679
+    },
+    {
+     "kelime": "buzun",
+     "bas": 78.679,
+     "son": 79.34
+    },
+    {
+     "kelime": "yoğunluğu",
+     "bas": 79.34,
+     "son": 80.661
+    },
+    {
+     "kelime": "(0,92)",
+     "bas": 80.661,
+     "son": 80.991
+    },
+    {
+     "kelime": "sudan",
+     "bas": 80.991,
+     "son": 81.652
+    },
+    {
+     "kelime": "(1)",
+     "bas": 81.652,
+     "son": 81.982
+    },
+    {
+     "kelime": "küçüktür.",
+     "bas": 81.982,
+     "son": 83.171
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Bu yüzden buz yüzer.",
+   "bas": 83.521,
+   "son": 85.089,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 83.521,
+     "son": 83.759
+    },
+    {
+     "kelime": "yüzden",
+     "bas": 83.759,
+     "son": 84.234
+    },
+    {
+     "kelime": "buz",
+     "bas": 84.234,
+     "son": 84.471
+    },
+    {
+     "kelime": "yüzer.",
+     "bas": 84.471,
+     "son": 85.089
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Bu özellik canlılar için hayati önem taşır.",
+   "bas": 85.439,
+   "son": 88.094,
+   "kelimeler": [
+    {
+     "kelime": "Bu",
+     "bas": 85.439,
+     "son": 85.599
+    },
+    {
+     "kelime": "özellik",
+     "bas": 85.599,
+     "son": 86.079
+    },
+    {
+     "kelime": "canlılar",
+     "bas": 86.079,
+     "son": 86.558
+    },
+    {
+     "kelime": "için",
+     "bas": 86.558,
+     "son": 86.878
+    },
+    {
+     "kelime": "hayati",
+     "bas": 86.878,
+     "son": 87.358
+    },
+    {
+     "kelime": "önem",
+     "bas": 87.358,
+     "son": 87.678
+    },
+    {
+     "kelime": "taşır.",
+     "bas": 87.678,
+     "son": 88.094
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "Göller kışın üstten donar; yüzeydeki buz alttaki suyu bir yorgan gibi örter.",
+   "bas": 88.444,
+   "son": 94.022,
+   "kelimeler": [
+    {
+     "kelime": "Göller",
+     "bas": 88.444,
+     "son": 88.87
+    },
+    {
+     "kelime": "kışın",
+     "bas": 88.87,
+     "son": 89.296
+    },
+    {
+     "kelime": "üstten",
+     "bas": 89.296,
+     "son": 89.721
+    },
+    {
+     "kelime": "donar;",
+     "bas": 89.721,
+     "son": 90.275
+    },
+    {
+     "kelime": "yüzeydeki",
+     "bas": 90.275,
+     "son": 91.127
+    },
+    {
+     "kelime": "buz",
+     "bas": 91.127,
+     "son": 91.34
+    },
+    {
+     "kelime": "alttaki",
+     "bas": 91.34,
+     "son": 91.978
+    },
+    {
+     "kelime": "suyu",
+     "bas": 91.978,
+     "son": 92.404
+    },
+    {
+     "kelime": "bir",
+     "bas": 92.404,
+     "son": 92.617
+    },
+    {
+     "kelime": "yorgan",
+     "bas": 92.617,
+     "son": 93.043
+    },
+    {
+     "kelime": "gibi",
+     "bas": 93.043,
+     "son": 93.469
+    },
+    {
+     "kelime": "örter.",
+     "bas": 93.469,
+     "son": 94.022
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "Dipteki su donmaz, balıklar yaşamaya devam eder.",
+   "bas": 94.372,
+   "son": 97.858,
+   "kelimeler": [
+    {
+     "kelime": "Dipteki",
+     "bas": 94.372,
+     "son": 94.947
+    },
+    {
+     "kelime": "su",
+     "bas": 94.947,
+     "son": 95.139
+    },
+    {
+     "kelime": "donmaz,",
+     "bas": 95.139,
+     "son": 95.637
+    },
+    {
+     "kelime": "balıklar",
+     "bas": 95.637,
+     "son": 96.211
+    },
+    {
+     "kelime": "yaşamaya",
+     "bas": 96.211,
+     "son": 96.977
+    },
+    {
+     "kelime": "devam",
+     "bas": 96.977,
+     "son": 97.36
+    },
+    {
+     "kelime": "eder.",
+     "bas": 97.36,
+     "son": 97.858
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "d = m ÷ V, birimi g/cm³.",
+   "bas": 98.208,
+   "son": 104.152,
+   "kelimeler": [
+    {
+     "kelime": "d",
+     "bas": 98.208,
+     "son": 98.791
+    },
+    {
+     "kelime": "=",
+     "bas": 98.791,
+     "son": 99.374
+    },
+    {
+     "kelime": "m",
+     "bas": 99.374,
+     "son": 99.956
+    },
+    {
+     "kelime": "÷",
+     "bas": 99.956,
+     "son": 100.539
+    },
+    {
+     "kelime": "V,",
+     "bas": 100.539,
+     "son": 101.471
+    },
+    {
+     "kelime": "birimi",
+     "bas": 101.471,
+     "son": 103.219
+    },
+    {
+     "kelime": "g/cm³.",
+     "bas": 103.219,
+     "son": 104.152
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "metin": "Yoğunluk miktara bağlı değildir, ayırt edicidir.",
+   "bas": 104.502,
+   "son": 108.058,
+   "kelimeler": [
+    {
+     "kelime": "Yoğunluk",
+     "bas": 104.502,
+     "son": 105.088
+    },
+    {
+     "kelime": "miktara",
+     "bas": 105.088,
+     "son": 105.674
+    },
+    {
+     "kelime": "bağlı",
+     "bas": 105.674,
+     "son": 106.065
+    },
+    {
+     "kelime": "değildir,",
+     "bas": 106.065,
+     "son": 106.768
+    },
+    {
+     "kelime": "ayırt",
+     "bas": 106.768,
+     "son": 107.159
+    },
+    {
+     "kelime": "edicidir.",
+     "bas": 107.159,
+     "son": 108.058
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "metin": "Az yoğun yüzer, çok yoğun batar.",
+   "bas": 108.408,
+   "son": 110.738,
+   "kelimeler": [
+    {
+     "kelime": "Az",
+     "bas": 108.408,
+     "son": 108.616
+    },
+    {
+     "kelime": "yoğun",
+     "bas": 108.616,
+     "son": 109.032
+    },
+    {
+     "kelime": "yüzer,",
+     "bas": 109.032,
+     "son": 109.573
+    },
+    {
+     "kelime": "çok",
+     "bas": 109.573,
+     "son": 109.781
+    },
+    {
+     "kelime": "yoğun",
+     "bas": 109.781,
+     "son": 110.197
+    },
+    {
+     "kelime": "batar.",
+     "bas": 110.197,
+     "son": 110.738
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "metin": "Su donunca genleşir, buz yüzer.",
+   "bas": 111.088,
+   "son": 114.862,
+   "kelimeler": [
+    {
+     "kelime": "Su",
+     "bas": 111.088,
+     "son": 111.425
+    },
+    {
+     "kelime": "donunca",
+     "bas": 111.425,
+     "son": 112.436
+    },
+    {
+     "kelime": "genleşir,",
+     "bas": 112.436,
+     "son": 113.649
+    },
+    {
+     "kelime": "buz",
+     "bas": 113.649,
+     "son": 113.986
+    },
+    {
+     "kelime": "yüzer.",
+     "bas": 113.986,
+     "son": 114.862
+    }
+   ]
+  }
+ ]
+}

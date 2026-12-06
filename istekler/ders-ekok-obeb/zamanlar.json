@@ -1,0 +1,1104 @@
+{
+ "sure": 96.255,
+ "cumleler": [
+  {
+   "no": 1,
+   "metin": "İki otobüs aynı duraktan biri 4 dakikada bir, diğeri 6 dakikada bir kalkıyor.",
+   "bas": 0.0,
+   "son": 5.552,
+   "kelimeler": [
+    {
+     "kelime": "İki",
+     "bas": 0.0,
+     "son": 0.356
+    },
+    {
+     "kelime": "otobüs",
+     "bas": 0.356,
+     "son": 0.89
+    },
+    {
+     "kelime": "aynı",
+     "bas": 0.89,
+     "son": 1.246
+    },
+    {
+     "kelime": "duraktan",
+     "bas": 1.246,
+     "son": 1.779
+    },
+    {
+     "kelime": "biri",
+     "bas": 1.779,
+     "son": 2.135
+    },
+    {
+     "kelime": "4",
+     "bas": 2.135,
+     "son": 2.313
+    },
+    {
+     "kelime": "dakikada",
+     "bas": 2.313,
+     "son": 3.025
+    },
+    {
+     "kelime": "bir,",
+     "bas": 3.025,
+     "son": 3.31
+    },
+    {
+     "kelime": "diğeri",
+     "bas": 3.31,
+     "son": 3.843
+    },
+    {
+     "kelime": "6",
+     "bas": 3.843,
+     "son": 4.021
+    },
+    {
+     "kelime": "dakikada",
+     "bas": 4.021,
+     "son": 4.733
+    },
+    {
+     "kelime": "bir",
+     "bas": 4.733,
+     "son": 4.911
+    },
+    {
+     "kelime": "kalkıyor.",
+     "bas": 4.911,
+     "son": 5.552
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Şimdi birlikte kalktılar.",
+   "bas": 5.902,
+   "son": 7.305,
+   "kelimeler": [
+    {
+     "kelime": "Şimdi",
+     "bas": 5.902,
+     "son": 6.228
+    },
+    {
+     "kelime": "birlikte",
+     "bas": 6.228,
+     "son": 6.718
+    },
+    {
+     "kelime": "kalktılar.",
+     "bas": 6.718,
+     "son": 7.305
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Tekrar ne zaman birlikte kalkacaklar?",
+   "bas": 7.655,
+   "son": 9.991,
+   "kelimeler": [
+    {
+     "kelime": "Tekrar",
+     "bas": 7.655,
+     "son": 8.026
+    },
+    {
+     "kelime": "ne",
+     "bas": 8.026,
+     "son": 8.212
+    },
+    {
+     "kelime": "zaman",
+     "bas": 8.212,
+     "son": 8.582
+    },
+    {
+     "kelime": "birlikte",
+     "bas": 8.582,
+     "son": 9.139
+    },
+    {
+     "kelime": "kalkacaklar?",
+     "bas": 9.139,
+     "son": 9.991
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Bir sayının katları, o sayının 1, 2, 3, ... ile çarpımlarıdır.",
+   "bas": 10.341,
+   "son": 16.198,
+   "kelimeler": [
+    {
+     "kelime": "Bir",
+     "bas": 10.341,
+     "son": 10.57
+    },
+    {
+     "kelime": "sayının",
+     "bas": 10.57,
+     "son": 11.257
+    },
+    {
+     "kelime": "katları,",
+     "bas": 11.257,
+     "son": 12.08
+    },
+    {
+     "kelime": "o",
+     "bas": 12.08,
+     "son": 12.309
+    },
+    {
+     "kelime": "sayının",
+     "bas": 12.309,
+     "son": 12.995
+    },
+    {
+     "kelime": "1,",
+     "bas": 12.995,
+     "son": 13.361
+    },
+    {
+     "kelime": "2,",
+     "bas": 13.361,
+     "son": 13.727
+    },
+    {
+     "kelime": "3,",
+     "bas": 13.727,
+     "son": 14.094
+    },
+    {
+     "kelime": "...",
+     "bas": 14.094,
+     "son": 14.46
+    },
+    {
+     "kelime": "ile",
+     "bas": 14.46,
+     "son": 14.917
+    },
+    {
+     "kelime": "çarpımlarıdır.",
+     "bas": 14.917,
+     "son": 16.198
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "4'ün ve 6'nın katlarını yazalım.",
+   "bas": 16.548,
+   "son": 19.634,
+   "kelimeler": [
+    {
+     "kelime": "4'ün",
+     "bas": 16.548,
+     "son": 16.839
+    },
+    {
+     "kelime": "ve",
+     "bas": 16.839,
+     "son": 17.13
+    },
+    {
+     "kelime": "6'nın",
+     "bas": 17.13,
+     "son": 17.422
+    },
+    {
+     "kelime": "katlarını",
+     "bas": 17.422,
+     "son": 18.586
+    },
+    {
+     "kelime": "yazalım.",
+     "bas": 18.586,
+     "son": 19.634
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "İkisinde de bulunan sayılar ortak katlardır: 12, 24, ...",
+   "bas": 19.984,
+   "son": 25.323,
+   "kelimeler": [
+    {
+     "kelime": "İkisinde",
+     "bas": 19.984,
+     "son": 20.982
+    },
+    {
+     "kelime": "de",
+     "bas": 20.982,
+     "son": 21.231
+    },
+    {
+     "kelime": "bulunan",
+     "bas": 21.231,
+     "son": 21.98
+    },
+    {
+     "kelime": "sayılar",
+     "bas": 21.98,
+     "son": 22.728
+    },
+    {
+     "kelime": "ortak",
+     "bas": 22.728,
+     "son": 23.227
+    },
+    {
+     "kelime": "katlardır:",
+     "bas": 23.227,
+     "son": 24.125
+    },
+    {
+     "kelime": "12,",
+     "bas": 24.125,
+     "son": 24.525
+    },
+    {
+     "kelime": "24,",
+     "bas": 24.525,
+     "son": 24.924
+    },
+    {
+     "kelime": "...",
+     "bas": 24.924,
+     "son": 25.323
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Ortak katların en küçüğüne EKOK (en küçük ortak kat) denir.",
+   "bas": 25.673,
+   "son": 29.892,
+   "kelimeler": [
+    {
+     "kelime": "Ortak",
+     "bas": 25.673,
+     "son": 26.083
+    },
+    {
+     "kelime": "katların",
+     "bas": 26.083,
+     "son": 26.697
+    },
+    {
+     "kelime": "en",
+     "bas": 26.697,
+     "son": 26.902
+    },
+    {
+     "kelime": "küçüğüne",
+     "bas": 26.902,
+     "son": 27.721
+    },
+    {
+     "kelime": "EKOK",
+     "bas": 27.721,
+     "son": 28.13
+    },
+    {
+     "kelime": "(en",
+     "bas": 28.13,
+     "son": 28.335
+    },
+    {
+     "kelime": "küçük",
+     "bas": 28.335,
+     "son": 28.745
+    },
+    {
+     "kelime": "ortak",
+     "bas": 28.745,
+     "son": 29.154
+    },
+    {
+     "kelime": "kat)",
+     "bas": 29.154,
+     "son": 29.359
+    },
+    {
+     "kelime": "denir.",
+     "bas": 29.359,
+     "son": 29.892
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "EKOK(4, 6) = 12.",
+   "bas": 30.242,
+   "son": 32.426,
+   "kelimeler": [
+    {
+     "kelime": "EKOK(4,",
+     "bas": 30.242,
+     "son": 31.158
+    },
+    {
+     "kelime": "6)",
+     "bas": 31.158,
+     "son": 31.51
+    },
+    {
+     "kelime": "=",
+     "bas": 31.51,
+     "son": 31.862
+    },
+    {
+     "kelime": "12.",
+     "bas": 31.862,
+     "son": 32.426
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Otobüsler 12 dakika sonra yine birlikte kalkar!",
+   "bas": 32.776,
+   "son": 36.692,
+   "kelimeler": [
+    {
+     "kelime": "Otobüsler",
+     "bas": 32.776,
+     "son": 33.666
+    },
+    {
+     "kelime": "12",
+     "bas": 33.666,
+     "son": 33.889
+    },
+    {
+     "kelime": "dakika",
+     "bas": 33.889,
+     "son": 34.556
+    },
+    {
+     "kelime": "sonra",
+     "bas": 34.556,
+     "son": 35.001
+    },
+    {
+     "kelime": "yine",
+     "bas": 35.001,
+     "son": 35.446
+    },
+    {
+     "kelime": "birlikte",
+     "bas": 35.446,
+     "son": 36.114
+    },
+    {
+     "kelime": "kalkar!",
+     "bas": 36.114,
+     "son": 36.692
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Bir terzinin 12 m ve 18 m uzunluğunda iki kumaşı var.",
+   "bas": 37.042,
+   "son": 42.836,
+   "kelimeler": [
+    {
+     "kelime": "Bir",
+     "bas": 37.042,
+     "son": 37.324
+    },
+    {
+     "kelime": "terzinin",
+     "bas": 37.324,
+     "son": 38.167
+    },
+    {
+     "kelime": "12",
+     "bas": 38.167,
+     "son": 38.449
+    },
+    {
+     "kelime": "m",
+     "bas": 38.449,
+     "son": 38.73
+    },
+    {
+     "kelime": "ve",
+     "bas": 38.73,
+     "son": 39.011
+    },
+    {
+     "kelime": "18",
+     "bas": 39.011,
+     "son": 39.292
+    },
+    {
+     "kelime": "m",
+     "bas": 39.292,
+     "son": 39.574
+    },
+    {
+     "kelime": "uzunluğunda",
+     "bas": 39.574,
+     "son": 40.98
+    },
+    {
+     "kelime": "iki",
+     "bas": 40.98,
+     "son": 41.542
+    },
+    {
+     "kelime": "kumaşı",
+     "bas": 41.542,
+     "son": 42.386
+    },
+    {
+     "kelime": "var.",
+     "bas": 42.386,
+     "son": 42.836
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Hiç artmayacak şekilde, eşit ve olabildiğince uzun parçalara kesecek.",
+   "bas": 43.186,
+   "son": 48.377,
+   "kelimeler": [
+    {
+     "kelime": "Hiç",
+     "bas": 43.186,
+     "son": 43.377
+    },
+    {
+     "kelime": "artmayacak",
+     "bas": 43.377,
+     "son": 44.14
+    },
+    {
+     "kelime": "şekilde,",
+     "bas": 44.14,
+     "son": 44.827
+    },
+    {
+     "kelime": "eşit",
+     "bas": 44.827,
+     "son": 45.209
+    },
+    {
+     "kelime": "ve",
+     "bas": 45.209,
+     "son": 45.4
+    },
+    {
+     "kelime": "olabildiğince",
+     "bas": 45.4,
+     "son": 46.545
+    },
+    {
+     "kelime": "uzun",
+     "bas": 46.545,
+     "son": 46.927
+    },
+    {
+     "kelime": "parçalara",
+     "bas": 46.927,
+     "son": 47.69
+    },
+    {
+     "kelime": "kesecek.",
+     "bas": 47.69,
+     "son": 48.377
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Her parça kaç metre olmalı?",
+   "bas": 48.727,
+   "son": 50.35,
+   "kelimeler": [
+    {
+     "kelime": "Her",
+     "bas": 48.727,
+     "son": 48.896
+    },
+    {
+     "kelime": "parça",
+     "bas": 48.896,
+     "son": 49.234
+    },
+    {
+     "kelime": "kaç",
+     "bas": 49.234,
+     "son": 49.403
+    },
+    {
+     "kelime": "metre",
+     "bas": 49.403,
+     "son": 49.741
+    },
+    {
+     "kelime": "olmalı?",
+     "bas": 49.741,
+     "son": 50.35
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Bir sayıyı tam bölen sayılara o sayının bölenleri denir.",
+   "bas": 50.7,
+   "son": 54.572,
+   "kelimeler": [
+    {
+     "kelime": "Bir",
+     "bas": 50.7,
+     "son": 50.879
+    },
+    {
+     "kelime": "sayıyı",
+     "bas": 50.879,
+     "son": 51.417
+    },
+    {
+     "kelime": "tam",
+     "bas": 51.417,
+     "son": 51.596
+    },
+    {
+     "kelime": "bölen",
+     "bas": 51.596,
+     "son": 51.955
+    },
+    {
+     "kelime": "sayılara",
+     "bas": 51.955,
+     "son": 52.672
+    },
+    {
+     "kelime": "o",
+     "bas": 52.672,
+     "son": 52.851
+    },
+    {
+     "kelime": "sayının",
+     "bas": 52.851,
+     "son": 53.389
+    },
+    {
+     "kelime": "bölenleri",
+     "bas": 53.389,
+     "son": 54.106
+    },
+    {
+     "kelime": "denir.",
+     "bas": 54.106,
+     "son": 54.572
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "12'nin ve 18'in bölenlerini yazalım.",
+   "bas": 54.922,
+   "son": 57.897,
+   "kelimeler": [
+    {
+     "kelime": "12'nin",
+     "bas": 54.922,
+     "son": 55.179
+    },
+    {
+     "kelime": "ve",
+     "bas": 55.179,
+     "son": 55.435
+    },
+    {
+     "kelime": "18'in",
+     "bas": 55.435,
+     "son": 55.692
+    },
+    {
+     "kelime": "bölenlerini",
+     "bas": 55.692,
+     "son": 56.974
+    },
+    {
+     "kelime": "yazalım.",
+     "bas": 56.974,
+     "son": 57.897
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Ortak bölenler: 1, 2, 3, 6.",
+   "bas": 58.247,
+   "son": 61.276,
+   "kelimeler": [
+    {
+     "kelime": "Ortak",
+     "bas": 58.247,
+     "son": 58.752
+    },
+    {
+     "kelime": "bölenler:",
+     "bas": 58.752,
+     "son": 59.661
+    },
+    {
+     "kelime": "1,",
+     "bas": 59.661,
+     "son": 60.064
+    },
+    {
+     "kelime": "2,",
+     "bas": 60.064,
+     "son": 60.468
+    },
+    {
+     "kelime": "3,",
+     "bas": 60.468,
+     "son": 60.872
+    },
+    {
+     "kelime": "6.",
+     "bas": 60.872,
+     "son": 61.276
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Ortak bölenlerin en büyüğüne OBEB (en büyük ortak bölen) denir.",
+   "bas": 61.626,
+   "son": 66.357,
+   "kelimeler": [
+    {
+     "kelime": "Ortak",
+     "bas": 61.626,
+     "son": 62.045
+    },
+    {
+     "kelime": "bölenlerin",
+     "bas": 62.045,
+     "son": 62.882
+    },
+    {
+     "kelime": "en",
+     "bas": 62.882,
+     "son": 63.091
+    },
+    {
+     "kelime": "büyüğüne",
+     "bas": 63.091,
+     "son": 63.929
+    },
+    {
+     "kelime": "OBEB",
+     "bas": 63.929,
+     "son": 64.347
+    },
+    {
+     "kelime": "(en",
+     "bas": 64.347,
+     "son": 64.556
+    },
+    {
+     "kelime": "büyük",
+     "bas": 64.556,
+     "son": 64.975
+    },
+    {
+     "kelime": "ortak",
+     "bas": 64.975,
+     "son": 65.394
+    },
+    {
+     "kelime": "bölen)",
+     "bas": 65.394,
+     "son": 65.812
+    },
+    {
+     "kelime": "denir.",
+     "bas": 65.812,
+     "son": 66.356
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "OBEB(12, 18) = 6.",
+   "bas": 66.707,
+   "son": 69.78,
+   "kelimeler": [
+    {
+     "kelime": "OBEB(12,",
+     "bas": 66.707,
+     "son": 67.996
+    },
+    {
+     "kelime": "18)",
+     "bas": 67.996,
+     "son": 68.491
+    },
+    {
+     "kelime": "=",
+     "bas": 68.491,
+     "son": 68.987
+    },
+    {
+     "kelime": "6.",
+     "bas": 68.987,
+     "son": 69.78
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Terzi kumaşları 6 metrelik parçalara keser: 2 + 3 = 5 parça.",
+   "bas": 70.13,
+   "son": 74.99,
+   "kelimeler": [
+    {
+     "kelime": "Terzi",
+     "bas": 70.13,
+     "son": 70.532
+    },
+    {
+     "kelime": "kumaşları",
+     "bas": 70.532,
+     "son": 71.335
+    },
+    {
+     "kelime": "6",
+     "bas": 71.335,
+     "son": 71.536
+    },
+    {
+     "kelime": "metrelik",
+     "bas": 71.536,
+     "son": 72.138
+    },
+    {
+     "kelime": "parçalara",
+     "bas": 72.138,
+     "son": 72.942
+    },
+    {
+     "kelime": "keser:",
+     "bas": 72.942,
+     "son": 73.464
+    },
+    {
+     "kelime": "2",
+     "bas": 73.464,
+     "son": 73.665
+    },
+    {
+     "kelime": "+",
+     "bas": 73.665,
+     "son": 73.865
+    },
+    {
+     "kelime": "3",
+     "bas": 73.865,
+     "son": 74.066
+    },
+    {
+     "kelime": "=",
+     "bas": 74.066,
+     "son": 74.267
+    },
+    {
+     "kelime": "5",
+     "bas": 74.267,
+     "son": 74.468
+    },
+    {
+     "kelime": "parça.",
+     "bas": 74.468,
+     "son": 74.99
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "“Tekrar birlikte, aynı anda, en az kaç” soruları → EKOK.",
+   "bas": 75.34,
+   "son": 79.368,
+   "kelimeler": [
+    {
+     "kelime": "“Tekrar",
+     "bas": 75.34,
+     "son": 75.727
+    },
+    {
+     "kelime": "birlikte,",
+     "bas": 75.727,
+     "son": 76.425
+    },
+    {
+     "kelime": "aynı",
+     "bas": 76.425,
+     "son": 76.812
+    },
+    {
+     "kelime": "anda,",
+     "bas": 76.812,
+     "son": 77.315
+    },
+    {
+     "kelime": "en",
+     "bas": 77.315,
+     "son": 77.509
+    },
+    {
+     "kelime": "az",
+     "bas": 77.509,
+     "son": 77.703
+    },
+    {
+     "kelime": "kaç”",
+     "bas": 77.703,
+     "son": 77.896
+    },
+    {
+     "kelime": "soruları",
+     "bas": 77.896,
+     "son": 78.671
+    },
+    {
+     "kelime": "→",
+     "bas": 78.671,
+     "son": 78.865
+    },
+    {
+     "kelime": "EKOK.",
+     "bas": 78.865,
+     "son": 79.368
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "“Eşit parçalara böl, en büyük, en az sayıda parça” soruları → OBEB.",
+   "bas": 79.718,
+   "son": 84.667,
+   "kelimeler": [
+    {
+     "kelime": "“Eşit",
+     "bas": 79.718,
+     "son": 80.102
+    },
+    {
+     "kelime": "parçalara",
+     "bas": 80.102,
+     "son": 80.869
+    },
+    {
+     "kelime": "böl,",
+     "bas": 80.869,
+     "son": 81.176
+    },
+    {
+     "kelime": "en",
+     "bas": 81.176,
+     "son": 81.368
+    },
+    {
+     "kelime": "büyük,",
+     "bas": 81.368,
+     "son": 81.866
+    },
+    {
+     "kelime": "en",
+     "bas": 81.866,
+     "son": 82.058
+    },
+    {
+     "kelime": "az",
+     "bas": 82.058,
+     "son": 82.25
+    },
+    {
+     "kelime": "sayıda",
+     "bas": 82.25,
+     "son": 82.825
+    },
+    {
+     "kelime": "parça”",
+     "bas": 82.825,
+     "son": 83.209
+    },
+    {
+     "kelime": "soruları",
+     "bas": 83.209,
+     "son": 83.976
+    },
+    {
+     "kelime": "→",
+     "bas": 83.976,
+     "son": 84.168
+    },
+    {
+     "kelime": "OBEB.",
+     "bas": 84.168,
+     "son": 84.667
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "İpucu: EKOK, sayıların en büyüğüne eşit ya da ondan büyüktür.",
+   "bas": 85.017,
+   "son": 89.323,
+   "kelimeler": [
+    {
+     "kelime": "İpucu:",
+     "bas": 85.017,
+     "son": 85.642
+    },
+    {
+     "kelime": "EKOK,",
+     "bas": 85.642,
+     "son": 86.093
+    },
+    {
+     "kelime": "sayıların",
+     "bas": 86.093,
+     "son": 86.788
+    },
+    {
+     "kelime": "en",
+     "bas": 86.788,
+     "son": 86.962
+    },
+    {
+     "kelime": "büyüğüne",
+     "bas": 86.962,
+     "son": 87.656
+    },
+    {
+     "kelime": "eşit",
+     "bas": 87.656,
+     "son": 88.003
+    },
+    {
+     "kelime": "ya",
+     "bas": 88.003,
+     "son": 88.177
+    },
+    {
+     "kelime": "da",
+     "bas": 88.177,
+     "son": 88.351
+    },
+    {
+     "kelime": "ondan",
+     "bas": 88.351,
+     "son": 88.698
+    },
+    {
+     "kelime": "büyüktür.",
+     "bas": 88.698,
+     "son": 89.323
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "OBEB, sayıların en küçüğüne eşit ya da ondan küçüktür.",
+   "bas": 89.673,
+   "son": 93.333,
+   "kelimeler": [
+    {
+     "kelime": "OBEB,",
+     "bas": 89.673,
+     "son": 90.122
+    },
+    {
+     "kelime": "sayıların",
+     "bas": 90.122,
+     "son": 90.812
+    },
+    {
+     "kelime": "en",
+     "bas": 90.812,
+     "son": 90.985
+    },
+    {
+     "kelime": "küçüğüne",
+     "bas": 90.985,
+     "son": 91.676
+    },
+    {
+     "kelime": "eşit",
+     "bas": 91.676,
+     "son": 92.021
+    },
+    {
+     "kelime": "ya",
+     "bas": 92.021,
+     "son": 92.193
+    },
+    {
+     "kelime": "da",
+     "bas": 92.193,
+     "son": 92.366
+    },
+    {
+     "kelime": "ondan",
+     "bas": 92.366,
+     "son": 92.711
+    },
+    {
+     "kelime": "küçüktür.",
+     "bas": 92.711,
+     "son": 93.333
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "Sonucunu böyle kontrol edebilirsin!",
+   "bas": 93.683,
+   "son": 95.905,
+   "kelimeler": [
+    {
+     "kelime": "Sonucunu",
+     "bas": 93.683,
+     "son": 94.336
+    },
+    {
+     "kelime": "böyle",
+     "bas": 94.336,
+     "son": 94.663
+    },
+    {
+     "kelime": "kontrol",
+     "bas": 94.663,
+     "son": 94.99
+    },
+    {
+     "kelime": "edebilirsin!",
+     "bas": 94.99,
+     "son": 95.905
+    }
+   ]
+  }
+ ]
+}
