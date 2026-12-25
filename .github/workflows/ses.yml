@@ -28,9 +28,13 @@ jobs:
 
       - name: Hangi istekler?
         id: liste
+        env:
+          ISTEK: ${{ github.event.inputs.istek }}
         run: |
-          if [ -n "${{ github.event.inputs.istek }}" ]; then
-            echo "dizinler=istekler/${{ github.event.inputs.istek }}" >> "$GITHUB_OUTPUT"
+          if [ -n "$ISTEK" ]; then
+            # Klasör adı yalnız küçük harf, rakam, tire ve alt çizgi olabilir.
+            if ! printf '%s' "$ISTEK" | grep -Eq '^[a-z0-9_-]+$'; then echo "Geçersiz istek adı: $ISTEK"; exit 1; fi
+            echo "dizinler=istekler/$ISTEK" >> "$GITHUB_OUTPUT"
           else
             d=$(git diff --name-only HEAD~1 HEAD 2>/dev/null | grep '^istekler/.*/script.json$' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
             [ -z "$d" ] && d=$(ls -d istekler/*/ | sed 's#/$##' | tr '\n' ' ')

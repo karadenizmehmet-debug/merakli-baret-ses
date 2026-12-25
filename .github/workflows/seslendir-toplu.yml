@@ -19,8 +19,14 @@ jobs:
       matris: ${{ steps.m.outputs.matris }}
     steps:
       - id: m
+        env:
+          ISTEKLER: ${{ github.event.inputs.istekler }}
         run: |
-          echo "matris=$(printf '%s\n' ${{ github.event.inputs.istekler }} | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+          # Klasör adları yalnız küçük harf, rakam, tire ve alt çizgi olabilir.
+          for i in $ISTEKLER; do
+            if ! printf '%s' "$i" | grep -Eq '^[a-z0-9_-]+$'; then echo "Geçersiz istek adı: $i"; exit 1; fi
+          done
+          echo "matris=$(printf '%s\n' $ISTEKLER | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
 
   ses:
     needs: liste
@@ -48,7 +54,9 @@ jobs:
           pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -r requirements.txt
       - name: Seslendir
-        run: python seslendir.py "istekler/${{ matrix.istek }}"
+        env:
+          ISTEK: ${{ matrix.istek }}
+        run: python seslendir.py "istekler/$ISTEK"
       - uses: actions/upload-artifact@v4
         with:
           name: ses-${{ matrix.istek }}
@@ -65,11 +73,13 @@ jobs:
           pattern: ses-*
           path: gelen
       - name: Repoya yaz
+        env:
+          ISTEKLER: ${{ github.event.inputs.istekler }}
         run: |
           for d in gelen/ses-*; do [ -d "$d" ] || continue; ad=${d#gelen/ses-}; mkdir -p "istekler/$ad"; cp -r "$d"/. "istekler/$ad/"; done
           git config user.name "seslendir-bot"
           git config user.email "seslendir-bot@users.noreply.github.com"
           git add istekler
           git diff --cached --quiet && exit 0
-          git commit -m "ses (toplu): ${{ github.event.inputs.istekler }}"
+          git commit -m "ses (toplu): $ISTEKLER"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
